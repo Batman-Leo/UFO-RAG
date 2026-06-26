@@ -1,0 +1,443 @@
+[
+  {
+    "id": "eval_meta_001",
+    "experiment": "E2",
+    "question": "你包含了哪些外星文明？",
+    "answer": "根据我的语料库，我收录的外星文明信息分为两类：\n\n**官方解密语料**中未明确列出任何外星文明名称，仅包含约20份解密/官方文档，如UFO目击报告、政府调查记录等，这些文档主要记录不明飞行物现象，未确认具体外星种族[1]。\n\n**观点/流派语料**中收录了以下外星文明/种族条目（均属观点/二手来源，非官方证实）[2]：\n- 小灰人（Greys / Grey aliens）\n- 爬虫族（Reptilians / Reptilian humanoids）\n- 北欧型（Nordic aliens / Pleiadians）\n- 天狼星人 / Nommo（Sirius · Dogon · 接触者叙事）\n- 艾莎莎尼人（Essassani · 巴夏叙事）\n- 雅耶奥（Yahyel · 巴夏叙事）\n- 阿努纳奇（Anunnaki · 学术 vs 古代宇航员叙事）\n- 霍普金斯维尔事件中的「小绿人」\n- 孟照国事件中的外星接触者（1994 · 中国声称第三类接触）\n\n需要强调的是，以上观点/流派条目均未经官方证实，仅作为不同叙事和假说收录。",
+    "contexts": [
+      "[1] (corpus_inventory) [高可信度]\n【官方解密语料 declassified】\n共收录约 20 份解密/官方文档，主要包括：\n- UFOS OVER GEORGIA: STRANGE ENCOUNTERS OF AN MFA KIND (`059uap00011`)\n- (U)Mexico:Weekly Political BlotterSep11-15 (`059uap00013`)\n- 341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399 (`341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399`)\n- 59_214434_sp_16_7.18.1963 (`59_214434_sp_16_7.18.1963`)\n- 59_214434_sp_16_[7.18.1963] (`59_214434_sp_16_[7.18.1963]`)\n- 65_hs1-101634279_100-de-18221_serial_844 (`65_hs1-101634279_100-de-18221_serial_844`)\n- PAPUANEWGUINEAINQUIRYREOVERFLIGHTS (`dos-uap-d1-cable-1-papua-new-guinea-january-1985`)\n- TAJIKAIRPILOTSREPORTUNIDENTIFIEDFLYINGOBJECT (`dos-uap-d2-cable-2-kazakhstan-january-1994`)\n- dow-uap-d50-email-correspondence-indopacom-april-2025 (`dow-uap-d50-email-correspondence-indopacom-april-2025`)\n- dow-uap-d51-email-correspondence-pacific-time-zone-march-2023 (`dow-uap-d51-email-correspondence-pacific-time-zone-march-2023`)\n- nasa-uap-d2-apollo-17-transcript-1972 (`nasa-uap-d2-apollo-17-transcript-1972`)\n- nasa-uap-d4-apollo-11-technical-crew-debriefing-1969 (`nasa-uap-d4-apollo-11-technical-crew-debriefing-1969`)\n- nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (`nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973`)\n- nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (`nasa-uap-d6-apollo-17-technical-crew-debriefing-1973`)\n- nasa-uap-d7-skylab-technical-crew-debriefing-1973 (`nasa-uap-d7-skylab-technical-crew-debriefing-1973`)\n- serial-3_redacted (`serial-3_redacted`)\n- serial-4-redacted_redacted (`serial-4-redacted_redacted`)\n- serial_5_redacted_redacted (`serial_5_redacted_redacted`)\n- usper-statement-redacted (`usper-statement-redacted`)\n- western_us_event_slides_5.08.2026 (`western_us_event_slides_5.08.2026`)\n\n---\n\n[2] (corpus_inventory) [观点/流派]\n【观点/流派语料 opinion】\n观点人物/频道：巴夏\n外星人种族/文明条目（来自 aliens.md 与图谱种子，属观点/二手来源，非官方证实）：\n- 小灰人（Greys / Grey aliens）\n- 爬虫族（Reptilians / Reptilian humanoids）\n- 北欧型（Nordic aliens / Pleiadians）\n- 天狼星人 / Nommo（Sirius · Dogon · 接触者叙事）\n- 艾莎莎尼人（Essassani · 巴夏叙事）\n- 雅耶奥（Yahyel · 巴夏叙事）\n- 阿努纳奇（Anunnaki · 学术 vs 古代宇航员叙事）\n- 霍普金斯维尔事件（Kelly–Hopkinsville · 「小绿人」）\n- 孟照国事件（1994 · 中国声称第三类接触）"
+    ],
+    "retrieved_doc_ids": [
+      "inventory_opinion",
+      "inventory_declassified",
+      "inventory_multimodal"
+    ],
+    "intent_type": "corpus_meta",
+    "latency_ms": 3421.29,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.1818181818181818,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7648989377202973,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_meta_002",
+    "experiment": "E2",
+    "question": "系统收录了哪些解密文档？",
+    "answer": "系统收录的解密文档共约 20 份，主要来自官方解密语料库，具体包括以下文件 [1]：\n\n- UFOS OVER GEORGIA: STRANGE ENCOUNTERS OF AN MFA KIND (`059uap00011`)\n- (U)Mexico:Weekly Political BlotterSep11-15 (`059uap00013`)\n- 341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399\n- 59_214434_sp_16_7.18.1963\n- 59_214434_sp_16_[7.18.1963]\n- 65_hs1-101634279_100-de-18221_serial_844\n- PAPUANEWGUINEAINQUIRYREOVERFLIGHTS (`dos-uap-d1-cable-1-papua-new-guinea-january-1985`)\n- TAJIKAIRPILOTSREPORTUNIDENTIFIEDFLYINGOBJECT (`dos-uap-d2-cable-2-kazakhstan-january-1994`)\n- dow-uap-d50-email-correspondence-indopacom-april-2025\n- dow-uap-d51-email-correspondence-pacific-time-zone-march-2023\n- nasa-uap-d2-apollo-17-transcript-1972\n- nasa-uap-d4-apollo-11-technical-crew-debriefing-1969\n- nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973\n- nasa-uap-d6-apollo-17-technical-crew-debriefing-1973\n- nasa-uap-d7-skylab-technical-crew-debriefing-1973\n- serial-3_redacted\n- serial-4-redacted_redacted\n- serial_5_redacted_redacted\n- usper-statement-redacted\n- western_us_event_slides_5.08.2026\n\n此外，系统还收录了观点/流派语料，包含巴夏等人物观点以及外星人种族/文明条目（如小灰人、爬虫族、北欧型等），但这些属于非官方证实的内容 [2]。",
+    "contexts": [
+      "[1] (corpus_inventory) [高可信度]\n【官方解密语料 declassified】\n共收录约 20 份解密/官方文档，主要包括：\n- UFOS OVER GEORGIA: STRANGE ENCOUNTERS OF AN MFA KIND (`059uap00011`)\n- (U)Mexico:Weekly Political BlotterSep11-15 (`059uap00013`)\n- 341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399 (`341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399`)\n- 59_214434_sp_16_7.18.1963 (`59_214434_sp_16_7.18.1963`)\n- 59_214434_sp_16_[7.18.1963] (`59_214434_sp_16_[7.18.1963]`)\n- 65_hs1-101634279_100-de-18221_serial_844 (`65_hs1-101634279_100-de-18221_serial_844`)\n- PAPUANEWGUINEAINQUIRYREOVERFLIGHTS (`dos-uap-d1-cable-1-papua-new-guinea-january-1985`)\n- TAJIKAIRPILOTSREPORTUNIDENTIFIEDFLYINGOBJECT (`dos-uap-d2-cable-2-kazakhstan-january-1994`)\n- dow-uap-d50-email-correspondence-indopacom-april-2025 (`dow-uap-d50-email-correspondence-indopacom-april-2025`)\n- dow-uap-d51-email-correspondence-pacific-time-zone-march-2023 (`dow-uap-d51-email-correspondence-pacific-time-zone-march-2023`)\n- nasa-uap-d2-apollo-17-transcript-1972 (`nasa-uap-d2-apollo-17-transcript-1972`)\n- nasa-uap-d4-apollo-11-technical-crew-debriefing-1969 (`nasa-uap-d4-apollo-11-technical-crew-debriefing-1969`)\n- nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (`nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973`)\n- nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (`nasa-uap-d6-apollo-17-technical-crew-debriefing-1973`)\n- nasa-uap-d7-skylab-technical-crew-debriefing-1973 (`nasa-uap-d7-skylab-technical-crew-debriefing-1973`)\n- serial-3_redacted (`serial-3_redacted`)\n- serial-4-redacted_redacted (`serial-4-redacted_redacted`)\n- serial_5_redacted_redacted (`serial_5_redacted_redacted`)\n- usper-statement-redacted (`usper-statement-redacted`)\n- western_us_event_slides_5.08.2026 (`western_us_event_slides_5.08.2026`)\n\n---\n\n[2] (corpus_inventory) [观点/流派]\n【观点/流派语料 opinion】\n观点人物/频道：巴夏\n外星人种族/文明条目（来自 aliens.md 与图谱种子，属观点/二手来源，非官方证实）：\n- 小灰人（Greys / Grey aliens）\n- 爬虫族（Reptilians / Reptilian humanoids）\n- 北欧型（Nordic aliens / Pleiadians）\n- 天狼星人 / Nommo（Sirius · Dogon · 接触者叙事）\n- 艾莎莎尼人（Essassani · 巴夏叙事）\n- 雅耶奥（Yahyel · 巴夏叙事）\n- 阿努纳奇（Anunnaki · 学术 vs 古代宇航员叙事）\n- 霍普金斯维尔事件（Kelly–Hopkinsville · 「小绿人」）\n- 孟照国事件（1994 · 中国声称第三类接触）"
+    ],
+    "retrieved_doc_ids": [
+      "inventory_opinion",
+      "inventory_declassified",
+      "inventory_multimodal"
+    ],
+    "intent_type": "corpus_meta",
+    "latency_ms": 3991.89,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.10256410256410257,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9079432203375504,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_meta_003",
+    "experiment": "E2",
+    "question": "知识库里有哪些语料类型？",
+    "answer": "知识库目前包含两大类语料：\n\n1. **官方解密语料**：共收录约 20 份解密/官方文档，涵盖美国国务院、NASA、国防部等机构的电报、技术汇报、会议记录等，例如 UFOS OVER GEORGIA、阿波罗登月任务转录、巴布亚新几内亚飞行器调查等 [1]。\n\n2. **观点/流派语料**：包含巴夏等观点人物的内容，以及外星人种族/文明条目（如小灰人、爬虫族、北欧型、天狼星人、艾莎莎尼人、雅耶奥、阿努纳奇等），并收录了霍普金斯维尔事件、孟照国事件等声称的第三类接触案例。这些均属观点/二手来源，非官方证实 [2]。",
+    "contexts": [
+      "[1] (corpus_inventory) [高可信度]\n【官方解密语料 declassified】\n共收录约 20 份解密/官方文档，主要包括：\n- UFOS OVER GEORGIA: STRANGE ENCOUNTERS OF AN MFA KIND (`059uap00011`)\n- (U)Mexico:Weekly Political BlotterSep11-15 (`059uap00013`)\n- 341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399 (`341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399`)\n- 59_214434_sp_16_7.18.1963 (`59_214434_sp_16_7.18.1963`)\n- 59_214434_sp_16_[7.18.1963] (`59_214434_sp_16_[7.18.1963]`)\n- 65_hs1-101634279_100-de-18221_serial_844 (`65_hs1-101634279_100-de-18221_serial_844`)\n- PAPUANEWGUINEAINQUIRYREOVERFLIGHTS (`dos-uap-d1-cable-1-papua-new-guinea-january-1985`)\n- TAJIKAIRPILOTSREPORTUNIDENTIFIEDFLYINGOBJECT (`dos-uap-d2-cable-2-kazakhstan-january-1994`)\n- dow-uap-d50-email-correspondence-indopacom-april-2025 (`dow-uap-d50-email-correspondence-indopacom-april-2025`)\n- dow-uap-d51-email-correspondence-pacific-time-zone-march-2023 (`dow-uap-d51-email-correspondence-pacific-time-zone-march-2023`)\n- nasa-uap-d2-apollo-17-transcript-1972 (`nasa-uap-d2-apollo-17-transcript-1972`)\n- nasa-uap-d4-apollo-11-technical-crew-debriefing-1969 (`nasa-uap-d4-apollo-11-technical-crew-debriefing-1969`)\n- nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (`nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973`)\n- nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (`nasa-uap-d6-apollo-17-technical-crew-debriefing-1973`)\n- nasa-uap-d7-skylab-technical-crew-debriefing-1973 (`nasa-uap-d7-skylab-technical-crew-debriefing-1973`)\n- serial-3_redacted (`serial-3_redacted`)\n- serial-4-redacted_redacted (`serial-4-redacted_redacted`)\n- serial_5_redacted_redacted (`serial_5_redacted_redacted`)\n- usper-statement-redacted (`usper-statement-redacted`)\n- western_us_event_slides_5.08.2026 (`western_us_event_slides_5.08.2026`)\n\n---\n\n[2] (corpus_inventory) [观点/流派]\n【观点/流派语料 opinion】\n观点人物/频道：巴夏\n外星人种族/文明条目（来自 aliens.md 与图谱种子，属观点/二手来源，非官方证实）：\n- 小灰人（Greys / Grey aliens）\n- 爬虫族（Reptilians / Reptilian humanoids）\n- 北欧型（Nordic aliens / Pleiadians）\n- 天狼星人 / Nommo（Sirius · Dogon · 接触者叙事）\n- 艾莎莎尼人（Essassani · 巴夏叙事）\n- 雅耶奥（Yahyel · 巴夏叙事）\n- 阿努纳奇（Anunnaki · 学术 vs 古代宇航员叙事）\n- 霍普金斯维尔事件（Kelly–Hopkinsville · 「小绿人」）\n- 孟照国事件（1994 · 中国声称第三类接触）"
+    ],
+    "retrieved_doc_ids": [
+      "inventory_opinion",
+      "inventory_declassified",
+      "inventory_multimodal"
+    ],
+    "intent_type": "corpus_meta",
+    "latency_ms": 2557.34,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 0.9166666666666666,
+    "answer_relevancy": 0.5630223514889632,
+    "context_precision": 0.0,
+    "context_recall": 0.6666666666666666
+  },
+  {
+    "id": "eval_meta_004",
+    "experiment": "E2",
+    "question": "数据库里有多少份 opinion 文档？",
+    "answer": "根据数据库的语料清单，目前收录的 **opinion（观点/流派）文档** 数量为 **1 份**，该文档涵盖了巴夏观点下的多个外星人种族/文明条目，如小灰人、爬虫族、北欧型、天狼星人、艾莎莎尼人、雅耶奥、阿努纳奇、霍普金斯维尔事件和孟照国事件等 [2]。",
+    "contexts": [
+      "[1] (corpus_inventory) [高可信度]\n【官方解密语料 declassified】\n共收录约 20 份解密/官方文档，主要包括：\n- UFOS OVER GEORGIA: STRANGE ENCOUNTERS OF AN MFA KIND (`059uap00011`)\n- (U)Mexico:Weekly Political BlotterSep11-15 (`059uap00013`)\n- 341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399 (`341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399`)\n- 59_214434_sp_16_7.18.1963 (`59_214434_sp_16_7.18.1963`)\n- 59_214434_sp_16_[7.18.1963] (`59_214434_sp_16_[7.18.1963]`)\n- 65_hs1-101634279_100-de-18221_serial_844 (`65_hs1-101634279_100-de-18221_serial_844`)\n- PAPUANEWGUINEAINQUIRYREOVERFLIGHTS (`dos-uap-d1-cable-1-papua-new-guinea-january-1985`)\n- TAJIKAIRPILOTSREPORTUNIDENTIFIEDFLYINGOBJECT (`dos-uap-d2-cable-2-kazakhstan-january-1994`)\n- dow-uap-d50-email-correspondence-indopacom-april-2025 (`dow-uap-d50-email-correspondence-indopacom-april-2025`)\n- dow-uap-d51-email-correspondence-pacific-time-zone-march-2023 (`dow-uap-d51-email-correspondence-pacific-time-zone-march-2023`)\n- nasa-uap-d2-apollo-17-transcript-1972 (`nasa-uap-d2-apollo-17-transcript-1972`)\n- nasa-uap-d4-apollo-11-technical-crew-debriefing-1969 (`nasa-uap-d4-apollo-11-technical-crew-debriefing-1969`)\n- nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (`nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973`)\n- nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (`nasa-uap-d6-apollo-17-technical-crew-debriefing-1973`)\n- nasa-uap-d7-skylab-technical-crew-debriefing-1973 (`nasa-uap-d7-skylab-technical-crew-debriefing-1973`)\n- serial-3_redacted (`serial-3_redacted`)\n- serial-4-redacted_redacted (`serial-4-redacted_redacted`)\n- serial_5_redacted_redacted (`serial_5_redacted_redacted`)\n- usper-statement-redacted (`usper-statement-redacted`)\n- western_us_event_slides_5.08.2026 (`western_us_event_slides_5.08.2026`)\n\n---\n\n[2] (corpus_inventory) [观点/流派]\n【观点/流派语料 opinion】\n观点人物/频道：巴夏\n外星人种族/文明条目（来自 aliens.md 与图谱种子，属观点/二手来源，非官方证实）：\n- 小灰人（Greys / Grey aliens）\n- 爬虫族（Reptilians / Reptilian humanoids）\n- 北欧型（Nordic aliens / Pleiadians）\n- 天狼星人 / Nommo（Sirius · Dogon · 接触者叙事）\n- 艾莎莎尼人（Essassani · 巴夏叙事）\n- 雅耶奥（Yahyel · 巴夏叙事）\n- 阿努纳奇（Anunnaki · 学术 vs 古代宇航员叙事）\n- 霍普金斯维尔事件（Kelly–Hopkinsville · 「小绿人」）\n- 孟照国事件（1994 · 中国声称第三类接触）"
+    ],
+    "retrieved_doc_ids": [
+      "inventory_opinion",
+      "inventory_declassified",
+      "inventory_multimodal"
+    ],
+    "intent_type": "corpus_meta",
+    "latency_ms": 2047.67,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.07692307692307691,
+    "faithfulness": 0.75,
+    "answer_relevancy": 0.8013850298214991,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_meta_005",
+    "experiment": "E2",
+    "question": "你能回答什么类型的问题？",
+    "answer": "我可以回答关于 UFO/解密档案与外星文明信息混合检索的问题。我的知识库包含以下两类内容：\n\n1. **官方解密语料**：收录了约 20 份解密/官方文档，涵盖美国、墨西哥、巴布亚新几内亚、塔吉克斯坦、NASA 阿波罗/天空实验室任务记录等，例如 UFOS OVER GEORGIA、墨西哥政治周报、NASA 阿波罗 11 号/17 号技术汇报等 [1]。\n\n2. **观点/流派语料**：包含巴夏等观点人物的叙述，以及外星种族/文明条目（如小灰人、爬虫族、北欧型、天狼星人、艾莎莎尼人、雅耶奥、阿努纳奇等），以及霍普金斯维尔事件、孟照国事件等接触者叙事。这些属于观点/二手来源，非官方证实 [2]。\n\n你可以询问具体事件（如某次 UFO 目击报告）、外星文明描述、官方解密文件内容，或对比官方与观点语料的说法。如果问题超出这些范围，我会明确告知无法回答。",
+    "contexts": [
+      "[1] (corpus_inventory) [高可信度]\n【官方解密语料 declassified】\n共收录约 20 份解密/官方文档，主要包括：\n- UFOS OVER GEORGIA: STRANGE ENCOUNTERS OF AN MFA KIND (`059uap00011`)\n- (U)Mexico:Weekly Political BlotterSep11-15 (`059uap00013`)\n- 341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399 (`341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399`)\n- 59_214434_sp_16_7.18.1963 (`59_214434_sp_16_7.18.1963`)\n- 59_214434_sp_16_[7.18.1963] (`59_214434_sp_16_[7.18.1963]`)\n- 65_hs1-101634279_100-de-18221_serial_844 (`65_hs1-101634279_100-de-18221_serial_844`)\n- PAPUANEWGUINEAINQUIRYREOVERFLIGHTS (`dos-uap-d1-cable-1-papua-new-guinea-january-1985`)\n- TAJIKAIRPILOTSREPORTUNIDENTIFIEDFLYINGOBJECT (`dos-uap-d2-cable-2-kazakhstan-january-1994`)\n- dow-uap-d50-email-correspondence-indopacom-april-2025 (`dow-uap-d50-email-correspondence-indopacom-april-2025`)\n- dow-uap-d51-email-correspondence-pacific-time-zone-march-2023 (`dow-uap-d51-email-correspondence-pacific-time-zone-march-2023`)\n- nasa-uap-d2-apollo-17-transcript-1972 (`nasa-uap-d2-apollo-17-transcript-1972`)\n- nasa-uap-d4-apollo-11-technical-crew-debriefing-1969 (`nasa-uap-d4-apollo-11-technical-crew-debriefing-1969`)\n- nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (`nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973`)\n- nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (`nasa-uap-d6-apollo-17-technical-crew-debriefing-1973`)\n- nasa-uap-d7-skylab-technical-crew-debriefing-1973 (`nasa-uap-d7-skylab-technical-crew-debriefing-1973`)\n- serial-3_redacted (`serial-3_redacted`)\n- serial-4-redacted_redacted (`serial-4-redacted_redacted`)\n- serial_5_redacted_redacted (`serial_5_redacted_redacted`)\n- usper-statement-redacted (`usper-statement-redacted`)\n- western_us_event_slides_5.08.2026 (`western_us_event_slides_5.08.2026`)\n\n---\n\n[2] (corpus_inventory) [观点/流派]\n【观点/流派语料 opinion】\n观点人物/频道：巴夏\n外星人种族/文明条目（来自 aliens.md 与图谱种子，属观点/二手来源，非官方证实）：\n- 小灰人（Greys / Grey aliens）\n- 爬虫族（Reptilians / Reptilian humanoids）\n- 北欧型（Nordic aliens / Pleiadians）\n- 天狼星人 / Nommo（Sirius · Dogon · 接触者叙事）\n- 艾莎莎尼人（Essassani · 巴夏叙事）\n- 雅耶奥（Yahyel · 巴夏叙事）\n- 阿努纳奇（Anunnaki · 学术 vs 古代宇航员叙事）\n- 霍普金斯维尔事件（Kelly–Hopkinsville · 「小绿人」）\n- 孟照国事件（1994 · 中国声称第三类接触）"
+    ],
+    "retrieved_doc_ids": [
+      "inventory_opinion",
+      "inventory_declassified",
+      "inventory_multimodal"
+    ],
+    "intent_type": "corpus_meta",
+    "latency_ms": 3502.94,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.03508771929824562,
+    "faithfulness": 0.9411764705882353,
+    "answer_relevancy": 0.5442054239116698,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_fc_001",
+    "experiment": "E2",
+    "question": "格鲁吉亚上空 UFO 的外交电报里主要说了什么？",
+    "answer": "根据格鲁吉亚上空 UFO 相关的外交电报，主要内容涉及俄罗斯与格鲁吉亚之间关于空域侵犯的争议。电报指出，俄罗斯副外长马梅多夫于10月30日告知美国大使，根据俄罗斯国防部的说法，10月28日至29日期间没有俄罗斯飞机飞越或轰炸科多里峡谷的阵地，尽管格鲁吉亚方面提出了相反指控 [4]。格鲁吉亚外交部官员捷列奥肯也否认了俄罗斯飞机侵犯格鲁吉亚领空的说法，称10月28日或29日该区域附近没有俄罗斯飞机飞行 [3]。\n\n电报评论部分认为，很难接受俄罗斯官方否认其飞机参与的说法，并指出如果将这些事件归因于UFO，考虑到侵犯行为的严重性，会显得可笑 [1][2]。评论推测，俄罗斯最有可能的目的是对格鲁吉亚和峡谷中的车臣人持续施压，以阻止这些群体向阿布哈兹或俄罗斯移动，其官方否认反映了俄罗斯传统上倾向于用大胆的谎言来避免尴尬的承认 [1][2]。",
+    "contexts": [
+      "[1] (059uap00011.pdf p.4) [高可信度]\n8. -\"3'J COMMENT: IT IS HARD TO ACCEPT OFFICIAL RUSSIAN DENIALS THAT RUSSIAN PLANES WERE NOT INVOLVED. TO POSIT THAT THEY COULD BE UFOS WOULD BE HUMOROUS IF IT WERE NOT FOR THE SERIOUSNESS OF THE VIOLATIONS. MOST LIKELY THE RUSSIANS WANT TO KEEP THE PRESSURE ON THE GEORGIANS AND THE CHECHENS IN THE GORGE IN AN UNSUBTLE EFFORT TO PREVENT THESE GROUPS' MOVEMENT TO ABKHAZIA OR TO RUSSIA. THEIR OFFICIAL DENIALS REFLECT A TRADITIONAL RUSSIAN PENCHANT TO AVOID AN AWKWARD ADMISSION WITH A BOLD LIE\n\n---\n\n[2] (059uap00011.pdf) [高可信度]\n8. -\"3'J COMMENT: IT IS HARD TO ACCEPT OFFICIAL RUSSIAN DENIALS THAT RUSSIAN PLANES WERE NOT INVOLVED. TO POSIT THAT THEY COULD BE UFOS WOULD BE HUMOROUS IF IT WERE NOT FOR THE SERIOUSNESS OF THE VIOLATIONS. MOST LIKELY THE RUSSIANS WANT TO KEEP THE PRESSURE ON THE GEORGIANS AND THE CHECHENS IN THE GORGE IN AN UNSUBTLE EFFORT TO PREVENT THESE GROUPS' MOVEMENT TO ABKHAZIA OR TO RUSSIA. THEIR OFFICIAL DENIALS REFLECT A TRADITIONAL RUSSIAN PENCHANT TO AVOID AN AWKWARD ADMISSION WITH A BOLD LIE\n\n---\n\n[3] (059uap00011.pdf p.2) [高可信度]\n3. Jj&'J MFA GEORGIA DESK CHIEF TEREOKEN, ECHOING MAMEDOV'SCLAIMS, DENIED TO US OCTOBER 30 REPORTS OF RUSSIAN PLANESBOMBING KODORI GORGE IN ABKHAZIA. HE ALSO DENIED THATTHERE WERE ANY RUSSIAN VIOLATIONS OF GEORGIAN AIRSPACE,SAYING THAT THERE HAD BEEN NO RUSSIAN PLANES FLYING NEARTHE AREA ON EITHER OCTOBER 28 OR 29\n\n---\n\n[4] (059uap00011.pdf p.2) [高可信度]\n1. J,f2'[ SUMMARY: DEPUTY FOREIGN MINISTER MAMEDOV TOLDAMBASSADOR VERSHBOW OCTOBER 30 THAT ACCORDING TO THERUSSIAN MINISTRY OF DEFENSE, NO RUSSIAN PLANES FLEW OVER ORBOMBED POSITIONS IN THE KODORI GORGE OCTOBER 28-29, DESPITEGEORGIAN ACCUSATIONS TO THE CONTRARY. MFA GEORGIA DESKCHIEF TEREOKEN ECHOED MAMEDOV'S STATEMENT\n\n---\n\n[5] (dow-uap-d51-email-correspondence-pacific-time-zone-march-2023.pdf p.4) [高可信度]\nThe reporter also commented on behaviors and capabilities they did not directly observe. They stated that the object did not seem to travel along a defined flight path, possess any \"photograph or data collection capabilities,\" emit a \"vapor trail,\" or demonstrate \"cloaking capabilities.\"\nEvent Summary:\nLocation: Pacific Time Zone\nDate: March 2023\nTime of Day: Night\nDuration: Approx. 8 minutes\nReporter Type: Civilian\nObtained by: Personal cellular device\nReported Characteristics:\nAltitude: Not reported"
+    ],
+    "retrieved_doc_ids": [
+      "059uap00011",
+      "dow-uap-d51-email-correspondence-pacific-time-zone-march-2023"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 27708.89,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0625,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7593897379696957,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_002",
+    "experiment": "E2",
+    "question": "墨西哥国会外星生命证言在解密文件里如何被提及？",
+    "answer": "根据解密文件，墨西哥国会于2023年9月12日就“不明空中现象”（UAP）举行了听证会，旨在讨论《空中空间保护法》中关于UAP的措辞。若该法案通过，墨西哥将成为首个正式承认外星生命存在的国家 [2]。听证会上，专家呼吁立法者承认UAP、保障空域安全并允许对UAP进行研究 [2]。专家还向国会展示了两具据称是外星人的尸体，以及墨西哥飞行员在飞行中遭遇快速移动物体的视频 [2]。\n\n出席听证会的专家包括墨西哥记者Jaime Maussan和前美国海军飞行员Ryan Graves，后者此前曾在美国国会作证 [4]。不过，Graves对Maussan展示的“未经证实的噱头”表示失望，认为这削弱了他和其他飞行员真实UAP经历的可信度 [5]。科学家此前已对Maussan声称作为外星生命证据的所谓外星尸体提出质疑 [5]。",
+    "contexts": [
+      "[1] (059uap00013.pdf p.5) [高可信度]\n(U)Mexican Congress Hears Testimony on Alien Life\n\n---\n\n[2] (059uap00013.pdf p.5) [高可信度]\n. Congress.The hearingwas todebate languageon UAPinthe Aerial Space ProtectionLawwhich,ifapproved,wouldmakeMexicothefirstcountry to formallyacknowledge thepresenceofalien lifeon Earth.Expertsasked legislators to recognize UAP,guarantee airspacesecurity,andallow UAP tobe studied.Expertsalsopresented to Congress twoallegedaliencorpsesand videos ofMexican pilots'encounterswith fast-movingflyingobjectsduringflight.After\n\n---\n\n[3] (059uap00013.pdf p.1) [高可信度]\nCriminalsTargetingand KillingProsecutorsin Guerrero\nGuadalajara Mayor LaunchesGubernatorial Campaign\nMexican Congress Hears Testimony on Alien Life\n(SBU) Ebrard Challenges MORENA Election,Threatens to LeaveParty\n2.(SBU)FormerForeign SecretaryMarcelo Ebrard announcedSeptember11he wouldchallenge theresultsofMORENA'spresidential contenderselection\n\n---\n\n[4] (059uap00013.pdf p.5) [高可信度]\n11.(U) Congress heard testimony on unidentified aerial phenomenon (UAP) September12,fromexperts includingfromMexican journalistJaimeMaussan andformer U.S.Navy pilot RyanGraves,whopreviouslytestifiedbeforetheU.S\n\n---\n\n[5] (059uap00013.pdf p.6) [高可信度]\nthehearing,Graves lamented thedisplay tookaway from hisand otherpilots' experienceswith UAPand expressed disappointmentwith Maussan's \"unsubstantiated stunt.\"Scientistshavediscredited previousallegedalien corpsesMaussanpresentedasevidenceofalien life.\nSignature: SALAZAR\nPage6of7"
+    ],
+    "retrieved_doc_ids": [
+      "059uap00013"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 20613.16,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.6031576479837203,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_003",
+    "experiment": "E2",
+    "question": "1963 年国务院备忘录如何看待太阳系存在外星智慧生命的可能？",
+    "answer": "根据1963年7月18日的国务院备忘录（主题为“关于太空外星种族问题的思考”），该文件指出，尽管在恒星之间发现智慧生命被认为相当可能，但在太阳系内发现智慧生命则被认为“相当不可能”[1]。备忘录还提到，当时科学界普遍认为，虽然其他行星上可能曾经存在过生命，但太阳系内存在智慧生命的可能性很低[1]。该文件主要讨论的是如果在外太空发现外星智慧生命时应考虑的政策问题，而非具体探讨太阳系内存在外星智慧生命的可能性[3][4]。",
+    "contexts": [
+      "[1] (59_214434_sp_16_[7.18.1963].pdf p.3) [高可信度]\nprobably existed on our other planets. Some of the discussions about life on Mars at the turn of the century seem to indicate a strong urge towant to find intelligent life elsewhere.Today,the situation is completely reversed,and although intelligent lifeis considered quite probable among the stars,it is held to be quite unlikely within the solar systemWe seem more eager to listen with Ozma than to look closely at Canali.\n\n---\n\n[2] (59_214434_sp_16_[7.18.1963].pdf p.1) [高可信度]\nQEECALUSEO oftwo stars would be an extremely rare event,it followed that there would be very few other planetary systems in the universe and,indeed,perhaps this was the only one.Religious belief said,furthermore,that life was a gift bestowed by God.This wasa relatively undisputed point since no scientific data existed to bridge the gap between non-living and living materials.\nOFFICIAL USE ONLY\nEXECUTIVE OFFICE OF THE PRESIDENT JVNI NATIONAL AERONAUTICS and SPACE COUNCIL\nWASHINGTON\nNECLSS\nMEMORANDUM FOR\n\n---\n\n[3] (59_214434_sp_16_7.18.1963.pdf p.1) [高可信度]\nMr.RobertF.Packard\nWashington 25,D.C.\nSUBJECT: Thoughts on the Space Alien Race Question\nDuring recent discussions the question has occasionally, though rarely,arisen that perhaps we should consider the policy question of what to do if an alien intelligenceis discovered in space. Some discussion of this occurred, as you will recall, during deliberations on BNsP Task I. This memo contains some miscellaneous thoughts on the question.\n\n---\n\n[4] (59_214434_sp_16_[7.18.1963].pdf p.1) [高可信度]\nMr.Robert F.Packard\nWashington 25,D,C.\nSUBJECT: Thoughts on the Space Alien Race Question\nDuring recent discussions the question has occasionally, though rarely,arisen that perhaps we should consider the policy question ofwhat to do if an alien intelligence is discovered in space. Some discussion of this occurred, as you will recall, during deliberations on BNSP Task I. This memo contains some miscellaneous thoughts on the question.\n\n---\n\n[5] (59_214434_sp_16_[7.18.1963].pdf p.2) [高可信度]\nother stellar systems was very remote,they seemed to feel that intelligent life"
+    ],
+    "retrieved_doc_ids": [
+      "59_214434_sp_16_[7.18.1963]",
+      "59_214434_sp_16_7.18.1963"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 11351.05,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 0.7142857142857143,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_004",
+    "experiment": "E2",
+    "question": "巴布亚新几内亚高空飞越查询电报询问的是什么？",
+    "answer": "根据美国驻巴布亚新几内亚大使馆1985年1月28日收到的电报，巴布亚新几内亚国家情报组织（NIO）通过非正式询问，要求核实关于1985年1月24日晚间在巴布亚新几内亚上空出现高空、高速飞行物的报告 [1]。该询问源于NIO驻韦瓦克官员报告当地居民因飞越事件受到惊吓，进而导致省总理召集了由正在选区度周末的总理出席的公开会议 [1]。",
+    "contexts": [
+      "[1] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf p.1) [高可信度]\n1.EMBASSYJANUARY28RECEIVEDINFORMALINQUIRYFROM PNGNATIONALINTELLIGENCEORGANIZATION(NIO)CONCERNING REPORTEDSIGHTINGSOFHIGH-ALTITUDE,HIGH-SPEEDAIRCRAFT OVERPNGDURINGEVENINGJANUARY24.MATTERCAMETO NIO'SATTENTIONWHENITSOFFICERINWEWAKREPORTEDLOCAL RESIDENTSHADBEENFRIGHTENEDBYOVERFLIGHTS,WHICHLED TOTHEPROVINCIALPREMIER'SCALLINGOFAPUBLICMEETING ONTHESUBJECTATTENDEDBYTHEPRIMEMINISTERWHOWAS WEEKENDINGINHISELECTORALDISTRICT.\n\n---\n\n[2] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf p.2) [高可信度]\n3.BASEDONOURRECORDSANDTELCONWITH43SW,WEHAVE TOLDNIOWEKNEWOFNOB-52OVERFLIGHTSANDNOU.S. AIRCRAFTINPNGAIRSPACEONJANUARY24.\n4.ALTHOUGHINFORMATIONPROVIDEDUSONTHESESIGHTINGS ISVERYSKETCHYANDSOURCESWEREUNSUREOFTHE\nDIRECTIONSINWHICHAIRCRAFTWEREFLYING,WEWOULDMOST APPRECIATECONFIRMATIONOFPARA3ABOVEANDANYLIGHT YOUMIGHTTHROWONTHESEREPORTS.\nGARDNER\nNNN\n\n---\n\n[3] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf p.2) [高可信度]\nANDNOISE.THEREPORTINWHICHNIOPLACESSOMECREDENCE ORIGINATEDWITHANAIRNIUGINIPILOTWHOHADJUSTTAKEN OFFFROMWEWAKENROUTEPORTMORESBY.PILOTSAIDHIS RADARPICKEDUPAIRCRAFTFLYINGSOUTHTONORTHATHIGH ALTITUDEANDHIGHSPEEDWHENHEWASOVERANGORAM(VIC4 DEGS,144DEGE).SEVERALVISUALSIGHTINGSOF CONTRAILSWEREALSOREPORTEDFROMVARIOUSPOINTSAROUND PNG,OFONEAIRCRAFTMOVINGNORTHTOSOUTHAT1900LOCAL ANDOFSIX-EIGHTAIRCRAFTTRAVELINGSOUTHTONORTHAT 2200LOCAL.\n\n---\n\n[4] (usper-statement-redacted.pdf p.2) [高可信度]\nSECRET//NOFORN\nAt 2207 hours JOC reported five [MILITARY AIRCRAFT]from were in the air space conducting a training mission.\nOnce on station,[CALL SIGN1] searched the location with FLIR,NVG,and the naked eye but did not locate the orb.LP/OP reported the orb gained elevation,came within ten feet of [CALL SIGN 1] and then headed east tol\n\n---\n\n[5] (usper-statement-redacted.pdf p.1) [高可信度]\n[OPERATIONSCENTER]([COORDINATES]), ([FACILITY]) main area via a [STATE PARTNER ORGANIZATION] nelIcopter (cal sign [CALL SIGN 1]) to conduct a daytime ariel search of the [MOUNTAIN RANGE NAME] west of [SITE CODE NAME] on [FACILITY].Previous eyewitness reports from\npersonnel who observed orbs/lights IVC [COORDINATES]) cited hearing thuds as if something has falen and hit the ground. (Note: Earlier that day the\nOffice completed a successful test of the\nat [SITE CODE NAME]([COORDINATES]) on [FACILITY]."
+    ],
+    "retrieved_doc_ids": [
+      "usper-statement-redacted",
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 24570.69,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.11764705882352941,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_005",
+    "experiment": "E2",
+    "question": "塔吉克斯坦飞行员报告的 UFO 目击发生在什么高度？",
+    "answer": "根据官方解密档案，塔吉克斯坦飞行员报告的 UFO 目击发生在 **41,000 英尺** 高度 [2]。",
+    "contexts": [
+      "[1] (serial-4-redacted_redacted.pdf p.1) [高可信度]\n. The object was approximately 5ooo feet above ground level，and moved east to west parallel to the ground. The object was visible for five to ten seconds and then the light went out and the object vanished. The sky was clear and couldn't find the object again.\n\n---\n\n[2] (dos-uap-d2-cable-2-kazakhstan-january-1994.pdf p.1) [高可信度]\nR310258ZJAN94 FMAMEMBASSYDUSHANBE TOSECSTATEWASHDC2150 INFOAMEMBASSYMOSCOW AMEMBASSYTASHKENT AMEMBASSYASHGABAT AMEMBASSYALMATY AMEMBASSYBEIJING AMEMBASSYBISHKEK CIAWASHDC0224 DIAWASHDC0232\nUNCLASDUSHANBE00259\nDEPARTMENTFOROES/S\n1.TAJIKAIRCHIEFPILOT,AMCITEDRHODES,ANDHISTWOAMERICAN PILOTCOLLEAGUESREPORTEDJANUARY29THAT,ONJANUARY27,THEY HADENCOUNTEREDAUFOWHILEFLYINGAT41,000FEETINTHEIRBOEING UNCLASSIFIED\n\n---\n\n[3] (341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399.pdf p.4) [高可信度]\nFollowing report on unidentified aircraft sighting comes from 3O7th Bomb Group which participated in operation daggar. Unidentified aircraft was sighted by three crews of the group at l4o2z 5 Sep 48 off west coast of Holland 5l55N/0355E. Altitude of all aircraft was 30,ooO feet. When first sighted the unidentified A/C was cruising at a normal jet speed, heading l2O degrees. Soon after first seen, A/C began leaving smoke trails and condensation trails accompanied by sudden acceleration and then climb\n\n---\n\n[4] (dow-uap-d50-email-correspondence-indopacom-april-2025.pdf) [高可信度]\non 10APR25\n//UNCLASSIFIED//\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 12 SECONDS AT 2353Z, FLYING AT UNKALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\n//UNCLASSIFIED//\n![](images/aa12753445ebebd859fc5491694730c5831034b1f1d76e81d9005edceb24b658.jpg)\non 11APR25\n//UNCLASSIFIED//\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 23 SECONDS AT 0007Z, FLYING AT UNK ALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\n//UNCLASSIFIED//\nThank you,\n\n---\n\n[5] (usper-statement-redacted.pdf p.2) [高可信度]\nAt approximately 2241 hours [CALL SIGN 1] - WITNESS 1] (naked eye) and the pilots (NVG) spotted a similar orb flare up west of [SITE CODE NAME] over the mountain. After several seconds the orb flared down and lost visual.\nSECRET//NOFORN"
+    ],
+    "retrieved_doc_ids": [
+      "usper-statement-redacted",
+      "dow-uap-d50-email-correspondence-indopacom-april-2025",
+      "dos-uap-d2-cable-2-kazakhstan-january-1994",
+      "serial-4-redacted_redacted",
+      "341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 7577.12,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.11764705882352941,
+    "faithfulness": 0.5,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_006",
+    "experiment": "E2",
+    "question": "阿波罗 17 号任务转录稿里机组讨论了哪些与观测相关的内容？",
+    "answer": "根据提供的检索上下文，**没有找到阿波罗 17 号任务转录稿中关于机组讨论观测内容的具体信息**。\n\n检索到的相关文件包括阿波罗 17 号机组科学汇报（1973年1月8日）[1]和技术汇报（1973年1月4日）[3]，但上下文仅显示了文件标题和索引信息，未包含任何关于观测讨论的正文内容。其他文件涉及天空实验室（Skylab）任务中的目击事件[2][4]或2023年的民间报告[5]，与阿波罗 17 号任务无关。\n\n因此，无法基于现有上下文回答阿波罗 17 号机组在转录稿中讨论了哪些与观测相关的内容。",
+    "contexts": [
+      "[1] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973.pdf p.1) [高可信度]\nmSC-07632\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\n水 APOLLO 17CREW DEBRIEFINGFOR SCIENCE\nJANUARY 8,1973\nPREPARED BY SCIENCE REQUIREMENTS BRANCH PLANETARY AND EARTH SCIENCES DIVISION\nINDEXING DATA\nDATE OPR 工PGMSUBJECT SIGNATORLOC 1-8-73M5CM5C-07632BAP0 NS 08044F\nMANNED SPACECRAFT CENTER HOUSTON,TEXAS\ns1-481238\n\n---\n\n[2] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.7) [高可信度]\n20.0VISUAL SIGHTINGS\nLOUSMA Let's talk about visual sightings. Any comments on countdown.\nYou saw your way to the booster or you didn't see that.\nVisual sighting no problem there.\nBEAN You might want to talk about the visual sightings on that\norbit when Owen and Jack saw the satellite.\nLOUSMA Yes，let's go through countdown. Any visual sightings on\ncountdown that were significant? We saw the swing arm go\naway and all that kind of thing.\nPowered Flight: I watched the booster protector cover go\n\n---\n\n[3] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date.\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[4] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.10) [高可信度]\nmission.\nOne other area of unusual events that we reported on the dump\ntapes was that on occasion we saw some lights flashing outside\nwith very a definite motion relative to ours. We presumed that\nthey were other pieces of Skylab，or possibly other satellites.\nWe reported our two or three sightings of that kind as soon as\nthey occurred. We have no special comments concerning them,\nGIE.SON (CCNT'D)\nCAFR\nCARR\n7-8\n\n---\n\n[5] (dow-uap-d51-email-correspondence-pacific-time-zone-march-2023.pdf p.4) [高可信度]\nThe reporter also commented on behaviors and capabilities they did not directly observe. They stated that the object did not seem to travel along a defined flight path, possess any \"photograph or data collection capabilities,\" emit a \"vapor trail,\" or demonstrate \"cloaking capabilities.\"\nEvent Summary:\nLocation: Pacific Time Zone\nDate: March 2023\nTime of Day: Night\nDuration: Approx. 8 minutes\nReporter Type: Civilian\nObtained by: Personal cellular device\nReported Characteristics:\nAltitude: Not reported"
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973",
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+      "dow-uap-d51-email-correspondence-pacific-time-zone-march-2023"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 12012.81,
+    "citation_accuracy": 0.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_fc_007",
+    "experiment": "E2",
+    "question": "阿波罗 11 号技术汇报解密文件涉及什么？",
+    "answer": "根据已解密的阿波罗 11 号技术汇报文件（1969 年 7 月 31 日），该文件由美国国家航空航天局（NASA）飞行任务操作/飞行机组支持部门编制，属于机密级别（GROUP 4），按规定每 3 年降密一次，12 年后完全解密 [1][2]。文件内容涉及阿波罗 11 号任务的技术汇报，但检索上下文未提供具体的汇报内容细节，仅展示了文件的标题、日期、编制单位及保密/解密说明 [1][2]。",
+    "contexts": [
+      "[1] (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf p.1) [高可信度]\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 11TECHNICALCREW DEBRIEFING\n(U)\nJULY 31,1969\nEPAREDMISSION OPERATICLIGHT CREW SUPPORT DIVISION\nGROUP4\nDowngraded at 3-year ntervals; declassified\nafter 12 years\nThis material within prohibited by\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for itsre lease to persons outside the U.S. Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[2] (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf p.9) [高可信度]\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 11 TECHNICAL\nJULY 31,1969\nREPAREDLIGHT CREW SUPPORT DIVISION\nGROUP4\nDowngraded at 3-year\nintervals;declassified\nafter 12 years\nThis material prohibited by la\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for its re lease to persons outside the U.S.Government should be handled under the provisions of NASA Pclicy Directive 1382.2.\nCENTER\nINDEXING DATA\nCONFIDENTIAL\\_\n94\n\n---\n\n[3] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date.\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[4] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nBE4/5Gcinaoe\nJSC-08053\nSKYLAB 1/2 TECHNICAL CREW DEBRIEFING\nJUNE 30,1973\nPREPARED BY\nTRAINING OFFICE\nCREW TRAINING AND SIMULATION DIVISION\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552). Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas\n\n---\n\n[5] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973.pdf p.1) [高可信度]\nmSC-07632\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\n水 APOLLO 17CREW DEBRIEFINGFOR SCIENCE\nJANUARY 8,1973\nPREPARED BY SCIENCE REQUIREMENTS BRANCH PLANETARY AND EARTH SCIENCES DIVISION\nINDEXING DATA\nDATE OPR 工PGMSUBJECT SIGNATORLOC 1-8-73M5CM5C-07632BAP0 NS 08044F\nMANNED SPACECRAFT CENTER HOUSTON,TEXAS\ns1-481238"
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973",
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 17657.93,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.1951219512195122,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_008",
+    "experiment": "E2",
+    "question": "阿波罗 17 号科学汇报里有哪些实验或科学讨论？",
+    "answer": "根据阿波罗 17 号科学汇报（1973 年 1 月 8 日）的文档标题和索引信息，该汇报由 NASA 行星与地球科学部科学需求处编制，内容涉及阿波罗 17 号乘组在科学任务中的实验与讨论 [1]。但检索到的上下文仅提供了文档的封面和索引数据，未包含具体的实验名称或科学讨论细节，因此无法列出具体的实验项目或讨论内容 [1][2]。其他检索结果（如墨西哥国会听证会、太平洋时区 UAP 报告）与阿波罗 17 号科学汇报无关 [3][4][5]。",
+    "contexts": [
+      "[1] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973.pdf p.1) [高可信度]\nmSC-07632\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\n水 APOLLO 17CREW DEBRIEFINGFOR SCIENCE\nJANUARY 8,1973\nPREPARED BY SCIENCE REQUIREMENTS BRANCH PLANETARY AND EARTH SCIENCES DIVISION\nINDEXING DATA\nDATE OPR 工PGMSUBJECT SIGNATORLOC 1-8-73M5CM5C-07632BAP0 NS 08044F\nMANNED SPACECRAFT CENTER HOUSTON,TEXAS\ns1-481238\n\n---\n\n[2] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date.\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[3] (059uap00013.pdf p.6) [高可信度]\nthehearing,Graves lamented thedisplay tookaway from hisand otherpilots' experienceswith UAPand expressed disappointmentwith Maussan's \"unsubstantiated stunt.\"Scientistshavediscredited previousallegedalien corpsesMaussanpresentedasevidenceofalien life.\nSignature: SALAZAR\nPage6of7\n\n---\n\n[4] (059uap00013.pdf p.5) [高可信度]\n. Congress.The hearingwas todebate languageon UAPinthe Aerial Space ProtectionLawwhich,ifapproved,wouldmakeMexicothefirstcountry to formallyacknowledge thepresenceofalien lifeon Earth.Expertsasked legislators to recognize UAP,guarantee airspacesecurity,andallow UAP tobe studied.Expertsalsopresented to Congress twoallegedaliencorpsesand videos ofMexican pilots'encounterswith fast-movingflyingobjectsduringflight.After\n\n---\n\n[5] (dow-uap-d51-email-correspondence-pacific-time-zone-march-2023.pdf p.4) [高可信度]\nThe reporter also commented on behaviors and capabilities they did not directly observe. They stated that the object did not seem to travel along a defined flight path, possess any \"photograph or data collection capabilities,\" emit a \"vapor trail,\" or demonstrate \"cloaking capabilities.\"\nEvent Summary:\nLocation: Pacific Time Zone\nDate: March 2023\nTime of Day: Night\nDuration: Approx. 8 minutes\nReporter Type: Civilian\nObtained by: Personal cellular device\nReported Characteristics:\nAltitude: Not reported"
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "059uap00013",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+      "dow-uap-d51-email-correspondence-pacific-time-zone-march-2023"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 8227.02,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.15789473684210528,
+    "faithfulness": 0.8571428571428571,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_009",
+    "experiment": "E2",
+    "question": "阿波罗 17 号技术汇报与科学汇报有什么区别？",
+    "answer": "根据现有检索上下文，阿波罗 17 号的技术汇报（Technical Crew Debriefing）与科学汇报（Crew Debriefing for Science）在文件编号、编制部门、日期和内容侧重上存在明确区别：\n\n1. **文件编号与编制部门不同**：  \n   - 科学汇报的文件编号为 MSC-07632，由行星与地球科学部（Planetary and Earth Sciences Division）的科学需求处（Science Requirements Branch）编制 [1]。  \n   - 技术汇报的文件编号为 MSC-07631，由训练办公室（Training Office）的乘员训练与模拟部（Crew Training and Simulation Division）编制 [2]。\n\n2. **日期不同**：  \n   - 科学汇报的日期为 1973 年 1 月 8 日 [1]。  \n   - 技术汇报的日期为 1973 年 1 月 4 日 [2]。\n\n3. **内容侧重不同**：  \n   - 科学汇报标题明确为“Apollo 17 Crew Debriefing for Science”，聚焦于科学任务相关的汇报 [1]。  \n   - 技术汇报标题为“Apollo 17 Technical Crew Debriefing (U)”，聚焦于技术操作方面的汇报，且文件标注为机密（U），并说明 90 天后自动解密 [2]。\n\n此外，技术汇报文件还包含“可能根据《信息自由法》免于公开披露”的声明，而科学汇报文件未出现类似标注 [1][2]。",
+    "contexts": [
+      "[1] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973.pdf p.1) [高可信度]\nmSC-07632\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\n水 APOLLO 17CREW DEBRIEFINGFOR SCIENCE\nJANUARY 8,1973\nPREPARED BY SCIENCE REQUIREMENTS BRANCH PLANETARY AND EARTH SCIENCES DIVISION\nINDEXING DATA\nDATE OPR 工PGMSUBJECT SIGNATORLOC 1-8-73M5CM5C-07632BAP0 NS 08044F\nMANNED SPACECRAFT CENTER HOUSTON,TEXAS\ns1-481238\n\n---\n\n[2] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date.\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[3] (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf p.1) [高可信度]\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 11TECHNICALCREW DEBRIEFING\n(U)\nJULY 31,1969\nEPAREDMISSION OPERATICLIGHT CREW SUPPORT DIVISION\nGROUP4\nDowngraded at 3-year ntervals; declassified\nafter 12 years\nThis material within prohibited by\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for itsre lease to persons outside the U.S. Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[4] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.4) [高可信度]\nJSC-08478\nSKYLAB 1/3 TECHNICAL CREW DEBRIEFING\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas OCTOBER 4, 1973\n\n---\n\n[5] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nBE4/5Gcinaoe\nJSC-08053\nSKYLAB 1/2 TECHNICAL CREW DEBRIEFING\nJUNE 30,1973\nPREPARED BY\nTRAINING OFFICE\nCREW TRAINING AND SIMULATION DIVISION\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552). Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas"
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973",
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 5920.75,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.13513513513513514,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_010",
+    "experiment": "E2",
+    "question": "天空实验室 1973 技术汇报解密文件的主题是什么？",
+    "answer": "根据解密文件，1973年天空实验室技术汇报解密文件的主题是 **天空实验室任务的技术性机组汇报**，具体包括：\n\n- **天空实验室 1/2 技术机组汇报**（1973年6月30日）[1]\n- **天空实验室 1/3 技术机组汇报**（1973年10月4日）[2]\n- **天空实验室 1/4 技术机组汇报**（1974年2月22日）[3]\n\n这些文件均由 NASA 林登·B·约翰逊航天中心的训练办公室/机组训练与模拟部门编制，内容涉及天空实验室各次任务的机组技术汇报。",
+    "contexts": [
+      "[1] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nBE4/5Gcinaoe\nJSC-08053\nSKYLAB 1/2 TECHNICAL CREW DEBRIEFING\nJUNE 30,1973\nPREPARED BY\nTRAINING OFFICE\nCREW TRAINING AND SIMULATION DIVISION\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552). Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas\n\n---\n\n[2] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.4) [高可信度]\nJSC-08478\nSKYLAB 1/3 TECHNICAL CREW DEBRIEFING\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas OCTOBER 4, 1973\n\n---\n\n[3] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.9) [高可信度]\nJSC-08809\nSKYLAB 1/4\nTECHNICAL\nCREW DEBRIEFING\nFEBRUARY 22,1974\nPART\nPREPARED BY TRAINING OFFICE CREW TRAINING AND PROCEDURES DIVISION\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552)． Requests for its release to persons outside the U. S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas\n\n---\n\n[4] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date.\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[5] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973.pdf p.1) [高可信度]\nmSC-07632\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\n水 APOLLO 17CREW DEBRIEFINGFOR SCIENCE\nJANUARY 8,1973\nPREPARED BY SCIENCE REQUIREMENTS BRANCH PLANETARY AND EARTH SCIENCES DIVISION\nINDEXING DATA\nDATE OPR 工PGMSUBJECT SIGNATORLOC 1-8-73M5CM5C-07632BAP0 NS 08044F\nMANNED SPACECRAFT CENTER HOUSTON,TEXAS\ns1-481238"
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973",
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 5072.12,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.06896551724137932,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_011",
+    "experiment": "E2",
+    "question": "Western US UAP 目击证词描述了什么样的物体？",
+    "answer": "根据美国西部UAP目击事件的证词，两名联邦执法特工（USPER5和USPER6）描述了一个发光的橙色球体，距离约500-600米，悬停在靠近岩石尖顶的位置 [2]。该物体大小难以确定，但外观类似“小型直升机驾驶舱”，AARO后来评估其直径在12-18米之间 [4]。USPER6从后方观察时描述其为“一条细线”，而USPER5则称其“几乎像一个轮廓模糊的深色风筝形状，两侧有一定弧度” [3]。目击者无法清晰看到除发光球体外的其他结构，但USPER6注意到物体下方“似乎有一个小轴或类似物连接到岩层” [4]。物体未发出任何可察觉的声音，悬停时“似乎没有阻力或移动，像是被悬挂着”，目击持续约一分钟 [5]。",
+    "contexts": [
+      "[1] (059uap00013.pdf p.5) [高可信度]\n11.(U) Congress heard testimony on unidentified aerial phenomenon (UAP) September12,fromexperts includingfromMexican journalistJaimeMaussan andformer U.S.Navy pilot RyanGraves,whopreviouslytestifiedbeforetheU.S\n\n---\n\n[2] (western_us_event_slides_5.08.2026.pdf p.2) [高可信度]\nTwo federal law enforcement special agents (USPER5 and USPER6) witness a glowing orange orb at a distance of “approximately 500-600 meters,”\\* where it was perched close to a rock pinnacle\n\n---\n\n[3] (western_us_event_slides_5.08.2026.pdf p.3) [高可信度]\n. USPER6 described the object as a “thin line,” from the back whereas the other agent (USPER5) stated that “it almost looked like an ill defined, dark kite shape that had some rounded width to the sides.”\\*\n\n---\n\n[4] (western_us_event_slides_5.08.2026.pdf p.2) [高可信度]\n. Size was difficult to determine, but it appeared to be similar in size to a “small helicopter cockpit.”\\*\\* Witnesses were unable to clearly see any structure other than the glowing orb, though USPER6 noted that the object “did almost appear it might have had a small spindle or something connecting it from underneath to the rock formation.” Witnesses stated that the object did not emit any noticeable sound\n\n---\n\n[5] (western_us_event_slides_5.08.2026.pdf p.2) [高可信度]\nUSPER6 stated the object “seemed to be hovering with zero resistance or movement, or to be suspended…” The sighting lasted “about a minute.”\n\\* Measurements later gathered by AARO assess the object to have been \\~1050 meters away from the observers.\n\\*\\* Measurements later gathered by AARO assess the object to have been between 12-18 meters in diameter."
+    ],
+    "retrieved_doc_ids": [
+      "western_us_event_slides_5.08.2026",
+      "059uap00013"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 5905.36,
+    "citation_accuracy": 0.0,
+    "lexical_overlap": 0.15384615384615385,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_fc_012",
+    "experiment": "E2",
+    "question": "2023 年 9 月 Western US Orbs 解密幻灯主要涉及什么事件？",
+    "answer": "根据现有解密档案，2023年9月Western US Orbs解密幻灯主要涉及美国西部上空出现的多个不明球体（Orbs）事件，具体包括以下关键细节：\n\n- 事件发生在黄昏时分，持续两天，地点位于美国西部 [1]。\n- 目击者（包括裸眼观察者和佩戴夜视镜的飞行员）在约22:27时发现两个大型球体出现在一架呼号为[CALL SIGN1]的飞机附近，位于其西侧且高于旋翼盘 [2]。\n- 在约22:49时，同一目击者观察到西侧出现大量向各方向移动的光点，其中三个明显球体呈三角形编队，数秒后这些球体向下闪烁并消失 [3]。\n- 在约22:02时，另一架呼号为[CALL SIGN1]的飞机抵达坐标后，地面观察哨通过FLiR（前视红外系统）发现一个被描述为“超热”的球体在地面高度悬停，随后向东高速移动，再转向南，并分裂为两个物体 [4]。\n\n这些内容均来自高可信度的解密文件，未提及该事件与任何官方解释或观点流派的关联。",
+    "contexts": [
+      "[1] (western_us_event_slides_5.08.2026.pdf p.1) [高可信度]\n“Orbs Launching Orbs”\nLocation: Western U.S.\n• Time of Day: Dusk (on two separate days)\n\n---\n\n[2] (usper-statement-redacted.pdf p.2) [高可信度]\nAt approximately 2227 hours (possible out of order),in proximity of [SITE CODE NAME] headed south,[WITNESS 1] (naked eye) and the pilots (NVG) spotted two large orbsappear in close proximity to [CALL SlGN1] to the west and above the rotor disk\n\n---\n\n[3] (usper-statement-redacted.pdf p.3) [高可信度]\nSECRET//NOFORN\nAt2249 hours while positioned IVO [SITE CODE NAME],[CALL SIGN1]- [WITNESS 1] (naked eye) and the pilots (NVG) spotted a swarm of lights moving in all directions west of with three distinct orbs ina triangle formation. After several seconds the orbs flared downand lost visual.\n\n---\n\n[4] (usper-statement-redacted.pdf p.1) [高可信度]\nAt2202 hours [CALL SIGN 1] arivedat the aforementioned coordinates and spotted a possible aircraft on the horizon moving away to the west.LP/OP confirmed the sighting then relayed they spotted an orb under FLiR and described as“super-hot' hovering at ground level before heading bearing fromLP/OP.LP/OPreported the orb was heading east and then south at a high rate of speed and then broke into two objects.LP/OP directed [CALL SIGN 1] to head south to [COORDINATES] to intercept.\nSECREI//NOFORN\n\n---\n\n[5] (dow-uap-d50-email-correspondence-indopacom-april-2025.pdf p.2) [高可信度]\nCLASSIFICATION: SECRE\nCLASSIFICATION: SECRE\nHello,\nI wanted to clarify that these tearlines are approved at the UNCLASSIFIED level.\non 10APR25\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 12 SECONDS AT 2353Z, FLYING AT UNKALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\non 11APR25\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 23 SECONDS AT 0007Z, FLYING AT UNK ALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\nThank you,\nInformaƟon Disclosure Analyst\nOfice of the Undersecretary of Defense for Intelligence and Security\n2"
+    ],
+    "retrieved_doc_ids": [
+      "usper-statement-redacted",
+      "western_us_event_slides_5.08.2026",
+      "dow-uap-d50-email-correspondence-indopacom-april-2025"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 7204.75,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.07843137254901959,
+    "faithfulness": 0.9473684210526315,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_fc_013",
+    "experiment": "E2",
+    "question": "印太司令部 2025 年 UAP 相关邮件讨论了什么？",
+    "answer": "根据印太司令部 2025 年 4 月的相关邮件，讨论内容涉及两起美国飞机观察到可能 UAP（不明异常现象）的事件：\n\n- 2025 年 4 月 10 日，美国飞机在 2353Z 时间观察到 1 个可能的 UAP，持续 12 秒，飞行高度和速度未知，未记录到干扰 [2][3]。\n- 2025 年 4 月 11 日，美国飞机在 0007Z 时间观察到 1 个可能的 UAP，持续 23 秒，飞行高度和速度未知，未记录到干扰 [2][3]。\n\n邮件由国防部情报与安全副部长的信息分析员发出，并注明这些信息已批准为“非密”级别 [2][3]。",
+    "contexts": [
+      "[1] (059uap00013.pdf p.5) [高可信度]\n. Congress.The hearingwas todebate languageon UAPinthe Aerial Space ProtectionLawwhich,ifapproved,wouldmakeMexicothefirstcountry to formallyacknowledge thepresenceofalien lifeon Earth.Expertsasked legislators to recognize UAP,guarantee airspacesecurity,andallow UAP tobe studied.Expertsalsopresented to Congress twoallegedaliencorpsesand videos ofMexican pilots'encounterswith fast-movingflyingobjectsduringflight.After\n\n---\n\n[2] (dow-uap-d50-email-correspondence-indopacom-april-2025.pdf p.2) [高可信度]\nCLASSIFICATION: SECRE\nCLASSIFICATION: SECRE\nHello,\nI wanted to clarify that these tearlines are approved at the UNCLASSIFIED level.\non 10APR25\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 12 SECONDS AT 2353Z, FLYING AT UNKALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\non 11APR25\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 23 SECONDS AT 0007Z, FLYING AT UNK ALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\nThank you,\nInformaƟon Disclosure Analyst\nOfice of the Undersecretary of Defense for Intelligence and Security\n2\n\n---\n\n[3] (dow-uap-d50-email-correspondence-indopacom-april-2025.pdf) [高可信度]\non 10APR25\n//UNCLASSIFIED//\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 12 SECONDS AT 2353Z, FLYING AT UNKALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\n//UNCLASSIFIED//\n![](images/aa12753445ebebd859fc5491694730c5831034b1f1d76e81d9005edceb24b658.jpg)\non 11APR25\n//UNCLASSIFIED//\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 23 SECONDS AT 0007Z, FLYING AT UNK ALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\n//UNCLASSIFIED//\nThank you,\n\n---\n\n[4] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf p.1) [高可信度]\n1.EMBASSYJANUARY28RECEIVEDINFORMALINQUIRYFROM PNGNATIONALINTELLIGENCEORGANIZATION(NIO)CONCERNING REPORTEDSIGHTINGSOFHIGH-ALTITUDE,HIGH-SPEEDAIRCRAFT OVERPNGDURINGEVENINGJANUARY24.MATTERCAMETO NIO'SATTENTIONWHENITSOFFICERINWEWAKREPORTEDLOCAL RESIDENTSHADBEENFRIGHTENEDBYOVERFLIGHTS,WHICHLED TOTHEPROVINCIALPREMIER'SCALLINGOFAPUBLICMEETING ONTHESUBJECTATTENDEDBYTHEPRIMEMINISTERWHOWAS WEEKENDINGINHISELECTORALDISTRICT.\n\n---\n\n[5] (059uap00013.pdf p.2) [高可信度]\n4.(SBU)The INEcouncilapproved thedesignationof presidentsandmembersof keyINEcommissionsSeptember9whowilloverseethe2024 elections.Aftera contentious sessionwhere some councilors seemedat oddsonthedesignations (pro-MORENA councilorsopposinganti-MORENA councilors,accordingto analysts),INEagreed on themakeup of the commissions thatwillbein placeuntil September2024.AnalystsconsideredthedesignationsadefeatforMORENA because,although its blocobtainedthe presidencyof key commissions(for"
+    ],
+    "retrieved_doc_ids": [
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985",
+      "059uap00013",
+      "dow-uap-d50-email-correspondence-indopacom-april-2025"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 5136.24,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.24390243902439024,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_014",
+    "experiment": "E2",
+    "question": "2023 年太平洋时区 UAP 邮件 correspondence 是什么内容？",
+    "answer": "根据检索到的官方解密文件，2023年3月太平洋时区（Pacific Time Zone）的UAP邮件通信内容如下：\n\n该事件发生在夜间，持续约8分钟，报告者为平民，通过个人手机设备获取信息。报告者描述该物体没有沿明确的飞行路径移动，不具备“拍照或数据收集能力”，未产生“蒸汽尾迹”，也未展现“隐形能力”。报告未提供该物体的高度信息。[1]\n\n此外，报告者还补充了他们并未直接观察到的行为和能力，指出该物体似乎没有遵循定义的飞行路径。[1]",
+    "contexts": [
+      "[1] (dow-uap-d51-email-correspondence-pacific-time-zone-march-2023.pdf p.4) [高可信度]\nThe reporter also commented on behaviors and capabilities they did not directly observe. They stated that the object did not seem to travel along a defined flight path, possess any \"photograph or data collection capabilities,\" emit a \"vapor trail,\" or demonstrate \"cloaking capabilities.\"\nEvent Summary:\nLocation: Pacific Time Zone\nDate: March 2023\nTime of Day: Night\nDuration: Approx. 8 minutes\nReporter Type: Civilian\nObtained by: Personal cellular device\nReported Characteristics:\nAltitude: Not reported\n\n---\n\n[2] (dow-uap-d50-email-correspondence-indopacom-april-2025.pdf p.2) [高可信度]\nCLASSIFICATION: SECRE\nCLASSIFICATION: SECRE\nHello,\nI wanted to clarify that these tearlines are approved at the UNCLASSIFIED level.\non 10APR25\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 12 SECONDS AT 2353Z, FLYING AT UNKALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\non 11APR25\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 23 SECONDS AT 0007Z, FLYING AT UNK ALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\nThank you,\nInformaƟon Disclosure Analyst\nOfice of the Undersecretary of Defense for Intelligence and Security\n2\n\n---\n\n[3] (dow-uap-d50-email-correspondence-indopacom-april-2025.pdf) [高可信度]\non 10APR25\n//UNCLASSIFIED//\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 12 SECONDS AT 2353Z, FLYING AT UNKALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\n//UNCLASSIFIED//\n![](images/aa12753445ebebd859fc5491694730c5831034b1f1d76e81d9005edceb24b658.jpg)\non 11APR25\n//UNCLASSIFIED//\nUS AIRCRAFT OBSERVED 1X POSS UAP FOR 23 SECONDS AT 0007Z, FLYING AT UNK ALTITUDE AND UNK SPEED, NO INTERFERENCE WAS NOTED.\n//UNCLASSIFIED//\nThank you,\n\n---\n\n[4] (nasa-uap-d1-apollo-12-transcript-1969.pdf) [高可信度]\n. Break.Yankee Clipper,if you will go Poo and ACCEPT,we have an uplink. 05192120 CMP All yours. 05192314 CDR-LM Houston,you got the lift-off time for me？ 05192320 cC Stand by. 05192339 CC Intrepid,Houston.Your lift-off time is\n\n---\n\n[5] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf p.2) [高可信度]\n3.BASEDONOURRECORDSANDTELCONWITH43SW,WEHAVE TOLDNIOWEKNEWOFNOB-52OVERFLIGHTSANDNOU.S. AIRCRAFTINPNGAIRSPACEONJANUARY24.\n4.ALTHOUGHINFORMATIONPROVIDEDUSONTHESESIGHTINGS ISVERYSKETCHYANDSOURCESWEREUNSUREOFTHE\nDIRECTIONSINWHICHAIRCRAFTWEREFLYING,WEWOULDMOST APPRECIATECONFIRMATIONOFPARA3ABOVEANDANYLIGHT YOUMIGHTTHROWONTHESEREPORTS.\nGARDNER\nNNN"
+    ],
+    "retrieved_doc_ids": [
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985",
+      "nasa-uap-d1-apollo-12-transcript-1969",
+      "dow-uap-d50-email-correspondence-indopacom-april-2025",
+      "dow-uap-d51-email-correspondence-pacific-time-zone-march-2023"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 5066.41,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_fc_015",
+    "experiment": "E2",
+    "question": "1948–1955 情报档案 collection 文件涉及哪些机构行动？",
+    "answer": "根据 1948–1955 情报档案 collection 文件，涉及以下机构行动：\n\n- **美国国家安全委员会（NATIONAL SECURITY COUNCIL）**、**白宫副总统办公室（WHITE HOUSE OF THE VICE PRESIDENT）**、**国家情报总监（DNI）**、**中央情报局（CIA）**、**国防情报局（DIA）**、**美国北方司令部（HQUSNORTHCOM）**、**国土安全部（DEPTOF HOMELAND SECURITY）**、**司法部（DEPTOF JUSTICE）**、**美国南方司令部（HQUSSOUTHCOM）**、**西半球事务外交邮袋（WESTERN HEMISPHERE AFFAIRS DIPL POSTS）** 以及 **所有美国领事馆（ALL US CONSULATES）** 等机构被列为文件分发或接收单位 [1]。\n\n- **美国空军（U.S. Air Force）** 情报局（Directorate of Intelligence）负责文件编号与保管，文件按绝密控制编号顺序归档 [5]。\n\n- **欧洲司令部（European Command）** 下属的特别情报组织（special intelligence organization）自成立以来编制了全部报告，并由美国空军欧洲分部（USAFE）于1948年11月4日将这些报告提交给Gen Cabell，供其检查并最终处置 [2]。",
+    "contexts": [
+      "[1] (059uap00013.pdf) [高可信度]\nReleasedBy: Info: MEXICO:Moreno,SergioA NATIONALSECURITYCOUNCILWASHINGTONDCRoutine;WHITEHOUSE OFCOFTHEVICEPRESIDENTWASHINGTONDCRoutine;DNI WASHINGTONDCRoutine;CIAWASHINGTONDCRoutine;DIA WASHINGTONDCRoutine;HQUSNORTHCOMRoutine;DEPTOF HOMELANDSECURITYWASHINGTONDCRoutine;DEPTOFJUSTICE CARACAS,AMEMBASSY WASHINGTONDCRoutine;HQUSSOUTHCOMMIAMIFLRoutine;WESTERN HEMISPHERICAFFAIRSDIPLPOSTSRoutine;ALLUSCONSULATESIN\n\n---\n\n[2] (341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399.pdf p.3) [高可信度]\nUSAFE2 TT1524\nTo Gen Cabell\nWe now have one complete set of all reports prepared by special intelligence organization of the European Command from its conception to present date.We are forwarding these reports for your inspection and final disposition. We are of the opinion that inspection of these reports will lend weight to arguments for allocating Air Force funds to this organization. Advise caution in utilizing these reports as most of them were forwarded as received.\n（END OF ITEM)\nSECREF\n4Nov48\n\n---\n\n[3] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.4) [高可信度]\nJSC-08478\nSKYLAB 1/3 TECHNICAL CREW DEBRIEFING\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas OCTOBER 4, 1973\n\n---\n\n[4] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.1) [高可信度]\nBE4/5Gcinaoe\nJSC-08053\nSKYLAB 1/2 TECHNICAL CREW DEBRIEFING\nJUNE 30,1973\nPREPARED BY\nTRAINING OFFICE\nCREW TRAINING AND SIMULATION DIVISION\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552). Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2.\nNational Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas\n\n---\n\n[5] (341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399.pdf p.1) [高可信度]\nTOP SECREF\nSECURITY INFORMATION\nDirectorate of Intelligenoe Headquarters,U.S.Air Foroe 4B-854 Pentagon Weshington 25,D.C。\nAll documents filed in numerical sequence according to Top Secret Control Numher.\nTOP SECRET SECURITY INFORMATION\nNW90307 Docld:34714985Page1"
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973",
+      "059uap00013",
+      "341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 6329.43,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.027027027027027025,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  }
+]

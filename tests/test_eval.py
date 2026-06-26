@@ -1,0 +1,118 @@
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pytest
+
+from eval.experiments import EXPERIMENTS, get_experiment
+from eval.generate_eval_set import generate_eval_set, save_eval_set
+from eval.metrics import citation_accuracy, lexical_overlap
+from eval.report import aggregate_results, comparison_markdown
+from eval.retrieval_runner import retrieve_for_experiment
+
+
+class TestEvalSetGeneration:
+    def test_generate_100_items_with_quotas(self):
+        items = generate_eval_set(seed=42)
+        assert len(items) == 100
+        counts: dict[str, int] = {}
+        for item in items:
+            counts[item["intent_type"]] = counts.get(item["intent_type"], 0) + 1
+        assert counts["fact_check"] == 40
+        assert counts["opinion"] == 25
+        assert counts["multimodal"] == 12
+        assert counts["graph_query"] == 10
+        assert counts["hybrid"] == 8
+        assert counts["corpus_meta"] == 5
+
+    def test_no_internal_corpus_names_in_questions(self):
+        items = generate_eval_set(seed=42)
+        banned = ("aliens.md", "bashar.md", "multimodal 语料", "aliens 汇编")
+        for item in items:
+            q = item["question"]
+            for phrase in banned:
+                assert phrase not in q, q
+
+    def test_ground_truth_chinese_or_readable(self):
+        items = generate_eval_set(seed=42)
+        for item in items:
+            gt = item["ground_truth"]
+            assert len(gt) > 10
+            # 不应是整段英文 OCR 原文
+            assert not gt.startswith("根据 59_") or "备忘录" in gt or "认为" in gt
+
+    def test_save_and_load_roundtrip(self, tmp_path: Path):
+        items = generate_eval_set(seed=1)[:3]
+        path = tmp_path / "eval_set.json"
+        save_eval_set(path, items)
+        loaded = json.loads(path.read_text(encoding="utf-8"))
+        assert len(loaded) == 3
+        assert loaded[0]["question"]
+
+
+class TestMetrics:
+    def test_citation_accuracy_hit(self):
+        item = {"relevant_doc_ids": ["059uap00011", "bashar"]}
+        hits = [{"doc_id": "059uap00011", "text": "x"}]
+        assert citation_accuracy(item, hits) == 0.5
+
+    def test_lexical_overlap(self):
+        assert lexical_overlap("格鲁吉亚 UFO 电报", "格鲁吉亚 UFO 事件") > 0.3
+
+
+class TestRetrievalRunner:
+    def test_corpus_meta_fast_path(self):
+        spec = get_experiment("E0")
+        item = {
+            "id": "t1",
+            "question": "你包含了哪些外星文明？",
+            "ground_truth": "…",
+            "intent_type": "corpus_meta",
+        }
+        hits, debug = retrieve_for_experiment(spec, item)
+        assert len(hits) >= 2
+        assert debug.get("mode") == "corpus_inventory"
+
+    def test_e0_vs_e4_specs(self):
+        assert get_experiment("E0").reranker is False
+        assert get_experiment("E1").reranker is True
+        assert get_experiment("E4").full_pipeline is True
+
+
+class TestRagasCompat:
+    def test_ragas_importable_with_shim(self):
+        from eval.ragas_compat import ensure_ragas_importable
+
+        ensure_ragas_importable()
+        from ragas import evaluate  # noqa: F401
+
+
+class TestReport:
+    def test_comparison_table(self):
+        summaries = {
+            "E0": {"citation_accuracy_mean": 0.5, "latency_ms_mean": 100.0},
+            "E1": {"citation_accuracy_mean": 0.6, "latency_ms_mean": 200.0},
+        }
+        md = comparison_markdown(summaries)
+        assert "E0" in md and "E1" in md
+        agg = aggregate_results([{"citation_accuracy": 1.0, "latency_ms": 10}])
+        assert agg["citation_accuracy_mean"] == 1.0
+
+
+class TestMergeResults:
+    def test_shard_items_even_split(self):
+        from eval.merge_results import merge_results_by_eval_order, shard_items
+
+        items = [{"id": f"i{n}", "question": "q", "ground_truth": "g"} for n in range(10)]
+        shards = [shard_items(items, k, 4) for k in range(4)]
+        assert sum(len(s) for s in shards) == 10
+        merged = merge_results_by_eval_order(items, shards)
+        assert [r["id"] for r in merged] == [f"i{n}" for n in range(10)]
+
+    def test_parse_shard(self):
+        from eval.merge_results import parse_shard
+
+        assert parse_shard("0/4") == (0, 4)
+        with pytest.raises(ValueError):
+            parse_shard("4/4")

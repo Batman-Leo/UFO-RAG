@@ -1,0 +1,284 @@
+from __future__ import annotations
+
+import math
+import re
+import uuid
+from functools import lru_cache
+from pathlib import Path
+from typing import Any
+
+from qdrant_client.http import models as qmodels
+
+from config.settings import settings
+from etl.image_extract import ImageAsset
+from rag.source_links import resolve_hit_source_url
+from retrieval.vector_store import get_qdrant_client
+
+_QUERY_SHAPE_TERMS: dict[str, tuple[str, ...]] = {
+    "cigar": ("雪茄", "cigar", "雪茄形", "雪茄状", "雪茄型"),
+    "ellipsoid": ("椭圆", "ellipsoid", "椭球", "椭球形"),
+    "tic_tac": ("tic tac", "tic-tac", "tictac", "tic_tac"),
+}
+
+_MISSION_TERMS: dict[str, tuple[str, ...]] = {
+    "Apollo 12": ("apollo 12", "阿波罗12", "阿波罗 12", "apollo12"),
+    "Apollo 17": ("apollo 17", "阿波罗17", "阿波罗 17", "apollo17"),
+}
+
+
+@lru_cache(maxsize=1)
+def _clip_model():
+    import torch
+    from transformers import CLIPModel, CLIPProcessor
+
+    device = settings.clip_device
+    if device == "cuda" and not torch.cuda.is_available():
+        device = "cpu"
+    if device == "mps" and not torch.backends.mps.is_available():
+        device = "cpu"
+
+    model = CLIPModel.from_pretrained(settings.clip_model)
+    processor = CLIPProcessor.from_pretrained(settings.clip_model)
+    model.to(device)
+    model.eval()
+    return model, processor, device
+
+
+def _normalize(vector: list[float]) -> list[float]:
+    norm = math.sqrt(sum(x * x for x in vector))
+    if norm <= 0:
+        return vector
+    return [x / norm for x in vector]
+
+
+def _blend_vectors(a: list[float], b: list[float], *, weight_b: float = 0.45) -> list[float]:
+    weight_a = 1.0 - weight_b
+    blended = [weight_a * x + weight_b * y for x, y in zip(a, b)]
+    return _normalize(blended)
+
+
+def encode_text(query: str) -> list[float]:
+    import torch
+
+    model, processor, device = _clip_model()
+    inputs = processor(text=[query], return_tensors="pt", padding=True, truncation=True)
+    inputs = {k: v.to(device) for k, v in inputs.items()}
+    with torch.no_grad():
+        features = model.get_text_features(**inputs)
+        features = features / features.norm(dim=-1, keepdim=True)
+    return features[0].cpu().tolist()
+
+
+def encode_image(image_path: Path) -> list[float]:
+    import torch
+    from PIL import Image
+
+    model, processor, device = _clip_model()
+    image = Image.open(image_path).convert("RGB")
+    inputs = processor(images=image, return_tensors="pt")
+    inputs = {k: v.to(device) for k, v in inputs.items()}
+    with torch.no_grad():
+        features = model.get_image_features(**inputs)
+        features = features / features.norm(dim=-1, keepdim=True)
+    return features[0].cpu().tolist()
+
+
+def encode_asset(asset: ImageAsset) -> list[float]:
+    """Fuse image + official description so text queries match metadata, not just pixels."""
+    image_vec = encode_image(asset.stored_path)
+    if not asset.caption:
+        return image_vec
+    text_vec = encode_text(asset.caption)
+    return _blend_vectors(image_vec, text_vec)
+
+
+def detect_query_shapes(query: str) -> set[str]:
+    lower = query.lower()
+    found: set[str] = set()
+    for shape, terms in _QUERY_SHAPE_TERMS.items():
+        if any(term in lower or term in query for term in terms):
+            found.add(shape)
+    return found
+
+
+def detect_query_mission(query: str) -> str | None:
+    lower = query.lower()
+    for mission, terms in _MISSION_TERMS.items():
+        if any(term in lower or term in query for term in terms):
+            return mission
+    return None
+
+
+def _passes_shape_filter(payload: dict[str, Any], query_shapes: set[str]) -> bool:
+    if not query_shapes:
+        return True
+    img_shapes = set(payload.get("shapes") or [])
+    return bool(img_shapes & query_shapes)
+
+
+def _passes_mission_filter(payload: dict[str, Any], query_mission: str | None) -> bool:
+    if not query_mission:
+        return True
+    return payload.get("mission") == query_mission
+
+
+def _passes_exclusion_filter(
+    payload: dict[str, Any],
+    exclude_missions: set[str] | None,
+) -> bool:
+    if not exclude_missions:
+        return True
+    mission = payload.get("mission")
+    if mission and mission in exclude_missions:
+        return False
+    asset_url = str(payload.get("asset_url") or "").lower()
+    if "apollo-12" in asset_url and "Apollo 12" in exclude_missions:
+        return False
+    if "apollo-17" in asset_url and "Apollo 17" in exclude_missions:
+        return False
+    return True
+
+
+def _format_hit_text(payload: dict[str, Any]) -> str:
+    title = payload.get("title_zh") or payload.get("title") or payload.get("source_doc") or "UAP image"
+    desc = payload.get("description_zh") or payload.get("caption") or ""
+    agency = payload.get("agency") or ""
+    parts = [title]
+    if agency:
+        parts.append(f"来源: {agency}")
+    if desc:
+        parts.append(desc)
+    return "\n\n".join(parts)
+
+
+class ImageVectorStore:
+    def __init__(self) -> None:
+        self.collection = settings.qdrant_images_collection
+        self.client = get_qdrant_client()
+
+    def ensure_collection(self, vector_size: int = 512) -> None:
+        if self.client.collection_exists(self.collection):
+            return
+        self.client.create_collection(
+            collection_name=self.collection,
+            vectors_config=qmodels.VectorParams(
+                size=vector_size,
+                distance=qmodels.Distance.COSINE,
+            ),
+        )
+
+    def upsert_assets(self, assets: list[ImageAsset]) -> int:
+        if not assets:
+            return 0
+        sample = encode_asset(assets[0])
+        self.ensure_collection(len(sample))
+
+        points = []
+        for asset in assets:
+            vector = encode_asset(asset)
+            payload = {
+                "asset_id": asset.asset_id,
+                "asset_url": str(asset.stored_path.relative_to(settings.project_root)),
+                "source_doc": asset.source_doc,
+                "page": asset.page,
+                "caption": asset.caption,
+                "title": asset.title,
+                "title_zh": asset.title_zh,
+                "description_zh": asset.description_zh,
+                "agency": asset.agency,
+                "source_corpus": asset.source_corpus,
+                "mission": asset.mission,
+                "year": asset.year,
+                "shapes": list(asset.shapes),
+                "source_pdf": asset.source_pdf,
+                "source_url": asset.source_url,
+            }
+            point_id = str(uuid.uuid5(uuid.NAMESPACE_DNS, asset.asset_id))
+            points.append(
+                qmodels.PointStruct(id=point_id, vector=vector, payload=payload)
+            )
+        self.client.upsert(collection_name=self.collection, points=points)
+        return len(points)
+
+    def search(
+        self,
+        query: str,
+        *,
+        top_k: int | None = None,
+        exclude_missions: set[str] | list[str] | None = None,
+    ) -> list[dict[str, Any]]:
+        if not settings.multimodal_enabled:
+            return []
+        if not self.client.collection_exists(self.collection):
+            return []
+
+        k = top_k or settings.multimodal_top_k
+        query_shapes = detect_query_shapes(query)
+        query_mission = detect_query_mission(query)
+        excluded = set(exclude_missions or [])
+        vector = encode_text(query)
+        pool_size = max(k * 3, settings.multimodal_top_k * 3, 12)
+        response = self.client.query_points(
+            collection_name=self.collection,
+            query=vector,
+            limit=pool_size,
+            with_payload=True,
+        )
+
+        results: list[dict[str, Any]] = []
+        for hit in response.points:
+            if hit.score < settings.multimodal_min_score:
+                continue
+            payload = hit.payload or {}
+            if not _passes_shape_filter(payload, query_shapes):
+                continue
+            if not _passes_mission_filter(payload, query_mission):
+                continue
+            if not _passes_exclusion_filter(payload, excluded):
+                continue
+            agency = payload.get("agency") or ""
+            title = payload.get("title") or payload.get("source_doc")
+            hit_payload = {
+                "score": hit.score,
+                "text": _format_hit_text(payload),
+                "source": f"{agency} · {title}" if agency else str(title),
+                "page": payload.get("page"),
+                "doc_id": payload.get("source_doc"),
+                "corpus": "multimodal",
+                "source_corpus": payload.get("source_corpus"),
+                "asset_url": payload.get("asset_url"),
+                "asset_id": payload.get("asset_id"),
+                "agency": agency,
+                "title": title,
+                "title_zh": payload.get("title_zh"),
+                "description_zh": payload.get("description_zh"),
+                "mission": payload.get("mission"),
+                "year": payload.get("year"),
+                "shapes": payload.get("shapes") or [],
+                "source_pdf": payload.get("source_pdf"),
+                "source_url": payload.get("source_url"),
+            }
+            hit_payload["source_url"] = resolve_hit_source_url(hit_payload)
+            results.append(hit_payload)
+            if len(results) >= k:
+                break
+        return results
+
+    def count(self) -> int:
+        if not self.client.collection_exists(self.collection):
+            return 0
+        info = self.client.get_collection(self.collection)
+        return info.points_count or 0
+
+
+def multimodal_search(
+    query: str,
+    *,
+    top_k: int | None = None,
+    exclude_missions: set[str] | list[str] | None = None,
+) -> list[dict[str, Any]]:
+    return ImageVectorStore().search(
+        query,
+        top_k=top_k,
+        exclude_missions=exclude_missions,
+    )

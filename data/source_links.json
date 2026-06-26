@@ -1,0 +1,24 @@
+{
+  "documents": {
+    "59_214434_sp_16_7.18.1963": "https://www.war.gov/medialink/ufo/release_1/59_214434_sp_16_7.18.1963.pdf",
+    "059uap00011": "https://www.war.gov/medialink/ufo/release_1/059uap00011.pdf",
+    "059uap00013": "https://www.war.gov/medialink/ufo/release_1/059uap00013.pdf",
+    "western_us_event_slides_5.08.2026": "https://www.war.gov/medialink/ufo/release_1/western_us_event_slides_5.08.2026.pdf",
+    "nasa-uap-d2-apollo-17-transcript-1972": "https://www.war.gov/medialink/ufo/release_1/nasa-uap-d2-apollo-17-transcript-1972.pdf",
+    "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969": "https://www.war.gov/medialink/ufo/release_1/nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf"
+  },
+  "images": {
+    "2024-04-30-composite-sketch.jpg": {
+      "url": "https://www.war.gov/UFO/?search=bronze#FBI-September-2023-Sighting-Composite-Sketch",
+      "label": "September 2023 ellipsoid UAP composite sketch"
+    },
+    "FBI-UAP-D003_Digital-Rendering_Unresolved-UAP-Report_ColoradoSprings_2022.jpeg": {
+      "url": "https://www.war.gov/ufo/#FBI-UAP-D003-Digital-Rendering-Unresolved-UAP-Report-Colorado-Springs-2022",
+      "label": "FBI D003 Colorado Springs digital rendering"
+    },
+    "nasa-uap-vm6-apollo-17-1972.jpg": {
+      "url": "https://www.war.gov/medialink/ufo/release_1/nasa-uap-d2-apollo-17-transcript-1972.pdf",
+      "label": "NASA Apollo 17 transcript release"
+    }
+  }
+}

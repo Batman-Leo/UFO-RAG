@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Data & artifacts
+data/raw/**/*.pdf
+data/raw/**/*.docx
+data/processed/*
+!data/processed/.gitkeep
+data/qdrant_storage/
+data/assets/*
+!data/assets/.gitkeep
+data/eval/results/*
+!data/eval/.gitkeep
+
+# MinerU output
+.mineru_cache/
+data/mineru_output/
+
+# Models cache (sentence-transformers / huggingface)
+.cache/
+models/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Chainlit local thread DB
+.chainlit/chat_history.db
+
+PROJECT_PLAN.md

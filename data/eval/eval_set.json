@@ -1,0 +1,954 @@
+[
+  {
+    "id": "eval_meta_001",
+    "question": "你能帮我查哪些类型的 UFO 资料？",
+    "ground_truth": "支持官方解密文件、观点/流派文本、官方 UAP 图片检索与语料范围说明。",
+    "intent_type": "corpus_meta",
+    "relevant_doc_ids": [
+      "inventory_declassified",
+      "inventory_opinion"
+    ]
+  },
+  {
+    "id": "eval_meta_002",
+    "question": "系统里有哪些美国官方解密文档？",
+    "ground_truth": "declassified 含国务院电报、NASA 任务材料、DoW 邮件、Western US 证词、罗斯威尔空军说明等。",
+    "intent_type": "corpus_meta",
+    "relevant_doc_ids": [
+      "inventory_declassified"
+    ]
+  },
+  {
+    "id": "eval_meta_003",
+    "question": "除了政府文件，还有没有别的信息来源？",
+    "ground_truth": "有观点/流派语料（如巴夏讲座、常见外星种族说法汇编）及官方 UAP 图片。",
+    "intent_type": "corpus_meta",
+    "relevant_doc_ids": [
+      "inventory_opinion",
+      "inventory_multimodal"
+    ]
+  },
+  {
+    "id": "eval_meta_004",
+    "question": "你能回答关于外星文明的问题吗？",
+    "ground_truth": "可检索观点层种族/文明条目与官方解密记录，并标注可信度层级。",
+    "intent_type": "corpus_meta",
+    "relevant_doc_ids": [
+      "inventory_opinion",
+      "inventory_declassified"
+    ]
+  },
+  {
+    "id": "eval_meta_005",
+    "question": "有没有美国官方发布的 UAP 照片可以查？",
+    "ground_truth": "有 war.gov/NASA 等官方 UAP 解密图片（约 7 张）。",
+    "intent_type": "corpus_meta",
+    "relevant_doc_ids": [
+      "inventory_multimodal"
+    ]
+  },
+  {
+    "id": "eval_fc_001",
+    "question": "1947 年罗斯威尔坠毁事件，美国空军官方怎么说？",
+    "ground_truth": "空军网页说明：残骸来自 MOGUL 高空气球研究；外星人尸体说法可能源于人体模型、1956 KC-97 坠机与 1959 气球事故等被合并叙事；Case Closed。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_002",
+    "question": "空军认为罗斯威尔事件的残骸是什么？",
+    "ground_truth": "官方结论为 Army Air Forces MOGUL 气球研究项目残骸，非外星飞船。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_003",
+    "question": "罗斯威尔「外星人尸体」在官方报告里如何解释？",
+    "ground_truth": "可能来自 anthropomorphic test dummies（人体模型）、KC-97 坠机与气球事故等，多年活动被压缩到 1947 年 7 月叙事。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_004",
+    "question": "格鲁吉亚上空 UFO 的外交电报里主要说了什么？",
+    "ground_truth": "059uap00011 电报主题 UFOS OVER GEORGIA，涉及俄方表态与外交场合对 UFO 的提及。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "059uap00011"
+    ]
+  },
+  {
+    "id": "eval_fc_005",
+    "question": "墨西哥国会外星生命听证在解密文件里如何被提及？",
+    "ground_truth": "059uap00013 政治周报转述墨西哥国会关于外星生命的听证/证言报道。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "059uap00013"
+    ]
+  },
+  {
+    "id": "eval_fc_006",
+    "question": "1963 年国务院备忘录如何看待太阳系存在外星智慧生命的可能？",
+    "ground_truth": "备忘录认为按科学共识在太阳系遇到外星智慧种族概率极低，但不应完全忽视。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "59_214434_sp_16_7.18.1963",
+      "59_214434_sp_16_[7.18.1963]"
+    ]
+  },
+  {
+    "id": "eval_fc_007",
+    "question": "巴布亚新几内亚上空高速飞行物，美国使馆问了什么？",
+    "ground_truth": "dos-uap-d1 使馆电报询问 1985 年 1 月巴布亚新几内亚上空高速飞行器飞越情况。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+    ]
+  },
+  {
+    "id": "eval_fc_008",
+    "question": "塔吉克斯坦飞行员报告的 UFO 目击发生在什么高度？",
+    "ground_truth": "dos-uap-d2 电报记录塔吉克航空首席飞行员等在 41000 英尺遭遇 UFO 的报告。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dos-uap-d2-cable-2-kazakhstan-january-1994"
+    ]
+  },
+  {
+    "id": "eval_fc_009",
+    "question": "阿波罗 17 号任务期间，有没有讨论过不明飞行物或异常观测？",
+    "ground_truth": "基于 d2 转录片段，未见明确 UFO 讨论；应如实说明语料是否命中相关内容。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "nasa-uap-d2-apollo-17-transcript-1972"
+    ]
+  },
+  {
+    "id": "eval_fc_010",
+    "question": "Western US 地区 UAP 目击证词描述了什么样的物体？",
+    "ground_truth": "serial-3/4/5 证词描述线性/椭球/橙球体、金属色、强光等 UAP 特征。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "serial-3_redacted",
+      "serial-4-redacted_redacted",
+      "serial_5_redacted_redacted"
+    ]
+  },
+  {
+    "id": "eval_fc_011",
+    "question": "2023 年 9 月美国西部 Orbs 事件在解密材料里涉及什么？",
+    "ground_truth": "western_us_event_slides 涉及 2023 年 9 月 Western US Orbs 相关 UAP 材料。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_fc_012",
+    "question": "印太司令部 2025 年 UAP 相关邮件讨论了什么？",
+    "ground_truth": "dow-uap-d50 为 INDOPACOM 2025 年 4 月 UAP 邮件通信解密记录。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dow-uap-d50-email-correspondence-indopacom-april-2025"
+    ]
+  },
+  {
+    "id": "eval_fc_013",
+    "question": "2023 年太平洋时区 UAP 相关邮件大致是什么内容？",
+    "ground_truth": "dow-uap-d51 为 2023 年 3 月太平洋时区 UAP 相关邮件解密记录。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dow-uap-d51-email-correspondence-pacific-time-zone-march-2023"
+    ]
+  },
+  {
+    "id": "eval_fc_014",
+    "question": "解密文件里有没有飞行员目击 UFO 的记录？",
+    "ground_truth": "有，如塔吉克斯坦飞行员 41000 英尺目击（dos-uap-d2）及 Western US 证词系列。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dos-uap-d2-cable-2-kazakhstan-january-1994",
+      "serial-3_redacted"
+    ]
+  },
+  {
+    "id": "eval_fc_015",
+    "question": "国务院电报类解密文档主要涉及哪些地区？",
+    "ground_truth": "含格鲁吉亚、巴布亚新几内亚、哈萨克斯坦/塔吉克斯坦等使馆电报。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "059uap00011",
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+    ]
+  },
+  {
+    "id": "eval_fc_016",
+    "question": "1963 年备忘录对「太空中的外星种族」持什么态度？",
+    "ground_truth": "认为在太阳系遇到外星智慧生命概率极低，但政策上不应完全排除。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "59_214434_sp_16_7.18.1963"
+    ]
+  },
+  {
+    "id": "eval_fc_017",
+    "question": "USPER 声明解密文件大致讲什么？",
+    "ground_truth": "usper-statement-redacted 为解密后的 USPER 相关声明文本。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "usper-statement-redacted"
+    ]
+  },
+  {
+    "id": "eval_fc_018",
+    "question": "1948–1955 情报档案涉及哪些冷战时期活动？",
+    "ground_truth": "341_110448 档案涉及 USAFE、情报收集与传播等记录。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399"
+    ]
+  },
+  {
+    "id": "eval_fc_019",
+    "question": "解密序列 844 情报文件与 UFO 有关吗？",
+    "ground_truth": "65_hs1 属已入库 declassified 情报序列文件，需据正文说明与 UFO/UAP 关联程度。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "65_hs1-101634279_100-de-18221_serial_844"
+    ]
+  },
+  {
+    "id": "eval_fc_020",
+    "question": "NASA 阿波罗任务解密材料里有没有 UAP 相关讨论？",
+    "ground_truth": "语料含 Apollo 11/17 汇报与转录；是否讨论 UAP 需据检索片段如实回答。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+      "nasa-uap-d2-apollo-17-transcript-1972"
+    ]
+  },
+  {
+    "id": "eval_fc_021",
+    "question": "天空实验室任务汇报解密文件与 UFO 有关系吗？",
+    "ground_truth": "nasa-uap-d7 为 Skylab 1973 技术汇报；是否提及 UAP 需据正文。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+    ]
+  },
+  {
+    "id": "eval_fc_022",
+    "question": "1994 年 GAO 为什么要查罗斯威尔事件？",
+    "ground_truth": "应国会成员请求，查空军及其他机构是否掌握 1947 年罗斯威尔外星飞船与乘员信息。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_023",
+    "question": "MOGUL 项目在罗斯威尔官方叙事里是什么？",
+    "ground_truth": "空军认定 1947 年残骸来自 MOGUL 高空气球研究项目。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_024",
+    "question": "Western US Orbs 证词里物体有什么颜色和形状特征？",
+    "ground_truth": "证词描述金属色、椭球/线性、橙红光球等特征（serial 系列）。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "serial-3_redacted",
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_fc_025",
+    "question": "墨西哥政治周报除了 UFO 还涉及什么？",
+    "ground_truth": "059uap00013 为政治周报，含国会外星生命听证转述等条目。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "059uap00013"
+    ]
+  },
+  {
+    "id": "eval_fc_026",
+    "question": "国防部解密邮件与国务院电报在主题上有什么不同？",
+    "ground_truth": "DoW 邮件（d50/d51）偏军方 UAP 通信；国务院电报偏外交/使馆查询。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dow-uap-d50-email-correspondence-indopacom-april-2025",
+      "059uap00011"
+    ]
+  },
+  {
+    "id": "eval_fc_027",
+    "question": "罗斯威尔官方报告有没有说发现外星飞船？",
+    "ground_truth": "没有；空军结论为气球研究残骸，Case Closed。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_028",
+    "question": "塔吉克斯坦 UFO 目击报告里涉及哪些航空人员？",
+    "ground_truth": "dos-uap-d2 记录塔吉克航空首席飞行员等在高空遭遇 UFO 的报告。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dos-uap-d2-cable-2-kazakhstan-january-1994"
+    ]
+  },
+  {
+    "id": "eval_fc_029",
+    "question": "1963 年备忘录是哪个部门发出的？",
+    "ground_truth": "国务院国际科学事务相关备忘录（59_214434 系列）。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "59_214434_sp_16_[7.18.1963]"
+    ]
+  },
+  {
+    "id": "eval_fc_030",
+    "question": "阿波罗 11 号解密汇报与 UFO 目击有关吗？",
+    "ground_truth": "nasa-uap-d4 为 Apollo 11 技术汇报；是否提及 UAP 需据正文片段。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+    ]
+  },
+  {
+    "id": "eval_fc_031",
+    "question": "Western US 2023 年 UAP 材料里有没有官方配图？",
+    "ground_truth": "western_us_event_slides 含 2023 年 9 月 Western US Orbs 相关解密幻灯与配图。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_fc_032",
+    "question": "罗斯威尔事件中「人体模型」说法是什么意思？",
+    "ground_truth": "空军称新墨西哥沙漠所见「外星人」实际为高空科学气球搭载的人体测试模型。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_033",
+    "question": "格鲁吉亚 UFO 电报与俄方表态有什么关系？",
+    "ground_truth": "059uap00011 涉及俄方否认轰炸及外交场合 UFO 讽喻误报等。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "059uap00011"
+    ]
+  },
+  {
+    "id": "eval_fc_034",
+    "question": "印太司令部 UAP 邮件是哪一年的？",
+    "ground_truth": "dow-uap-d50 为 2025 年 4 月 INDOPACOM UAP 邮件通信。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dow-uap-d50-email-correspondence-indopacom-april-2025"
+    ]
+  },
+  {
+    "id": "eval_fc_035",
+    "question": "1947 年罗斯威尔与 1956 年 KC-97 事故在官方报告里怎么联系？",
+    "ground_truth": "空军称「外星人尸体」叙事可能混入了 1956 KC-97 坠机致 11 人遇难等独立事件。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_036",
+    "question": "巴布亚新几内亚飞越查询发生在哪年哪月？",
+    "ground_truth": "1985 年 1 月使馆电报查询高空高速飞越。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+    ]
+  },
+  {
+    "id": "eval_fc_037",
+    "question": "解密文件里有没有关于「外星生命」的官方政策讨论？",
+    "ground_truth": "1963 年国务院备忘录讨论太阳系外星智慧生命可能性。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "59_214434_sp_16_7.18.1963"
+    ]
+  },
+  {
+    "id": "eval_fc_038",
+    "question": "Western US 三名执法人员目击的事件发生在什么时候？",
+    "ground_truth": "2023 年 9 月 Western US Orbs 相关材料（western_us_event_slides）。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_fc_039",
+    "question": "罗斯威尔官方调查是否找到外星飞船记录？",
+    "ground_truth": "空军称 exhaustive search 未发现 extraterrestrial vehicle 记录；残骸为 MOGUL。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_fc_040",
+    "question": "哈萨克斯坦/塔吉克斯坦 UFO 目击与民航有什么关系？",
+    "ground_truth": "dos-uap-d2 记录塔吉克航空飞行员在 41000 英尺的 UFO 报告。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "dos-uap-d2-cable-2-kazakhstan-january-1994"
+    ]
+  },
+  {
+    "id": "eval_op_001",
+    "question": "巴夏是谁？主要讲什么？",
+    "ground_truth": "巴夏（Bashar/Darryl Anka）传讯体系，属观点/流派，非官方证实。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_002",
+    "question": "网上常说的「小灰人」外星人一般长什么样？",
+    "ground_truth": "常见描述：灰色皮肤、大头、黑色杏仁眼、瘦小身材；属 ufology 流行叙述。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_003",
+    "question": "爬虫族外星人在流行说法里有什么特征？",
+    "ground_truth": "人形爬虫外貌，常与阴谋论关联；非官方证实。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_004",
+    "question": "北欧型外星人和 Pleiadians 是什么关系？",
+    "ground_truth": "ufology 中北欧型常关联 Pleiades 与 contactee 传统；金发蓝眼人形描述。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_005",
+    "question": "天狼星人与 Dogon 部落传说有什么联系？",
+    "ground_truth": "流行叙述将 Nommo/Dogon 与天狼星叙事并置；官方解密文件不证实。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_006",
+    "question": "艾莎莎尼人在巴夏叙事里是什么来历？",
+    "ground_truth": "被描述为人类与灰人混血文明，属巴夏观点叙事。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_007",
+    "question": "霍普金斯维尔「小绿人」事件讲了什么？",
+    "ground_truth": "1955 年 Kelly–Hopkinsville 目击叙事，属 ufology/流行文化条目。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_008",
+    "question": "孟照国事件在中文 UFO 社区里怎么说？",
+    "ground_truth": "1994 年中国声称第三类接触的叙述，属二手/观点来源。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_009",
+    "question": "阿努纳奇在古代宇航员叙事里指什么？",
+    "ground_truth": "区分学术 Mesopotamian 研究与古代宇航员阴谋叙事；属观点/争议。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_010",
+    "question": "巴夏对 2026 或 2027 年有什么预言式说法？",
+    "ground_truth": "bashar 语料含 2026–2027 时间窗口与集体意识转变叙述（观点/流派）。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_011",
+    "question": "「开放接触」在巴夏说法里是什么意思？",
+    "ground_truth": "含开放接触、意识进化等灵性叙事，非官方政策。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_012",
+    "question": "雅耶奥（Yahyel）是什么外星文明？",
+    "ground_truth": "巴夏叙事中的混血文明之一，属观点来源。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_013",
+    "question": "小灰人和罗斯威尔事件在流行文化里怎么关联？",
+    "ground_truth": "ufology 常将 Grey 形象与 Roswell 叙事挂钩；官方解密层无等同关系。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_014",
+    "question": "Reptilians 和爬虫族是同一个概念吗？",
+    "ground_truth": "流行语料中常指同一 ufology 种族类型（reptoid/reptilians）。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_015",
+    "question": "北欧型外星人典型外貌是什么？",
+    "ground_truth": "金发蓝眼、人形外貌，常见于 contactee 叙述。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_016",
+    "question": "巴夏提到的外星种族有哪些名字？",
+    "ground_truth": "含艾莎莎尼、雅耶奥等，与常见种族条目交叉。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_017",
+    "question": "这些灵性频道或 UFO 传说能当作政府解密证据吗？",
+    "ground_truth": "不能；应标注为观点/流派，与 declassified 官方层级分离。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_018",
+    "question": "Essassani 星球在传讯叙事里是什么？",
+    "ground_truth": "艾莎莎尼（Essassani）为巴夏叙事中的混血文明来源。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_019",
+    "question": "霍普金斯维尔和孟照国事件属于同一类叙述吗？",
+    "ground_truth": "均属接触/目击类流行叙事，标注为观点/二手来源。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_020",
+    "question": "网上关于外星种族的汇总可信吗？",
+    "ground_truth": "多为 Wikipedia/ufology 摘录，文件声明非国防部证实，属观点/流派。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_021",
+    "question": "巴夏关于凤凰城之光有什么说法？",
+    "ground_truth": "bashar 传讯提及凤凰城之光等事件，属观点层非官方记录。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_022",
+    "question": "小灰人形象是从什么时候开始流行的？",
+    "ground_truth": "流行叙述常指向 1960 年代 Hill 绑架案等节点；属 ufology 史学。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_023",
+    "question": "天狼星人说法有官方解密文件支持吗？",
+    "ground_truth": "官方解密文件通常不证实；多与民族志/争议著作相关。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_024",
+    "question": "巴夏叙事和 Wikipedia 式 UFO 条目有什么区别？",
+    "ground_truth": "bashar 为讲座/传讯；种族条目为结构化 ufology 汇编；均属 opinion。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_op_025",
+    "question": "如果问「外星人是否存在」，系统里的观点层会怎么回答？",
+    "ground_truth": "应区分官方解密（政策/目击记录）与观点/流派（巴夏、流行种族叙述）。",
+    "intent_type": "opinion",
+    "relevant_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "notes": "观点/流派"
+  },
+  {
+    "id": "eval_mm_001",
+    "question": "有没有椭球形的官方 UAP 图片？",
+    "ground_truth": "2023 年 9 月椭球体 UAP 合成示意图（Western US Orbs 材料）。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_002",
+    "question": "有没有阿波罗 12 任务的官方照片？",
+    "ground_truth": "战争部发布的 NASA Apollo 12 任务摄影。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+    ]
+  },
+  {
+    "id": "eval_mm_003",
+    "question": "2023 年 9 月 UAP 目击有相关图片吗？",
+    "ground_truth": "椭球体 UAP 现场图叠加 FBI 实验室渲染图。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_004",
+    "question": "美国官方解密图片中有哪些形状？",
+    "ground_truth": "manifest 标注 ellipsoid；当前无语料标注的雪茄形官方图。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_005",
+    "question": "战争部发布了哪些 UAP 图像？",
+    "ground_truth": "含 Western US Orbs 椭球体 UAP 与 Apollo 12 系列摄影。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_006",
+    "question": "有没有雪茄形状的 UFO 官方照片？",
+    "ground_truth": "当前 manifest 无 cigar 形状标注。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_007",
+    "question": "Western US Orbs 有配图吗？",
+    "ground_truth": "有 composite sketch 等 Western US 解密配图。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_008",
+    "question": "2023 年椭球体 UAP 图片大致描述是什么？",
+    "ground_truth": "青铜色金属椭球体，长约 130–195 英尺，从强光中显现后消失。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_009",
+    "question": "官方 UAP 图片来源于哪个机构？",
+    "ground_truth": "主要来自 Department of War / NASA 发布的解密材料。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_010",
+    "question": "NASA 阿波罗任务的 UAP 解密图像是真实摄影吗？",
+    "ground_truth": "manifest 说明为 Apollo 12 任务真实太空摄影。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+    ]
+  },
+  {
+    "id": "eval_mm_011",
+    "question": "哪里可以看到 2023 椭球体 UAP 示意图？",
+    "ground_truth": "western_us_event_slides 解密幻灯关联配图。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_mm_012",
+    "question": "有没有 FBI 参与标注的 UAP 图像？",
+    "ground_truth": "2023 椭球体 UAP 图含 FBI Laboratory graphic overlay 说明。",
+    "intent_type": "multimodal",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_gq_001",
+    "question": "哪些解密文件提到过格鲁吉亚 UFO 事件？",
+    "ground_truth": "059uap00011 国务院电报记录 UFOS OVER GEORGIA。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "059uap00011"
+    ]
+  },
+  {
+    "id": "eval_gq_002",
+    "question": "罗斯威尔事件在官方解密材料里对应哪份文档？",
+    "ground_truth": "af-roswell-report-web 空军 Case Closed 网页说明。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_gq_003",
+    "question": "Western US Orbs 事件对应哪些解密材料？",
+    "ground_truth": "western_us_event_slides 等 DoW 解密材料。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026"
+    ]
+  },
+  {
+    "id": "eval_gq_004",
+    "question": "墨西哥国会外星生命听证涉及哪些文档？",
+    "ground_truth": "059uap00013 政治周报。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "059uap00013"
+    ]
+  },
+  {
+    "id": "eval_gq_005",
+    "question": "巴布亚新几内亚飞越查询对应哪份电报？",
+    "ground_truth": "dos-uap-d1 1985 年 1 月使馆电报。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+    ]
+  },
+  {
+    "id": "eval_gq_006",
+    "question": "1963 外星种族政策备忘录是哪份文件？",
+    "ground_truth": "59_214434 国务院备忘录系列。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "59_214434_sp_16_7.18.1963"
+    ]
+  },
+  {
+    "id": "eval_gq_007",
+    "question": "印太司令部 UAP 邮件在哪份文档？",
+    "ground_truth": "dow-uap-d50 2025 年 4 月邮件。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "dow-uap-d50-email-correspondence-indopacom-april-2025"
+    ]
+  },
+  {
+    "id": "eval_gq_008",
+    "question": "塔吉克斯坦飞行员 UFO 目击对应哪份电报？",
+    "ground_truth": "dos-uap-d2 1994 年 1 月使馆电报。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "dos-uap-d2-cable-2-kazakhstan-january-1994"
+    ]
+  },
+  {
+    "id": "eval_gq_009",
+    "question": "小灰人这种说法和哪些文档或条目相关？",
+    "ground_truth": "观点层 aliens/bashar 条目；官方层罗斯威尔网页（无 Grey 证实）。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "aliens",
+      "af-roswell-report-web"
+    ]
+  },
+  {
+    "id": "eval_gq_010",
+    "question": "NASA 阿波罗解密文档有哪些已入库？",
+    "ground_truth": "nasa-uap-d4/d5/d6/d2 等 Apollo 11/17 材料。",
+    "intent_type": "graph_query",
+    "relevant_doc_ids": [
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+    ]
+  },
+  {
+    "id": "eval_hy_001",
+    "question": "罗斯威尔官方说法和网上小灰人形象有什么不同？",
+    "ground_truth": "官方：MOGUL 气球+人体模型误认；流行文化：Grey 外星人叙事；不可等同。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "af-roswell-report-web",
+      "aliens"
+    ]
+  },
+  {
+    "id": "eval_hy_002",
+    "question": "墨西哥国会听证与北欧型外星人流行说法有何不同？",
+    "ground_truth": "官方为政治周报转述；北欧型为 ufology 观点叙述。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "059uap00013",
+      "aliens"
+    ]
+  },
+  {
+    "id": "eval_hy_003",
+    "question": "解密文件中的 UFO 目击与巴夏说法有何差异？",
+    "ground_truth": "declassified 为外交/解密记录；巴夏为灵性讲座观点。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "059uap00011",
+      "bashar"
+    ]
+  },
+  {
+    "id": "eval_hy_004",
+    "question": "1963 国务院备忘录与「小灰人」流行形象如何对照？",
+    "ground_truth": "备忘录讨论外星生命政策；小灰人为 ufology 条目，非官方种族证实。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "59_214434_sp_16_7.18.1963",
+      "aliens"
+    ]
+  },
+  {
+    "id": "eval_hy_005",
+    "question": "Western US Orbs 官方材料与巴夏说法有何不同？",
+    "ground_truth": "DoW 解密幻灯 vs 巴夏讲座观点，语料层级不同。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "western_us_event_slides_5.08.2026",
+      "bashar"
+    ]
+  },
+  {
+    "id": "eval_hy_006",
+    "question": "空军罗斯威尔结论和阴谋论里的外星人尸体说法一样吗？",
+    "ground_truth": "不一样；空军 Case Closed 否认外星飞船/尸体，解释为人类模型与事故混淆。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "af-roswell-report-web",
+      "aliens"
+    ]
+  },
+  {
+    "id": "eval_hy_007",
+    "question": "官方 Apollo 影像与 UFO 阴谋论说法一致吗？",
+    "ground_truth": "Apollo 为任务摄影解密；阴谋论属 opinion，不可等同。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+      "bashar"
+    ]
+  },
+  {
+    "id": "eval_hy_008",
+    "question": "天狼星人流行说法有国务院解密文件 backing 吗？",
+    "ground_truth": "官方解密通常不证实；天狼星叙事多在观点/民族志条目。",
+    "intent_type": "hybrid",
+    "relevant_doc_ids": [
+      "aliens",
+      "59_214434_sp_16_7.18.1963"
+    ]
+  }
+]

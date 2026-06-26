@@ -1,0 +1,101 @@
+{
+  "2024-04-30-composite-sketch.jpg": {
+    "title": "September 2023 ellipsoid UAP composite sketch",
+    "title_zh": "2023年9月椭球体UAP合成示意图",
+    "agency": "Department of War (FBI Laboratory graphic overlay)",
+    "source_corpus": "declassified",
+    "source_pdf": "western_us_event_slides_5.08.2026",
+    "mission": null,
+    "year": 2023,
+    "shapes": ["ellipsoid"],
+    "description": "Actual site photo with FBI Lab rendered graphic overlay depicting corroborating eyewitness reports from September 2023 of an apparent ellipsoid bronze metallic object materializing out of a bright light in the sky, 130-195 feet in length, and disappearing instantaneously. Official Department of War UAP disclosure image.",
+    "description_zh": "现场实景照片叠加 FBI 实验室渲染图，呈现 2023 年 9 月多名目击者报告的青铜色金属椭球体 UAP：物体从天空强光中显现，长约 130–195 英尺，随即瞬间消失。战争部官方解密素材。",
+    "source_url": "https://www.war.gov/UFO/?search=bronze#FBI-September-2023-Sighting-Composite-Sketch"
+  },
+  "nasa-uap-vm1-apollo-12-1969.jpg": {
+    "title": "NASA Apollo 12 mission photograph (vm1)",
+    "title_zh": "NASA 阿波罗12号任务照片 (vm1)",
+    "agency": "Department of War / NASA",
+    "source_corpus": "declassified",
+    "source_pdf": "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+    "mission": "Apollo 12",
+    "year": 1969,
+    "shapes": [],
+    "description": "Official Department of War released NASA Apollo 12 mission photograph from 1969 UAP disclosure materials. Authentic Apollo program spaceflight image, not an artist composite or cigar-shaped craft illustration.",
+    "description_zh": "战争部发布的 NASA 阿波罗12号任务真实太空摄影（1969），属 UAP 解密材料中的 Apollo 任务影像，非合成示意图。"
+  },
+  "nasa-uap-vm2-apollo-12-1969.jpg": {
+    "title": "NASA Apollo 12 mission photograph (vm2)",
+    "title_zh": "NASA 阿波罗12号任务照片 (vm2)",
+    "agency": "Department of War / NASA",
+    "source_corpus": "declassified",
+    "source_pdf": "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+    "mission": "Apollo 12",
+    "year": 1969,
+    "shapes": [],
+    "description": "Official Department of War released NASA Apollo 12 mission photograph from 1969 UAP disclosure materials. Authentic Apollo program spaceflight image.",
+    "description_zh": "战争部发布的 NASA 阿波罗12号任务真实太空摄影（1969），UAP 解密 Apollo 影像系列。"
+  },
+  "nasa-uap-vm3-apollo-12-1969.jpg": {
+    "title": "NASA Apollo 12 mission photograph (vm3)",
+    "title_zh": "NASA 阿波罗12号任务照片 (vm3)",
+    "agency": "Department of War / NASA",
+    "source_corpus": "declassified",
+    "source_pdf": "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+    "mission": "Apollo 12",
+    "year": 1969,
+    "shapes": [],
+    "description": "Official Department of War released NASA Apollo 12 mission photograph from 1969 UAP disclosure materials. Authentic Apollo program spaceflight image.",
+    "description_zh": "战争部发布的 NASA 阿波罗12号任务真实太空摄影（1969），UAP 解密 Apollo 影像系列。"
+  },
+  "nasa-uap-vm4-apollo-12-1969.jpg": {
+    "title": "NASA Apollo 12 mission photograph (vm4)",
+    "title_zh": "NASA 阿波罗12号任务照片 (vm4)",
+    "agency": "Department of War / NASA",
+    "source_corpus": "declassified",
+    "source_pdf": "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+    "mission": "Apollo 12",
+    "year": 1969,
+    "shapes": [],
+    "description": "Official Department of War released NASA Apollo 12 mission photograph from 1969 UAP disclosure materials. Authentic Apollo program spaceflight image.",
+    "description_zh": "战争部发布的 NASA 阿波罗12号任务真实太空摄影（1969），UAP 解密 Apollo 影像系列。"
+  },
+  "nasa-uap-vm5-apollo-12-1969.jpg": {
+    "title": "NASA Apollo 12 mission photograph (vm5)",
+    "title_zh": "NASA 阿波罗12号任务照片 (vm5)",
+    "agency": "Department of War / NASA",
+    "source_corpus": "declassified",
+    "source_pdf": "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+    "mission": "Apollo 12",
+    "year": 1969,
+    "shapes": [],
+    "description": "Official Department of War released NASA Apollo 12 mission photograph from 1969 UAP disclosure materials. Authentic Apollo program spaceflight image.",
+    "description_zh": "战争部发布的 NASA 阿波罗12号任务真实太空摄影（1969），UAP 解密 Apollo 影像系列。"
+  },
+  "nasa-uap-vm6-apollo-17-1972.jpg": {
+    "title": "NASA Apollo 17 mission photograph (vm6)",
+    "title_zh": "NASA 阿波罗17号任务照片 (vm6)",
+    "agency": "Department of War / NASA",
+    "source_corpus": "declassified",
+    "source_pdf": "nasa-uap-d2-apollo-17-transcript-1972",
+    "mission": "Apollo 17",
+    "year": 1972,
+    "shapes": [],
+    "description": "Official Department of War released NASA Apollo 17 mission photograph from 1972 UAP disclosure materials. Authentic Apollo program lunar mission image.",
+    "description_zh": "战争部发布的 NASA 阿波罗17号任务真实月球任务摄影（1972），属 UAP 解密 Apollo 影像。"
+  },
+  "FBI-UAP-D003_Digital-Rendering_Unresolved-UAP-Report_ColoradoSprings_2022.jpeg": {
+    "title": "FBI digital rendering — Cheyenne Mountain UAP (Colorado Springs area)",
+    "title_zh": "FBI 数字渲染图 — 夏延山附近未解 UAP（科罗拉多斯普林斯）",
+    "agency": "Federal Bureau of Investigation (FBI Laboratory / forensic artist)",
+    "source_corpus": "declassified",
+    "source_doc": "FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022",
+    "source_pdf": "FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022",
+    "mission": null,
+    "year": 2022,
+    "shapes": ["tic_tac", "potato"],
+    "description": "Official FBI forensic digital rendering (D003) paired with FD-1057 report D002: former U.S. Army intelligence officer and unit members observed a stationary potato/Tic-Tac-shaped creamy white opalescent UAP over Cheyenne Mountain near Colorado Springs on a clear day (~50°F). Panels shifted in slow non-symmetric waves; object 'cloaked' and vanished in ~2 minutes with no shadow. Illustrates witness sketch from July 2024 forensic interview.",
+    "description_zh": "FBI 法医数字渲染图（D003），对应 FD-1057 报告 D002：前美军情报军官及同组人员于科罗拉多斯普林斯夏延山附近目击静止的「土豆形/ Tic-Tac 形」乳白 opalescent UAP；表面非对称鳞片状面板缓慢波动，约两分钟后「隐形」消失、无阴影。基于 2024 年 7 月法医素描访谈的官方重建图。",
+    "source_url": "https://www.war.gov/ufo/#FBI-UAP-D003-Digital-Rendering-Unresolved-UAP-Report-Colorado-Springs-2022"
+  }
+}

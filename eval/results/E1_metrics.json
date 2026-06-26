@@ -1,0 +1,14 @@
+{
+  "count": 100,
+  "errors": 0,
+  "latency_ms_mean": 5069.6168,
+  "citation_accuracy_mean": 0.7683333333333333,
+  "lexical_overlap_mean": 0.058850369695828235,
+  "faithfulness_mean": 0.8474362086425068,
+  "answer_relevancy_mean": 0.7281823484562999,
+  "context_precision_mean": 0.8516323023230348,
+  "context_recall_mean": 0.7916666666666666,
+  "experiment": "E1",
+  "label": "E0 + Qwen3-Reranker-8B (SiliconFlow)",
+  "ragas_skipped": null
+}
