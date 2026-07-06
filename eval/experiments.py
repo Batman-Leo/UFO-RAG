@@ -14,41 +14,23 @@ class ExperimentSpec:
     use_graph: bool = False
     full_pipeline: bool = False
     full_context: bool = False
+    global_baseline: bool = False
+    # top_k controls final chunks returned to LLM; overrides settings.rerank_top_k for eval
+    top_k: int = 5
 
 
 EXPERIMENTS: dict[ExperimentId, ExperimentSpec] = {
-    "E0": ExperimentSpec(
-        "E0",
-        "纯向量检索（无 Reranker / QR / Graph）",
-        reranker=False,
-    ),
     "E1": ExperimentSpec(
         "E1",
-        "E0 + Qwen3-Reranker-8B (SiliconFlow)",
+        "全局混合检索 Baseline（无路由，文本@20+图片@3→Rerank@8）",
         reranker=True,
+        global_baseline=True,
+        top_k=8,
     ),
     "E2": ExperimentSpec(
         "E2",
-        "E1 + Query Rewriting",
-        reranker=True,
-        query_rewrite=True,
-    ),
-    "E3": ExperimentSpec(
-        "E3",
-        "E2 + GraphRAG",
-        reranker=True,
-        query_rewrite=True,
-        use_graph=True,
-    ),
-    "E4": ExperimentSpec(
-        "E4",
         "完整 Multi-Agent Pipeline",
         full_pipeline=True,
-    ),
-    "EF": ExperimentSpec(
-        "EF",
-        "全量语料入上下文（无检索）",
-        full_context=True,
     ),
 }
 

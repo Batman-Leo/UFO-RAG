@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ragas_0001",
+    "question": "根据2022年科罗拉多斯普林斯未解决UAP报告，该物体在消失前持续了大约多长时间？",
+    "ground_truth": "大约两分钟后，该物体消失了。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022"
+    ],
+    "notes": "chunk-llm"
+  },
+  {
+    "id": "ragas_0002",
+    "question": "根据官方解密文档，[CALL SIGN1]在到达位置后使用了哪些设备进行搜索？",
+    "ground_truth": "[CALL SIGN1]使用FLIR、NVG和肉眼搜索了该位置，但未找到该球体。",
+    "intent_type": "fact_check",
+    "relevant_doc_ids": [
+      "usper-statement-redacted"
+    ],
+    "notes": "chunk-llm"
+  }
+]

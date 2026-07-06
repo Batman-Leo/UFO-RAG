@@ -2,9 +2,11 @@ from __future__ import annotations
 
 from retrieval.multimodal import (
     _passes_mission_filter,
+    _passes_modern_filter,
     _passes_shape_filter,
     detect_query_mission,
     detect_query_shapes,
+    detect_query_wants_modern,
 )
 
 
@@ -35,3 +37,17 @@ def test_mission_filter_apollo_12():
 
 def test_detect_query_mission():
     assert detect_query_mission("阿波罗12官方照片") == "Apollo 12"
+
+
+def test_detect_query_wants_modern():
+    assert detect_query_wants_modern("有没有现代拍的UFO照片？")
+    assert detect_query_wants_modern("recent UAP photos")
+    assert not detect_query_wants_modern("阿波罗12官方照片")
+
+
+def test_modern_filter_excludes_apollo():
+    apollo = {"mission": "Apollo 12", "year": 1969}
+    modern = {"mission": None, "year": 2022}
+    assert not _passes_modern_filter(apollo, True)
+    assert _passes_modern_filter(modern, True)
+    assert _passes_modern_filter(apollo, False)

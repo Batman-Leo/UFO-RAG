@@ -104,17 +104,42 @@ def build_citations(hits: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return citations
 
 
+_CORPUS_SOURCE_TAG: dict[str, str] = {
+    "declassified": "官方解密",
+    "opinion": "观点/流派",
+    "graph": "知识图谱",
+    "multimodal": "官方解密",
+}
+
+
 def format_context_block(hits: list[dict[str, Any]]) -> str:
+    """Build context block for the LLM.
+
+    Source tags are derived strictly from the corpus field — never from the
+    content of the text.  This prevents the LLM from confusing "someone
+    expressed an opinion inside a declassified cable" with "opinion corpus".
+    """
     blocks: list[str] = []
     for index, hit in enumerate(hits, start=1):
         if hit.get("corpus") == "multimodal":
+            title = hit.get("title_zh") or hit.get("title") or "UAP 图片"
+            agency = hit.get("agency") or ""
+            text = strip_display_noise(hit.get("text") or hit.get("description_zh") or "")
+            tag = (
+                "官方解密"
+                if hit.get("source_corpus") == "declassified" or hit.get("agency")
+                else "多模态"
+            )
+            agency_line = f"来源: {agency}\n" if agency else ""
+            blocks.append(f"[{index}] ({title}) [{tag}]\n{agency_line}{text}")
             continue
         source = hit.get("source", "unknown")
         page = hit.get("page")
         page_str = f" p.{page}" if page is not None else ""
-        conf = confidence_for_hit(hit).value
+        corpus = hit.get("corpus", "")
+        source_tag = _CORPUS_SOURCE_TAG.get(corpus, "未知来源")
         text = strip_display_noise(hit.get("text", "") or "")
-        blocks.append(f"[{index}] ({source}{page_str}) [{conf}]\n{text}")
+        blocks.append(f"[{index}] ({source}{page_str}) [{source_tag}]\n{text}")
     return "\n\n---\n\n".join(blocks)
 
 

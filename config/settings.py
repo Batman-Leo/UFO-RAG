@@ -24,8 +24,10 @@ class Settings(BaseSettings):
     embedding_device: str = "cpu"
 
     # Retrieval / Reranker (P1)
-    retrieval_top_k: int = 10
-    rerank_top_k: int = 5
+    # retrieval_top_k: ANN candidate pool fed to the reranker (higher = better Ctx Recall)
+    # rerank_top_k: final chunks passed to LLM (higher = more context, more Ctx Recall)
+    retrieval_top_k: int = 20
+    rerank_top_k: int = 8
     reranker_enabled: bool = True
     reranker_model: str = "Qwen/Qwen3-Reranker-8B"
     reranker_local_model: str = "BAAI/bge-reranker-v2-m3"

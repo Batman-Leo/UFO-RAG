@@ -373,27 +373,39 @@ CURATED_OPINION: list[tuple[str, str, list[str]]] = [
 CORPUS_META_QUESTIONS: list[tuple[str, str, list[str]]] = [
     (
         "你能帮我查哪些类型的 UFO 资料？",
-        "支持官方解密文件、观点/流派文本、官方 UAP 图片检索与语料范围说明。",
+        "本系统覆盖三类语料：一是美国官方解密文件（战争部/国防部邮件、国务院电报、NASA 阿波罗任务材料、"
+        "Western US 执法人员目击证词、空军罗斯威尔《Case Closed》网页说明等）；二是观点/流派文本"
+        "（巴夏讲座传讯记录、常见外星种族说法汇编），属非官方证实来源；三是 war.gov / NASA / FBI 发布的"
+        "官方 UAP 图片，可做多模态检索。系统会按「官方解密」与「观点/流派」标注可信度层级。",
         ["inventory_declassified", "inventory_opinion"],
     ),
     (
         "系统里有哪些美国官方解密文档？",
-        "declassified 含国务院电报、NASA 任务材料、DoW 邮件、Western US 证词、罗斯威尔空军说明等。",
+        "declassified 语料包含：国务院外交电报（格鲁吉亚 UFO、巴布亚新几内亚飞越查询、塔吉克/哈萨克斯坦飞行员"
+        "目击、墨西哥政治周报中的外星生命听证）、1963 年国务院《太空外星种族问题》政策备忘录、NASA 阿波罗 11/17 与"
+        "天空实验室任务汇报与转录、国防部（DoW）2023–2025 年 UAP 邮件通信、Western US Orbs 执法人员证词，以及"
+        "美国空军《罗斯威尔报告：结案》网页说明。这些均为官方发布或解密的一手记录。",
         ["inventory_declassified"],
     ),
     (
         "除了政府文件，还有没有别的信息来源？",
-        "有观点/流派语料（如巴夏讲座、常见外星种族说法汇编）及官方 UAP 图片。",
+        "有。除官方解密文件外，系统还收录了「观点/流派」语料，包括巴夏（Darryl Anka 传讯）讲座记录，以及"
+        "汇编自 Wikipedia/ufology 的常见外星种族说法（小灰人、爬虫族、北欧型、天狼星人等）。这些内容属民间叙述与"
+        "争议观点，非美国战争部/国防部证实，不能当作官方证据。此外还有 war.gov/NASA/FBI 发布的官方 UAP 解密图片。",
         ["inventory_opinion", "inventory_multimodal"],
     ),
     (
         "你能回答关于外星文明的问题吗？",
-        "可检索观点层种族/文明条目与官方解密记录，并标注可信度层级。",
+        "可以。系统既能检索观点/流派层的外星种族与文明条目（如小灰人、爬虫族、艾莎莎尼人、雅耶奥等，多为 ufology"
+        "或传讯叙述），也能检索官方解密记录（如 1963 年国务院备忘录对太阳系外星智慧生命概率的政策评估、墨西哥国会"
+        "外星生命听证的外交转述）。回答时会明确区分「官方解密」与「观点/流派」两个可信度层级，避免把民间说法当成官方结论。",
         ["inventory_opinion", "inventory_declassified"],
     ),
     (
         "有没有美国官方发布的 UAP 照片可以查？",
-        "有 war.gov/NASA 等官方 UAP 解密图片（约 7 张）。",
+        "有。系统收录了 war.gov/NASA/FBI 发布的官方 UAP 解密图片，包括 2023 年 9 月椭球体 UAP 现场合成图（FBI 实验室"
+        "渲染叠加）、FBI 对 2022 年科罗拉多斯普林斯夏延山土豆形乳白色 UAP 的法医数字渲染图，以及 NASA 阿波罗 12（1969）"
+        "与阿波罗 17（1972）任务的真实太空摄影，可通过多模态 CLIP 检索按形状、年代与机构查询。",
         ["inventory_multimodal"],
     ),
 ]
@@ -401,63 +413,70 @@ CORPUS_META_QUESTIONS: list[tuple[str, str, list[str]]] = [
 MULTIMODAL_QUESTIONS: list[tuple[str, str, list[str]]] = [
     (
         "有没有椭球形的官方 UAP 图片？",
-        "2023 年 9 月椭球体 UAP 合成示意图（Western US Orbs 材料）。",
+        "有。2024-04-30 合成示意图（source: western_us_event_slides）呈现 2023 年 9 月多名目击者报告的"
+        "青铜色金属椭球体 UAP：物体从天空强光中显现，长约 130–195 英尺，随即瞬间消失。该图为战争部官方 UAP 解密素材，"
+        "由 FBI 实验室在实景照片上叠加渲染，manifest 形状标注为 ellipsoid（椭球体）。",
         ["western_us_event_slides_5.08.2026"],
     ),
     (
-        "有没有阿波罗 12 任务的官方照片？",
-        "战争部发布的 NASA Apollo 12 任务摄影。",
+        "有没有近几年拍的现代官方 UAP 图像？不要阿波罗那种老照片",
+        "有两张较新的官方素材：一是 2023 年 9 月椭球体 UAP 合成示意图（战争部/FBI 实验室渲染，青铜色金属椭球体，"
+        "130–195 英尺）；二是 FBI 对 2022 年科罗拉多斯普林斯夏延山附近目击的数字渲染图（静止的土豆形乳白色 UAP，"
+        "表面鳞片状面板缓慢波动，约两分钟后无阴影消失）。相比之下 NASA 阿波罗 12/17 影像为 1969–1972 年的旧照片。",
+        ["western_us_event_slides_5.08.2026", "FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022"],
+    ),
+    (
+        "2023 年 9 月那次 UAP 目击有相关图片吗？",
+        "有。图片为现场实景照片叠加 FBI 实验室渲染的合成示意图，依据 2023 年 9 月多名目击者的一致描述绘制：一个青铜色"
+        "金属椭球体从天空强光中材料化般显现，长约 130–195 英尺，随后瞬间消失。属战争部官方 UAP 解密材料，"
+        "对应 Western US Orbs 幻灯语料。",
+        ["western_us_event_slides_5.08.2026"],
+    ),
+    (
+        "科罗拉多斯普林斯 2022 年那次 UAP 目击有官方图像吗？",
+        "有。FBI 出具了法医数字渲染图（编号 D003），配合 FD-1057 报告（D002）：一名前美军情报军官及同组人员在晴朗天气"
+        "（约 50°F）目击夏延山附近一个静止的土豆形、乳白色 UAP；其表面面板以缓慢、非对称的波状移动，约两分钟后消失且不留阴影。"
+        "该图基于 2024 年 7 月法医素描访谈重建，属 FBI/战争部官方解密素材。",
+        ["FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022"],
+    ),
+    (
+        "官方 UAP 图片都来自哪些机构？",
+        "主要来自美国战争部（Department of War）联合 NASA 与 FBI 发布：2023 椭球体合成图由战争部发布、FBI 实验室做图形叠加；"
+        "2022 科罗拉多斯普林斯渲染图由 FBI 法医绘制；阿波罗 12/17 太空摄影由战争部/NASA 发布。均属官方解密层素材，"
+        "可在 war.gov UAP 披露页查得来源链接。",
+        ["western_us_event_slides_5.08.2026"],
+    ),
+    (
+        "有没有阿波罗任务的官方太空照片？",
+        "有。manifest 收录了战争部/NASA 发布的阿波罗 12 号任务真实太空摄影（1969，多张 vm1–vm5）与阿波罗 17 号任务"
+        "月球任务摄影（1972，vm6），均为 UAP 解密材料中的真实航天影像，而非艺术合成或示意图。",
         ["nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"],
-    ),
-    (
-        "2023 年 9 月 UAP 目击有相关图片吗？",
-        "椭球体 UAP 现场图叠加 FBI 实验室渲染图。",
-        ["western_us_event_slides_5.08.2026"],
-    ),
-    (
-        "美国官方解密图片中有哪些形状？",
-        "manifest 标注 ellipsoid；当前无语料标注的雪茄形官方图。",
-        ["western_us_event_slides_5.08.2026"],
-    ),
-    (
-        "战争部发布了哪些 UAP 图像？",
-        "含 Western US Orbs 椭球体 UAP 与 Apollo 12 系列摄影。",
-        ["western_us_event_slides_5.08.2026"],
     ),
     (
         "有没有雪茄形状的 UFO 官方照片？",
-        "当前 manifest 无 cigar 形状标注。",
+        "目前 manifest 中没有任何标注为「雪茄形（cigar）」的官方图片。已有形状标注仅包括 2023 年的椭球体（ellipsoid）"
+        "与 2022 年 FBI 渲染的土豆形（potato）；阿波罗 12/17 影像为真实太空摄影，未标注特定飞行器形状，也不是雪茄形示意图。",
         ["western_us_event_slides_5.08.2026"],
     ),
     (
-        "Western US Orbs 有配图吗？",
-        "有 composite sketch 等 Western US 解密配图。",
-        ["western_us_event_slides_5.08.2026"],
-    ),
-    (
-        "2023 年椭球体 UAP 图片大致描述是什么？",
-        "青铜色金属椭球体，长约 130–195 英尺，从强光中显现后消失。",
-        ["western_us_event_slides_5.08.2026"],
-    ),
-    (
-        "官方 UAP 图片来源于哪个机构？",
-        "主要来自 Department of War / NASA 发布的解密材料。",
-        ["western_us_event_slides_5.08.2026"],
-    ),
-    (
-        "NASA 阿波罗任务的 UAP 解密图像是真实摄影吗？",
-        "manifest 说明为 Apollo 12 任务真实太空摄影。",
+        "NASA 阿波罗任务的解密图像是真实摄影还是示意图？",
+        "是真实摄影。manifest 明确说明阿波罗 12（1969）与阿波罗 17（1972）图像为战争部/NASA 发布的真实阿波罗计划航天"
+        "摄影（authentic Apollo program spaceflight image），并非艺术家合成图或雪茄形飞行器插画。",
         ["nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"],
     ),
     (
-        "哪里可以看到 2023 椭球体 UAP 示意图？",
-        "western_us_event_slides 解密幻灯关联配图。",
-        ["western_us_event_slides_5.08.2026"],
+        "美国官方解密图片里出现过哪些 UAP 形状？",
+        "按 manifest 标注，官方 UAP 图片出现过两种明确形状：2023 年 9 月的椭球体（ellipsoid，青铜色金属，130–195 英尺）"
+        "与 2022 年科罗拉多斯普林斯的土豆形（potato，乳白色，表面鳞片状面板波动）。阿波罗 12/17 影像为真实太空摄影，"
+        "未标注具体飞行器形状。当前没有雪茄形等其他形状的官方标注图。",
+        ["western_us_event_slides_5.08.2026", "FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022"],
     ),
     (
-        "有没有 FBI 参与标注的 UAP 图像？",
-        "2023 椭球体 UAP 图含 FBI Laboratory graphic overlay 说明。",
-        ["western_us_event_slides_5.08.2026"],
+        "FBI 有没有参与制作官方 UAP 图像？",
+        "有。FBI 在两处参与：其一，在 2023 年 9 月椭球体 UAP 的现场实景照片上，由 FBI 实验室（FBI Laboratory）叠加图形渲染，"
+        "还原目击者描述；其二，FBI 法医绘制了 2022 年科罗拉多斯普林斯夏延山土豆形乳白色 UAP 的数字渲染图（D003），"
+        "配合 FD-1057 报告。两者均为官方解密素材。",
+        ["western_us_event_slides_5.08.2026", "FBI-UAP-D002_FD-1057_Unresolved-UAP-Report_ColoradoSprings_2022"],
     ),
 ]
 

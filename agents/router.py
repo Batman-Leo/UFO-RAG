@@ -50,6 +50,7 @@ OPINION_PATTERNS = (
 MULTIMODAL_PATTERNS = (
     "照片",
     "图片",
+    "图像",
     "视频",
     "录像",
     "看起来",
@@ -57,6 +58,34 @@ MULTIMODAL_PATTERNS = (
     "photo",
     "image",
     "video",
+)
+STRONG_MULTIMODAL_PATTERNS = (
+    "官方 uap 图",
+    "官方uap图",
+    "uap 图",
+    "uap图",
+    "配图",
+    "椭球",
+    "雪茄形",
+    "雪茄状",
+    "照片",
+    "图片",
+    "图像",
+)
+STRONG_GRAPH_PATTERNS = (
+    "哪些文件",
+    "哪些文档",
+    "哪些解密",
+    "关联哪些",
+    "关联了哪些",
+    "对应哪",
+    "对应哪些",
+    "在哪份",
+    "涉及哪些文档",
+    "被哪些",
+    "提及",
+    "同时提到",
+    "同时出现",
 )
 GRAPH_PATTERNS = (
     "哪些文件",
@@ -335,10 +364,62 @@ def _is_high_confidence_opinion_entity(query: str) -> str | None:
     return entity
 
 
+def _is_strong_multimodal_query(query: str) -> bool:
+    if _contains(query, HYBRID_PATTERNS) and (
+        _contains(query, FACT_CHECK_PATTERNS)
+        or _contains(query, OPINION_PATTERNS)
+        or detect_opinion_entity(query)
+    ):
+        return False
+
+    lower = query.lower()
+    if re.search(r"有没有.*(照片|图片|图像)", query):
+        return True
+    if re.search(r"(照片|图片|图像|配图)", query) and re.search(
+        r"(官方|uap|ufo|阿波罗|apollo|fbi|椭球|雪茄)", lower + query
+    ):
+        return True
+    if re.search(r"阿波罗.*(照片|图片|图像)", query, re.I):
+        return True
+    if re.search(r"fbi.*(图|照片|图片)", query, re.I):
+        return True
+    return _contains(query, STRONG_MULTIMODAL_PATTERNS)
+
+
+def _is_strong_graph_query(query: str) -> bool:
+    if _contains(query, STRONG_GRAPH_PATTERNS):
+        return True
+    if re.search(r"哪些.*(文件|文档|解密)", query):
+        return True
+    if re.search(r"(关联|涉及|对应).*(文件|文档)", query):
+        return True
+    if re.search(r"被哪些.*提及", query):
+        return True
+    return False
+
+
 def _try_fast_path(
     query: str,
     constraints: MultimodalConstraints | None = None,
 ) -> RouteDecision | None:
+    if _is_strong_multimodal_query(query):
+        intent: IntentType = "multimodal"
+        return RouteDecision(
+            intent_type=intent,
+            reasoning="高置信图像/照片检索，跳过 LLM 直接使用 CLIP",
+            sub_tasks=decompose_tasks(query, intent, constraints),
+            route_method="fast",
+        )
+
+    if _is_strong_graph_query(query):
+        intent = "graph_query"
+        return RouteDecision(
+            intent_type=intent,
+            reasoning="高置信图谱关联查询，跳过 LLM 使用 FalkorDB",
+            sub_tasks=decompose_tasks(query, intent, constraints),
+            route_method="fast",
+        )
+
     if _is_high_confidence_corpus_meta(query):
         intent: IntentType = "corpus_meta"
         return RouteDecision(
@@ -363,6 +444,12 @@ def _try_fast_path(
 
 def classify_intent_rules(query: str) -> tuple[IntentType, str]:
     """Keyword/heuristic router — used as fallback when LLM unavailable."""
+    if _is_strong_multimodal_query(query):
+        return "multimodal", "高优先级：图像/照片/UAP 配图检索"
+
+    if _is_strong_graph_query(query):
+        return "graph_query", "高优先级：文档/实体关联图谱查询"
+
     entity = detect_opinion_entity(query)
 
     if _contains(query, HYBRID_PATTERNS) and (

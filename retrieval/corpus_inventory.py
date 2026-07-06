@@ -9,7 +9,12 @@ from config.settings import settings
 from graph.entities import GRAPH_ENTITIES
 
 _SKIP_PROCESSED = frozenset(
-    {"bashar.json", "aliens.json", "_chunk_stats_declassified.json"}
+    {
+        "bashar.json",
+        "aliens.json",
+        "_chunk_stats_declassified.json",
+        ".graph_extract_state.json",  # state file written by extract_graph_entities.py
+    }
 )
 
 
@@ -40,7 +45,7 @@ def _list_declassified_docs() -> list[dict[str, str]]:
             records = json.loads(path.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
             continue
-        if not records:
+        if not records or not isinstance(records, list):
             continue
         first = records[0]
         if first.get("corpus") not in (None, "declassified"):

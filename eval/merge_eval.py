@@ -21,7 +21,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(
         description="Merge parallel eval shards and optionally run Ragas"
     )
-    parser.add_argument("--experiment", default="E4")
+    parser.add_argument("--experiment", default="E2")
     parser.add_argument(
         "--eval-set",
         type=Path,
@@ -36,7 +36,7 @@ def main() -> int:
         "--shard-files",
         type=Path,
         nargs="*",
-        help="Explicit shard detail JSON paths (default: auto-discover E4_shard*_details.json)",
+        help="Explicit shard detail JSON paths (default: auto-discover E2_shard*_details.json)",
     )
     parser.add_argument(
         "--ragas",

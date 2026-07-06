@@ -46,9 +46,9 @@ class TestRouter:
         assert tasks[0]["corpus"] == "opinion"
 
     def test_default_fact_check_when_ambiguous(self):
-        intent, _ = classify_intent("TIC TAC 目击事件经过")
+        intent, _ = classify_intent("罗斯威尔事件目击经过")
         assert intent == "fact_check"
-        tasks = decompose_tasks("TIC TAC 目击事件经过", intent)
+        tasks = decompose_tasks("罗斯威尔事件目击经过", intent)
         assert len(tasks) == 1
         assert tasks[0]["corpus"] == "declassified"
 
@@ -60,12 +60,24 @@ class TestRouter:
         assert corpora == {"declassified", "opinion"}
 
     def test_graph_query_intent(self):
-        intent, _ = classify_intent("哪些解密文件同时提到海军和 TIC TAC")
+        intent, _ = classify_intent("哪些解密文件同时提到海军和罗斯威尔")
         assert intent == "graph_query"
 
     def test_multimodal_intent(self):
-        intent, _ = classify_intent("有没有雪茄形状的飞船照片")
+        intent, _ = classify_intent("有没有官方 UAP 照片")
         assert intent == "multimodal"
+
+    def test_strong_multimodal_modern_uap_images(self):
+        intent, _ = classify_intent("有没有近几年拍的现代官方 UAP 图像？不要阿波罗那种老照片")
+        assert intent == "multimodal"
+
+    def test_strong_multimodal_sept_2023_photo(self):
+        intent, _ = classify_intent("2023 年 9 月那次 UAP 目击有相关图片吗？")
+        assert intent == "multimodal"
+
+    def test_strong_graph_moon_docs(self):
+        intent, _ = classify_intent("月球这个地点被哪些解密文件提及？")
+        assert intent == "graph_query"
 
     def test_multimodal_asset_url_propagates(self):
         task = SubTask(

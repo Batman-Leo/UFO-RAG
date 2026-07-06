@@ -10,6 +10,7 @@ from config.settings import settings
 from retrieval.corpus_inventory import build_inventory_hits
 from retrieval.graph_store import graph_search
 from retrieval.multimodal import multimodal_search
+from retrieval.rrf import reciprocal_rank_fusion
 from retrieval.search_service import vector_search
 
 
@@ -78,6 +79,8 @@ def _graph_to_hits(task: SubTask, graph_payload: dict[str, Any]) -> list[Retriev
         chunk_hits = vector_search(doc_id, corpus="declassified", top_k=2)
         if chunk_hits:
             content += f"\n\n{chunk_hits[0].get('text', '')[:500]}"
+        # Supplement tier: score below typical vector hits (0.7–0.9) so graph
+        # results don't displace more-relevant vector chunks in the top-k ranking.
         results.append(
             _hit_to_result(
                 task,
@@ -87,7 +90,7 @@ def _graph_to_hits(task: SubTask, graph_payload: dict[str, Any]) -> list[Retriev
                     "page": None,
                     "doc_id": doc_id,
                     "corpus": "declassified",
-                    "score": 0.95 - idx * 0.01,
+                    "score": 0.60 - idx * 0.02,
                     "graph_path": graph_payload.get("reasoning"),
                 },
                 source_type="graph",
@@ -104,7 +107,7 @@ def _graph_to_hits(task: SubTask, graph_payload: dict[str, Any]) -> list[Retriev
                         "text": text,
                         "source": "knowledge_graph",
                         "corpus": "graph",
-                        "score": 0.8 - idx * 0.05,
+                        "score": 0.45 - idx * 0.05,
                         "graph_path": text,
                     },
                     source_type="graph",
@@ -132,7 +135,21 @@ def _execute_sub_task(task: SubTask) -> tuple[list[RetrievalResult], dict[str, A
 
     if task_type == "graph_query":
         payload = graph_search(task["query"])
-        return _graph_to_hits(task, payload), payload
+        results = _graph_to_hits(task, payload)
+        # Fallback: when graph is reachable but matched 0 documents, add vector
+        # search results so graph-intent queries don't return empty context.
+        if payload.get("available") and not payload.get("documents"):
+            fallback_k = task["params"].get("top_k", settings.rerank_top_k)
+            use_rerank = task["params"].get("use_reranker", settings.reranker_enabled)
+            fallback_hits = vector_search(
+                task["query"],
+                corpus="declassified",
+                top_k=fallback_k,
+                use_reranker=use_rerank,
+            )
+            for h in fallback_hits:
+                results.append(_hit_to_result(task, h, source_type="vector"))
+        return results, payload
 
     if task_type == "multimodal_search":
         exclude = task["params"].get("exclude_missions")
@@ -150,23 +167,58 @@ def _execute_sub_task(task: SubTask) -> tuple[list[RetrievalResult], dict[str, A
     return [], None
 
 
+def _result_key(item: RetrievalResult) -> str:
+    meta = item["metadata"]
+    return (
+        f"{item['source_type']}:"
+        f"{meta.get('doc_id')}:{meta.get('chunk_index')}:"
+        f"{meta.get('asset_url')}:"
+        f"{item['content'][:80]}"
+    )
+
+
 def _dedupe_results(results: list[RetrievalResult]) -> list[RetrievalResult]:
     seen: set[str] = set()
     unique: list[RetrievalResult] = []
     for item in results:
         meta = item["metadata"]
-        key = (
-            f"{item['source_type']}:"
-            f"{meta.get('doc_id')}:{meta.get('chunk_index')}:"
-            f"{meta.get('asset_url')}:"
-            f"{item['content'][:80]}"
-        )
+        key = _result_key(item)
         if key in seen:
             continue
         seen.add(key)
         unique.append(item)
     unique.sort(key=lambda r: r["score"], reverse=True)
     return unique
+
+
+def _merge_retrieval_results(
+    bundles: list[tuple[SubTask, list[RetrievalResult], dict[str, Any] | None]],
+    *,
+    intent_type: str | None,
+) -> list[RetrievalResult]:
+    """Merge sub-task hits; hybrid vector paths use RRF then cap to rerank_top_k."""
+    vector_lists: list[list[RetrievalResult]] = []
+    other: list[RetrievalResult] = []
+    for task, results, _ in bundles:
+        if task["task_type"] == "vector_search":
+            vector_lists.append(results)
+        else:
+            other.extend(results)
+
+    cap = settings.rerank_top_k
+    if intent_type == "hybrid" and len(vector_lists) >= 2:
+        merged = reciprocal_rank_fusion(
+            vector_lists,
+            top_k=cap,
+            key_fn=_result_key,
+        )
+    else:
+        merged = _dedupe_results([r for lst in vector_lists for r in lst])
+
+    if other:
+        combined = _dedupe_results(merged + other)
+        return combined[:cap]
+    return merged[:cap]
 
 
 def execute_sub_tasks_parallel(
@@ -202,13 +254,12 @@ def run_sub_tasks_parallel(sub_tasks: list[SubTask]) -> list[RetrievalResult]:
 def retrieval_node(state: AgentState) -> AgentState:
     start = time.perf_counter()
     sub_tasks = state.get("sub_tasks", [])
-    all_results: list[RetrievalResult] = []
     task_summaries: list[str] = []
     notes: list[str] = []
     graph_paths: list[dict[str, Any]] = []
 
-    for task, results, graph_payload in execute_sub_tasks_parallel(sub_tasks):
-        all_results.extend(results)
+    bundles = execute_sub_tasks_parallel(sub_tasks)
+    for task, results, graph_payload in bundles:
         task_summaries.append(
             f"{task['task_id']}({task['task_type']}/{task['corpus']}): {len(results)} hits"
         )
@@ -221,7 +272,7 @@ def retrieval_node(state: AgentState) -> AgentState:
                 if graph_payload.get("cypher"):
                     notes.append(f"Cypher: {graph_payload['cypher'][:200]}...")
 
-    merged = _dedupe_results(all_results)
+    merged = _merge_retrieval_results(bundles, intent_type=state.get("intent_type"))
     duration_ms = (time.perf_counter() - start) * 1000
 
     step: TrajectoryStep = {

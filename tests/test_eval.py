@@ -19,11 +19,11 @@ class TestEvalSetGeneration:
         counts: dict[str, int] = {}
         for item in items:
             counts[item["intent_type"]] = counts.get(item["intent_type"], 0) + 1
-        assert counts["fact_check"] == 40
-        assert counts["opinion"] == 25
-        assert counts["multimodal"] == 12
-        assert counts["graph_query"] == 10
-        assert counts["hybrid"] == 8
+        assert counts["fact_check"] == 25
+        assert counts["opinion"] == 20
+        assert counts["multimodal"] == 10
+        assert counts["graph_query"] == 25
+        assert counts["hybrid"] == 15
         assert counts["corpus_meta"] == 5
 
     def test_no_internal_corpus_names_in_questions(self):
@@ -34,13 +34,13 @@ class TestEvalSetGeneration:
             for phrase in banned:
                 assert phrase not in q, q
 
-    def test_ground_truth_chinese_or_readable(self):
+    def test_ground_truth_is_long_form_golden_answer(self):
+        """每条 ground_truth 必须是完整段落黄金答案（Ctx Recall / Answer Correctness 用）。"""
         items = generate_eval_set(seed=42)
         for item in items:
             gt = item["ground_truth"]
-            assert len(gt) > 10
-            # 不应是整段英文 OCR 原文
-            assert not gt.startswith("根据 59_") or "备忘录" in gt or "认为" in gt
+            assert len(gt) >= 60, f"{item['id']} ground_truth too short: {gt!r}"
+            assert "。" in gt, f"{item['id']} ground_truth not a full sentence: {gt!r}"
 
     def test_save_and_load_roundtrip(self, tmp_path: Path):
         items = generate_eval_set(seed=1)[:3]
@@ -63,7 +63,7 @@ class TestMetrics:
 
 class TestRetrievalRunner:
     def test_corpus_meta_fast_path(self):
-        spec = get_experiment("E0")
+        spec = get_experiment("E2")
         item = {
             "id": "t1",
             "question": "你包含了哪些外星文明？",
@@ -72,12 +72,13 @@ class TestRetrievalRunner:
         }
         hits, debug = retrieve_for_experiment(spec, item)
         assert len(hits) >= 2
-        assert debug.get("mode") == "corpus_inventory"
+        assert debug.get("intent_type") == "corpus_meta"
 
-    def test_e0_vs_e4_specs(self):
-        assert get_experiment("E0").reranker is False
-        assert get_experiment("E1").reranker is True
-        assert get_experiment("E4").full_pipeline is True
+    def test_e1_vs_e2_specs(self):
+        e1 = get_experiment("E1")
+        assert e1.reranker is True
+        assert e1.global_baseline is True
+        assert get_experiment("E2").full_pipeline is True
 
 
 class TestRagasCompat:
@@ -91,11 +92,11 @@ class TestRagasCompat:
 class TestReport:
     def test_comparison_table(self):
         summaries = {
-            "E0": {"citation_accuracy_mean": 0.5, "latency_ms_mean": 100.0},
             "E1": {"citation_accuracy_mean": 0.6, "latency_ms_mean": 200.0},
+            "E2": {"citation_accuracy_mean": 0.7, "latency_ms_mean": 300.0},
         }
         md = comparison_markdown(summaries)
-        assert "E0" in md and "E1" in md
+        assert "E1" in md and "E2" in md
         agg = aggregate_results([{"citation_accuracy": 1.0, "latency_ms": 10}])
         assert agg["citation_accuracy_mean"] == 1.0
 

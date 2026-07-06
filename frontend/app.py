@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import asyncio
-import json
 import sys
 from pathlib import Path
 
@@ -79,8 +78,93 @@ def _empty_response_message(query: str, intent_type: str | None, trajectory: lis
     )
 
 
+_CORPUS_LABELS: dict[str, str] = {
+    "declassified": "官方解密",
+    "opinion": "观点/流派",
+    "multimodal": "官方图片",
+    "graph": "知识图谱",
+    "all": "全库",
+}
+
+_INTENT_LABELS: dict[str, str] = {
+    "fact_check": "事实核查",
+    "opinion": "观点/流派",
+    "multimodal": "多模态图片",
+    "graph_query": "图谱关联",
+    "hybrid": "混合对比",
+    "corpus_meta": "语料清单",
+}
+
+_SOURCE_TYPE_ICONS: dict[str, str] = {
+    "vector": "向量",
+    "graph": "图谱",
+    "multimodal": "图片",
+}
+
+
 def _format_trajectory_details(details: dict) -> str:
-    return f"```json\n{json.dumps(details, ensure_ascii=False, indent=2)}\n```"
+    """Render trajectory step details as readable Chinese instead of raw JSON."""
+    lines: list[str] = []
+
+    # --- Router step ---
+    if "intent" in details or "sub_tasks" in details or "router_method" in details:
+        intent_raw = details.get("intent", "")
+        intent_label = _INTENT_LABELS.get(intent_raw, intent_raw) if intent_raw else ""
+        if intent_label:
+            lines.append(f"**意图分类**：{intent_label}")
+        method = details.get("router_method", "")
+        if method:
+            method_label = "LLM 函数调用" if method == "llm" else ("规则匹配" if method == "rules" else method)
+            lines.append(f"**路由方式**：{method_label}")
+        sub_tasks = details.get("sub_tasks") or []
+        if sub_tasks:
+            task_parts: list[str] = []
+            for t in sub_tasks:
+                ttype = t.get("task_type", "")
+                corpus = _CORPUS_LABELS.get(t.get("corpus", ""), t.get("corpus", ""))
+                task_parts.append(f"{ttype}（{corpus}）")
+            lines.append(f"**子任务**：{' · '.join(task_parts)}")
+        reasoning = details.get("reasoning", "")
+        if reasoning:
+            lines.append(f"**推理**：{reasoning[:120]}")
+
+    # --- Retrieval step ---
+    if "task_summaries" in details:
+        summaries = details.get("task_summaries") or []
+        if summaries:
+            lines.append(f"**检索路径**：{' · '.join(summaries)}")
+        top_scores = details.get("top_scores") or []
+        if top_scores:
+            score_str = "  ".join(f"{s:.3f}" for s in top_scores)
+            lines.append(f"**Top 分数**：{score_str}")
+        notes = [n for n in (details.get("notes") or []) if n]
+        if notes:
+            for note in notes[:3]:
+                lines.append(f"ℹ️  {note[:100]}")
+
+    # --- FactChecker step ---
+    if "confidence_levels" in details:
+        conf_levels = details.get("confidence_levels") or []
+        if conf_levels:
+            from collections import Counter
+            counts = Counter(conf_levels)
+            conf_str = " · ".join(f"{v}×{k}" for k, v in counts.most_common())
+            lines.append(f"**可信度分布**：{conf_str}")
+        if details.get("has_conflict"):
+            lines.append("⚠️  检测到官方解密 vs 观点语料存在潜在冲突")
+        elif "has_conflict" in details:
+            lines.append("✅  未检测到明显冲突")
+        summary = details.get("summary_line", "")
+        if summary:
+            lines.append(f"**交叉验证**：{summary[:120]}")
+
+    if not lines:
+        # Minimal fallback for unknown step structures
+        keys = [k for k in details if not isinstance(details[k], (list, dict))]
+        for k in keys[:4]:
+            lines.append(f"**{k}**：{details[k]}")
+
+    return "\n\n".join(lines) if lines else "（无详情）"
 
 
 def _warmup_models() -> None:
@@ -121,10 +205,7 @@ async def on_chat_start() -> None:
     cl.user_session.set(SESSION_KEY_MM_CONSTRAINTS, defaults[SESSION_KEY_MM_CONSTRAINTS])
     _ensure_warmup_background()
 
-    welcome = (
-        "**基于多模态 GraphRAG 的 UFO 解密档案与外星文明信息混合检索系统**\n\n"
-        "可直接提问。"
-    )
+    welcome = "**基于多模态 GraphRAG 的 UFO 解密档案与外星文明信息混合检索系统**"
     qdrant_ok, _ = await asyncio.to_thread(check_qdrant)
     if not qdrant_ok:
         welcome += (

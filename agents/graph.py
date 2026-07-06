@@ -36,13 +36,21 @@ def run_agent_pipeline(
     user_query: str,
     chat_history: list[dict] | None = None,
     multimodal_constraints: MultimodalConstraints | None = None,
+    *,
+    skip_query_rewrite: bool | None = None,
 ) -> AgentState:
     history = chat_history or []
     if multimodal_constraints is None:
         constraints = parse_multimodal_constraints(user_query, history)
     else:
         constraints = multimodal_constraints
-    retrieval_query = rewrite_for_retrieval(user_query, history, constraints=constraints)
+    if skip_query_rewrite is None:
+        skip_query_rewrite = not history
+    retrieval_query = (
+        user_query
+        if skip_query_rewrite
+        else rewrite_for_retrieval(user_query, history, constraints=constraints)
+    )
     initial: AgentState = {
         "user_query": user_query,
         "retrieval_query": retrieval_query,

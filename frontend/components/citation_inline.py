@@ -7,13 +7,26 @@ from typing import Any
 _CITATION_RE = re.compile(r"\[(\d+)\]")
 
 
+_AGENCY_SHORT: dict[str, str] = {
+    "Federal Bureau of Investigation": "FBI",
+    "Federal Bureau of Investigation (FBI Laboratory / forensic artist)": "FBI",
+    "Department of War / NASA": "DoW/NASA",
+    "Department of War (FBI Laboratory graphic overlay)": "DoW/FBI",
+    "National Aeronautics and Space Administration": "NASA",
+}
+
+
 def citation_tooltip(cite: dict[str, Any]) -> str:
     doc_id = cite.get("doc_id") or cite.get("source") or "unknown"
     page = cite.get("page")
     parts = [f"来源：{doc_id}"]
     if page is not None:
         parts.append(f"p.{page}")
-    if cite.get("source_url"):
+    agency_raw = cite.get("agency") or ""
+    if agency_raw:
+        agency_label = _AGENCY_SHORT.get(agency_raw, agency_raw)
+        parts.append(agency_label)
+    elif cite.get("source_url"):
         parts.append("war.gov")
     return " · ".join(parts)
 

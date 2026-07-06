@@ -117,16 +117,70 @@ class GraphStore:
                 )
             stats["relationships"] += 1
 
-        g.query(
-            """
-            MATCH (e:Event {name: 'TIC TAC UFO 遭遇'})
-            MATCH (o:Organization {name: 'US Navy'})
-            MATCH (d:Document {doc_id: '059uap00011'})
-            MERGE (e)-[:MENTIONED_IN {note: 'seed'}]->(d)
-            MERGE (o)-[:MENTIONED_IN {note: 'seed'}]->(d)
-            """
-        )
-        stats["relationships"] += 2
+        # Note: no additional hardcoded relationships here.
+        # All relationships are driven by SEED_RELATIONSHIPS in graph/entities.py.
+
+        return stats
+
+    def merge_extracted_entities(
+        self,
+        nodes: list[dict],
+        relationships: list[dict],
+    ) -> dict[str, int]:
+        """Write LLM-extracted entities and relationships to FalkorDB using MERGE.
+
+        Args:
+            nodes: list of {"name": str, "label": str, "props": dict}
+            relationships: list of {"src": str, "rel": str, "dst": str, "props": dict}
+
+        Returns:
+            {"nodes": int, "relationships": int} counts of successfully written items.
+        """
+        g = self._connect()
+        stats = {"nodes": 0, "relationships": 0}
+
+        for node in nodes:
+            label = node.get("label", "Entity")
+            name = str(node.get("name", "")).strip()
+            if not name:
+                continue
+            props: dict = {k: v for k, v in (node.get("props") or {}).items() if v is not None}
+            props["name"] = name
+            props["extracted"] = True
+            props_str = ", ".join(f"{k}: ${k}" for k in props)
+            try:
+                g.query(
+                    f"MERGE (n:{label} {{name: $name}}) SET n += {{{props_str}}}",
+                    params=props,
+                )
+                stats["nodes"] += 1
+            except Exception:
+                pass
+
+        for rel in relationships:
+            src = str(rel.get("src", "")).strip()
+            dst = str(rel.get("dst", "")).strip()
+            rtype = str(rel.get("rel", "RELATED_TO")).strip().upper().replace(" ", "_")
+            if not src or not dst:
+                continue
+            rprops: dict = {k: v for k, v in (rel.get("props") or {}).items() if v is not None}
+            rprops_str = (
+                "{" + ", ".join(f"{k}: ${k}" for k in rprops) + "}"
+                if rprops else "{}"
+            )
+            try:
+                g.query(
+                    f"""
+                    MERGE (a {{name: $src}})
+                    MERGE (b {{name: $dst}})
+                    MERGE (a)-[r:{rtype}]->(b)
+                    SET r += {rprops_str}
+                    """,
+                    params={"src": src, "dst": dst, **rprops},
+                )
+                stats["relationships"] += 1
+            except Exception:
+                pass
 
         return stats
 

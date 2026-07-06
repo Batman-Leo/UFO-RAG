@@ -1,14 +1,14 @@
 {
-  "count": 20,
+  "count": 100,
   "errors": 0,
-  "latency_ms_mean": 9293.742999999999,
-  "citation_accuracy_mean": 0.9,
-  "lexical_overlap_mean": 0.08772557655676942,
-  "faithfulness_mean": 0.9313320064868054,
-  "answer_relevancy_mean": 0.706286049890485,
-  "context_precision_mean": 0.79999999992,
-  "context_recall_mean": 0.7333333333333333,
+  "latency_ms_mean": 8779.011700000001,
+  "citation_accuracy_mean": 0.7566666666666667,
+  "lexical_overlap_mean": 0.07844888148385437,
+  "faithfulness_mean": 0.9331321520183451,
+  "answer_relevancy_mean": 0.8820923015279531,
+  "context_precision_mean": 0.8399999999159999,
+  "context_recall_mean": 0.5496666666666666,
   "experiment": "E2",
-  "label": "E1 + Query Rewriting",
+  "label": "完整 Multi-Agent Pipeline",
   "ragas_skipped": null
 }

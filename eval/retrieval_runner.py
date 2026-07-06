@@ -18,6 +18,7 @@ from eval.full_context import full_context_hits
 from eval.schemas import EvalRecord
 from rag.query_rewrite import rewrite_for_retrieval
 from retrieval.corpus_inventory import build_inventory_hits
+from retrieval.global_baseline import global_mixed_retrieve
 from retrieval.search_service import vector_search
 
 
@@ -78,10 +79,28 @@ def retrieve_for_experiment(
     top_k: int = 5,
     chat_history: list[dict] | None = None,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Return (hits, debug_info) for one eval item."""
+    """Return (hits, debug_info) for one eval item.
+
+    spec.top_k takes precedence over the top_k argument when set above the
+    default of 5, allowing per-experiment top_k tuning.
+    """
+    effective_top_k = max(top_k, spec.top_k)
     history = chat_history or []
     question = item["question"]
     start = time.perf_counter()
+
+    if spec.global_baseline:
+        hits = global_mixed_retrieve(
+            question,
+            final_k=effective_top_k,
+            use_reranker=spec.reranker,
+        )
+        elapsed = (time.perf_counter() - start) * 1000
+        return hits, {
+            "intent_type": item.get("intent_type"),
+            "latency_ms": elapsed,
+            "mode": "global_baseline",
+        }
 
     if spec.full_context:
         hits = full_context_hits()
@@ -93,7 +112,11 @@ def retrieve_for_experiment(
         }
 
     if spec.full_pipeline:
-        state = run_agent_pipeline(question, history)
+        state = run_agent_pipeline(
+            question,
+            history,
+            skip_query_rewrite=not history,
+        )
         elapsed = (time.perf_counter() - start) * 1000
         return state.get("hits", []), {
             "intent_type": state.get("intent_type"),
@@ -115,19 +138,28 @@ def retrieve_for_experiment(
     if intent == "multimodal":
         from retrieval.multimodal import multimodal_search
 
-        hits = multimodal_search(query, top_k=top_k)
+        hits = multimodal_search(query, top_k=effective_top_k)
         elapsed = (time.perf_counter() - start) * 1000
         return hits, {"intent_type": intent, "latency_ms": elapsed, "mode": "multimodal"}
 
     if intent == "graph_query" and spec.use_graph:
         task = decompose_tasks(query, "graph_query")[0]
-        results, _ = _execute_sub_task(task)
+        results, graph_payload = _execute_sub_task(task)
         hits = _results_to_hits(_dedupe_results(results))
+        # Fallback to vector when graph found no documents (sparse 35-node graph)
+        if not hits:
+            hits = vector_search(
+                query,
+                corpus="declassified",
+                top_k=effective_top_k,
+                use_reranker=spec.reranker,
+            )
         elapsed = (time.perf_counter() - start) * 1000
-        return hits, {"intent_type": intent, "latency_ms": elapsed, "mode": "graph"}
+        mode = "graph+vector_fallback" if not (graph_payload or {}).get("documents") else "graph"
+        return hits, {"intent_type": intent, "latency_ms": elapsed, "mode": mode}
 
     if intent == "hybrid":
-        tasks = _vector_tasks(query, "hybrid", top_k=top_k, reranker=spec.reranker)
+        tasks = _vector_tasks(query, "hybrid", top_k=effective_top_k, reranker=spec.reranker)
         hits = _run_vector_tasks(tasks, reranker=spec.reranker)
         elapsed = (time.perf_counter() - start) * 1000
         return hits, {"intent_type": intent, "latency_ms": elapsed, "mode": "hybrid_vector"}
@@ -136,7 +168,7 @@ def retrieve_for_experiment(
     hits = vector_search(
         query,
         corpus=corpus,
-        top_k=top_k,
+        top_k=effective_top_k,
         use_reranker=spec.reranker,
     )
     elapsed = (time.perf_counter() - start) * 1000

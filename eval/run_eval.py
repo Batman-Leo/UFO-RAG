@@ -142,8 +142,6 @@ async def run_experiment(
 def _parse_experiments(args: argparse.Namespace) -> list[str]:
     if args.all:
         exps = list(EXPERIMENTS.keys())
-        if not args.include_full_context:
-            exps = [e for e in exps if e != "EF"]
         return exps
     return [args.experiment.upper()]
 
@@ -173,11 +171,10 @@ async def async_main() -> int:
     parser = argparse.ArgumentParser(description="Run P5 Ragas evaluation experiments")
     parser.add_argument(
         "--experiment",
-        default="E4",
-        help="E0|E1|E2|E3|E4|EF",
+        default="E2",
+        help="E1|E2",
     )
-    parser.add_argument("--all", action="store_true", help="Run E0–E4 (and EF with --include-full-context)")
-    parser.add_argument("--include-full-context", action="store_true", help="Include EF full-context baseline")
+    parser.add_argument("--all", action="store_true", help="Run E1 and E2")
     parser.add_argument(
         "--eval-set",
         type=Path,
@@ -190,7 +187,7 @@ async def async_main() -> int:
         "--workers",
         type=int,
         default=1,
-        help="Concurrent eval items in one process (default 1). Try 4 for E4.",
+        help="Concurrent eval items in one process (default 1). Try 4 for E2.",
     )
     parser.add_argument(
         "--shard",

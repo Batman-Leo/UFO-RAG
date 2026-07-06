@@ -25,6 +25,23 @@ _MISSION_TERMS: dict[str, tuple[str, ...]] = {
     "Apollo 17": ("apollo 17", "阿波罗17", "阿波罗 17", "apollo17"),
 }
 
+_MODERN_QUERY_TERMS: tuple[str, ...] = (
+    "现代",
+    "近期",
+    "近年",
+    "最近",
+    "新时代",
+    "近年拍",
+    "新拍",
+    "modern",
+    "recent",
+    "contemporary",
+)
+
+# Apollo mission photos are 1969–1972; exclude when user asks for modern/recent images.
+_APOLLO_MISSIONS = frozenset({"Apollo 12", "Apollo 17"})
+_MODERN_YEAR_CUTOFF = 2000
+
 
 @lru_cache(maxsize=1)
 def _clip_model():
@@ -107,6 +124,34 @@ def detect_query_mission(query: str) -> str | None:
         if any(term in lower or term in query for term in terms):
             return mission
     return None
+
+
+def detect_query_wants_modern(query: str) -> bool:
+    """True when the user asks for recent/modern imagery (not Apollo-era photos)."""
+    lower = query.lower()
+    return any(term in lower or term in query for term in _MODERN_QUERY_TERMS)
+
+
+def _passes_modern_filter(payload: dict[str, Any], wants_modern: bool) -> bool:
+    if not wants_modern:
+        return True
+    mission = payload.get("mission")
+    if mission in _APOLLO_MISSIONS:
+        return False
+    year = payload.get("year")
+    if isinstance(year, int) and year < _MODERN_YEAR_CUTOFF:
+        return False
+    return True
+
+
+def _rerank_score(payload: dict[str, Any], clip_score: float, *, wants_modern: bool) -> float:
+    """Composite rank: CLIP similarity + optional recency boost."""
+    score = clip_score
+    if wants_modern:
+        year = payload.get("year")
+        if isinstance(year, int) and year >= _MODERN_YEAR_CUTOFF:
+            score += 0.08 + (year - _MODERN_YEAR_CUTOFF) * 0.001
+    return score
 
 
 def _passes_shape_filter(payload: dict[str, Any], query_shapes: set[str]) -> bool:
@@ -215,6 +260,7 @@ class ImageVectorStore:
         k = top_k or settings.multimodal_top_k
         query_shapes = detect_query_shapes(query)
         query_mission = detect_query_mission(query)
+        wants_modern = detect_query_wants_modern(query)
         excluded = set(exclude_missions or [])
         vector = encode_text(query)
         pool_size = max(k * 3, settings.multimodal_top_k * 3, 12)
@@ -225,7 +271,7 @@ class ImageVectorStore:
             with_payload=True,
         )
 
-        results: list[dict[str, Any]] = []
+        candidates: list[tuple[float, dict[str, Any]]] = []
         for hit in response.points:
             if hit.score < settings.multimodal_min_score:
                 continue
@@ -236,10 +282,19 @@ class ImageVectorStore:
                 continue
             if not _passes_exclusion_filter(payload, excluded):
                 continue
+            if not _passes_modern_filter(payload, wants_modern):
+                continue
+            rank_score = _rerank_score(payload, hit.score, wants_modern=wants_modern)
+            candidates.append((rank_score, payload))
+
+        candidates.sort(key=lambda item: item[0], reverse=True)
+
+        results: list[dict[str, Any]] = []
+        for rank_score, payload in candidates[:k]:
             agency = payload.get("agency") or ""
             title = payload.get("title") or payload.get("source_doc")
             hit_payload = {
-                "score": hit.score,
+                "score": rank_score,
                 "text": _format_hit_text(payload),
                 "source": f"{agency} · {title}" if agency else str(title),
                 "page": payload.get("page"),
@@ -260,8 +315,6 @@ class ImageVectorStore:
             }
             hit_payload["source_url"] = resolve_hit_source_url(hit_payload)
             results.append(hit_payload)
-            if len(results) >= k:
-                break
         return results
 
     def count(self) -> int:

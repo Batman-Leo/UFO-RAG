@@ -1,0 +1,1111 @@
+{
+  "generated_at": "2026-07-03T20:01:14",
+  "model": "deepseek-chat",
+  "star_entities": [
+    {
+      "name": "Apollo 17 Crew Debriefing for Science",
+      "label": "Event",
+      "degree": 12,
+      "doc_freq": 1,
+      "docs": [
+        "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973"
+      ]
+    },
+    {
+      "name": "light flashes",
+      "label": "Craft",
+      "degree": 9,
+      "doc_freq": 2,
+      "docs": [
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ]
+    },
+    {
+      "name": "Earth",
+      "label": "Location",
+      "degree": 8,
+      "doc_freq": 4,
+      "docs": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+        "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973"
+      ]
+    },
+    {
+      "name": "小灰人",
+      "label": "AlienRace",
+      "degree": 8,
+      "doc_freq": 1,
+      "docs": [
+        "aliens"
+      ]
+    },
+    {
+      "name": "Guadalajara Mayor Pablo Lemus",
+      "label": "Person",
+      "degree": 8,
+      "doc_freq": 1,
+      "docs": [
+        "059uap00013"
+      ]
+    },
+    {
+      "name": "Orbs Launching Orbs",
+      "label": "Event",
+      "degree": 8,
+      "doc_freq": 1,
+      "docs": [
+        "western_us_event_slides_5.08.2026"
+      ]
+    },
+    {
+      "name": "UAP encounter over Kazakhstan",
+      "label": "Event",
+      "degree": 8,
+      "doc_freq": 1,
+      "docs": [
+        "dos-uap-d2-cable-2-kazakhstan-january-1994"
+      ]
+    },
+    {
+      "name": "January 24 sightings",
+      "label": "Event",
+      "degree": 8,
+      "doc_freq": 1,
+      "docs": [
+        "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+      ]
+    },
+    {
+      "name": "NASA",
+      "label": "Organization",
+      "degree": 7,
+      "doc_freq": 3,
+      "docs": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ]
+    },
+    {
+      "name": "Moon",
+      "label": "Location",
+      "degree": 7,
+      "doc_freq": 3,
+      "docs": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ]
+    },
+    {
+      "name": "Mars",
+      "label": "Location",
+      "degree": 7,
+      "doc_freq": 3,
+      "docs": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ]
+    },
+    {
+      "name": "Apollo 17 Technical Crew Debriefing",
+      "label": "Event",
+      "degree": 7,
+      "doc_freq": 1,
+      "docs": [
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973"
+      ]
+    },
+    {
+      "name": "National Aeronautics and Space Administration",
+      "label": "Organization",
+      "degree": 6,
+      "doc_freq": 3,
+      "docs": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+        "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ]
+    },
+    {
+      "name": "CALL SIGN 1",
+      "label": "Craft",
+      "degree": 6,
+      "doc_freq": 1,
+      "docs": [
+        "usper-statement-redacted"
+      ]
+    },
+    {
+      "name": "Western U.S.",
+      "label": "Location",
+      "degree": 6,
+      "doc_freq": 1,
+      "docs": [
+        "western_us_event_slides_5.08.2026"
+      ]
+    },
+    {
+      "name": "L-shaped object",
+      "label": "Craft",
+      "degree": 6,
+      "doc_freq": 1,
+      "docs": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ]
+    },
+    {
+      "name": "Large, Fiery Orb",
+      "label": "Event",
+      "degree": 6,
+      "doc_freq": 1,
+      "docs": [
+        "western_us_event_slides_5.08.2026"
+      ]
+    },
+    {
+      "name": "Dark Kite",
+      "label": "Event",
+      "degree": 6,
+      "doc_freq": 1,
+      "docs": [
+        "western_us_event_slides_5.08.2026"
+      ]
+    },
+    {
+      "name": "light source",
+      "label": "Craft",
+      "degree": 6,
+      "doc_freq": 1,
+      "docs": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ]
+    },
+    {
+      "name": "Skylab 1/4",
+      "label": "Event",
+      "degree": 6,
+      "doc_freq": 1,
+      "docs": [
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ]
+    }
+  ],
+  "fact_check": [
+    {
+      "question": "1947 年罗斯威尔坠毁事件，美国空军官方怎么说？",
+      "ground_truth": "根据美国空军1994年发布的《罗斯威尔报告：结案》（The Roswell Report: Case Closed），官方结论认为，1947年7月在新墨西哥州罗斯威尔附近发生的所谓“飞碟坠毁事件”，实际上是美国陆军航空队（美国空军前身）回收了来自代号“莫古尔”（MOGUL）的高空气球研究项目的残骸。该报告是基于应国会要求由总审计署（GAO）发起的调查而撰写的，空军在详尽搜索档案后认定，没有证据表明存在外星飞行器或外星乘员的坠毁与回收。需要指出的是，这一官方解释属于美国空军的正式结论，并非经第三方独立证实的事实陈述。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "空军认为罗斯威尔事件的残骸是什么？",
+      "ground_truth": "根据美国空军解密的官方报告（《罗斯威尔报告：结案》），空军认为1947年7月在新墨西哥州罗斯威尔附近发现的残骸并非外星飞行器，而是来自美国陆军航空队（空军前身）的“莫古尔计划”（Project MOGUL）气球搭载研究项目的碎片。该结论基于1994年空军应国会总审计局要求进行的全面档案调查，报告指出回收的残骸属于高空气球携带的声学探测设备，并非官方证实的外星来源。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "墨西哥国会外星生命听证在解密文件里如何被提及？",
+      "ground_truth": "根据解密文件《墨西哥政治周报（2023年9月11-15日）》记载，墨西哥国会在此期间举行了一场关于外星生命的听证会，具体内容被列为“墨西哥国会听取外星生命证词”。该文件由美国驻墨西哥大使馆编写，属于内部政治周报，其中未提供听证会的官方结论或具体证词细节，仅作为事件记录提及。需注意，该听证会涉及的外星生命议题属于未经官方证实的非主流观点，文件本身未对其真实性作出判断。",
+      "relevant_doc_ids": [
+        "059uap00013"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "1963 年国务院备忘录如何看待太阳系存在外星智慧生命的可能？",
+      "ground_truth": "根据1963年解密的美国国务院备忘录（由Mr. Robert F. Packard撰写），该文件指出，当时科学界的主流共识认为，在太阳系内发现外星智慧生命的可能性“微乎其微”，主要原因是其他行星的环境被认为不适合已知形式的生命存在。备忘录同时提及，飞碟（UFO）倡导者声称科学观点是“无稽之谈”，并宣称存在“压倒性证据”证明此类生命存在，但这一观点属于非官方证实的流派主张。文件本身并未给出美国政府的正式政策结论，而是作为内部思考记录，强调了对该问题的初步政策讨论。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "巴布亚新几内亚上空高速飞行物，美国使馆问了什么？",
+      "ground_truth": "根据解密的美国使馆电报，巴布亚新几内亚国家情报组织（NIO）于1月28日向美国使馆提出非正式询问，内容涉及1月24日晚间在巴布亚新几内亚上空报告的高速、高空飞行物目击事件。NIO称，其韦瓦克官员报告当地居民因飞越物感到恐慌，导致省长召开公开会议，总理也出席了会议。NIO指出，1月24日晚间有多份关于不明空中现象的报告，包括带有灯光、凝结尾迹和噪音的快速移动物体，其中NIO较为相信的一份报告来自一名刚离开韦瓦克前往莫尔兹比港的巴布亚新几内亚航空飞行员，其雷达在安戈拉姆附近探测到一架由南向北高速高空飞行的飞机，此外巴布亚新几内亚各地也有多起目击凝结尾迹的报告。需注意，该电报内容为美国使馆记录的非官方情报询问，NIO的观点不代表官方证实。",
+      "relevant_doc_ids": [
+        "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "塔吉克斯坦飞行员报告的 UFO 目击发生在什么高度？",
+      "ground_truth": "根据解密的美国外交电报，塔吉克斯坦飞行员报告的UFO目击事件发生在1994年1月27日，当时他们驾驶波音747SP飞机在哈萨克斯坦上空（北纬45度、东经55度）飞行，高度为41,000英尺（约12,500米）。电报中提及，飞行员最初观察到该物体从东方地平线以极高速度和更高高度接近，并持续观察约40分钟，期间物体做出圆圈、螺旋和90度转弯等高机动动作。该报告由美国驻杜尚别大使馆发出，内容基于塔吉克航空首席飞行员及其两名美国同事的陈述，但属于非官方证词，未获美国政府或军方正式证实。",
+      "relevant_doc_ids": [
+        "dos-uap-d2-cable-2-kazakhstan-january-1994"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "阿波罗 17 号任务期间，有没有讨论过不明飞行物或异常观测？",
+      "ground_truth": "根据解密的阿波罗17号任务转录稿（Tape 5/2至5/5），任务期间指令舱驾驶员（CMP）曾向指令长（CDR）报告了个人观测到的异常现象。CDR在转录稿中描述，他在任务第一晚入睡前看到了一些“地平线周边类型”的闪光，以及“一组组条纹”，其中最令他印象深刻的是一个“非常明亮的点”在眼前闪烁，如同火车头灯般耀眼。CDR还提到，在任务当天，他再次看到一些闪光并照亮了地平线。需要指出的是，这些描述属于宇航员个人的主观观测记录，并非官方确认的不明飞行物（UFO）报告，且未得到美国国家航空航天局（NASA）的正式证实或解释。",
+      "relevant_doc_ids": [
+        "nasa-uap-d2-apollo-17-transcript-1972"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "Western US 地区 UAP 目击证词描述了什么样的物体？",
+      "ground_truth": "根据解密的 FBI FD-302 官方记录（Western US UAP 目击证词，serial-3 至 serial-5），目击者描述了在 Western US 地区出现的 UAP 物体：该物体呈雪茄形或线性，带有极其明亮的钻石白色光芒，光芒周围有环状结构，位于物体东端，亮度如同直视太阳；物体颜色为金属青铜色或金属/灰色，长度相当于两到三架或一到两架黑鹰直升机首尾相连，宽度约为一架半黑鹰直升机，无翼无排气口，比波音 737 小但明显大于无人机。该物体几乎悬停或缓慢自东向西移动，高度在距最近树线约 500 至 3000 英尺（或地面约 5000 英尺），可见时间 5 至 10 秒后灯光熄灭并消失。需注意，这些描述属于非官方证词记录，未经官方科学证实。",
+      "relevant_doc_ids": [
+        "serial-3_redacted",
+        "serial-4-redacted_redacted",
+        "serial_5_redacted_redacted"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "2023 年 9 月美国西部 Orbs 事件在解密材料里涉及什么？",
+      "ground_truth": "根据解密材料，2023年9月美国西部Orbs事件涉及联邦执法特工（USPER1至USPER6）在黄昏时分独立观察到橙色“母球体”发射2至4个红色小球体，该现象至少发生五次，橙色球体仅可见1至2秒后消失，红色球体通常水平移动，偶有上升或俯冲轨迹。这些观察由多个团队在不同地点和视角独立记录，但材料未提供官方结论，仅作为非官方证词存档。",
+      "relevant_doc_ids": [
+        "western_us_event_slides_5.08.2026"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "印太司令部 2025 年 UAP 相关邮件讨论了什么？",
+      "ground_truth": "根据解密的印太司令部UAP相关邮件（标注为机密级别，但部分内容经确认可降级至非密级），2025年4月10日和11日，美国军机在印太司令部责任区内两次观察到疑似不明空中现象（UAP）：第一次持续12秒（2353Z），第二次持续23秒（0007Z），均未记录高度和速度，且未发现干扰。邮件中，PAROC情报数据分析技术组长与相关人员确认，上述两条“撕裂线”（tearline）信息及“印太司令部”作为责任区的使用均获批准为非密级。需注意，该语料为解密的内部通信，其描述的UAP观测属于未经官方证实的初步报告，不代表美国政府的正式结论。",
+      "relevant_doc_ids": [
+        "dow-uap-d50-email-correspondence-indopacom-april-2025"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "解密文件里有没有飞行员目击 UFO 的记录？",
+      "ground_truth": "根据解密档案，塔吉克斯坦的飞行员在1994年1月27日报告了一次UFO目击事件：三名美国飞行员（包括机长Rhodes）驾驶波音747SP飞越哈萨克斯坦上空（北纬45度、东经55度）时，在41,000英尺高度遭遇一个极其明亮的物体，该物体以高速从东方地平线接近，并在约40分钟内做出盘旋、螺旋和90度急转弯等高机动动作，机长用奥林巴斯相机拍摄了照片。此外，一份美国联邦调查局（FBI）的解密证词（FD-302表格）记录了美国西部一名目击者描述了一个雪茄形金属色物体，带有极亮钻石白光，几乎悬停并缓慢移动，长度相当于两到三架黑鹰直升机。需注意，这些档案中的目击记录均为非官方证实的个人陈述，不代表政府或机构的正式结论。",
+      "relevant_doc_ids": [
+        "dos-uap-d2-cable-2-kazakhstan-january-1994",
+        "serial-3_redacted"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "国务院电报类解密文档主要涉及哪些地区？",
+      "ground_truth": "根据国务院电报类解密文档，主要涉及格鲁吉亚和巴布亚新几内亚两个地区。在格鲁吉亚相关电报中，俄罗斯外交部副部长马梅多夫于10月30日告知美国大使，俄罗斯国防部否认俄方飞机于10月28日至29日飞越或轰炸科多里峡谷地区，同时格鲁吉亚外交部官员确认了俄方军事装备从古达乌塔基地撤离的情况（该内容为外交电报中的官方陈述，非独立证实）。在巴布亚新几内亚相关电报中，巴布亚新几内亚国家情报组织于1月28日向美国大使馆通报了1月24日晚间关于高空高速不明飞行物的目击报告，包括一名航空飞行员雷达探测到的异常目标及多地目击到的航迹云现象（该内容为情报机构转述的民间报告，非官方确认）。",
+      "relevant_doc_ids": [
+        "059uap00011",
+        "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "1963 年备忘录对「太空中的外星种族」持什么态度？",
+      "ground_truth": "1963年的一份非官方备忘录（由华盛顿特区罗伯特·F·帕卡德撰写，主题为“关于太空外星种族问题的思考”）指出，当时主流科学界共识认为，在太阳系内遇到外星智慧种族的可能性微乎其微，主要依据是其他行星环境被认为不适合已知生命生存。备忘录同时提及，飞碟倡导者（即UFO爱好者群体）声称科学观点是错误的，并宣称存在压倒性证据证明外星生物的存在，但这一观点并未得到官方证实。备忘录作者本人表示难以完全支持科学界的立场，但未给出明确结论。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "USPER 声明解密文件大致讲什么？",
+      "ground_truth": "根据USPER解密文件，2025年某日约17时，一名高级美国情报官员（WITNESS1）与两名联邦合作伙伴及一名高级情报官员（WITNESS2），在两名州合作伙伴组织飞行员陪同下，从某设施操作中心乘直升机前往某山脉西侧进行日间空中搜索。此前有目击者报告在该区域观察到球体或光点，并听到类似物体坠落的撞击声。当日早些时候，该办公室曾在某地点成功完成一项测试。17时51分，直升机发现一处大型洞穴入口并进行了短暂环绕飞行。文件未对目击现象或洞穴性质给出官方结论，相关描述仅基于目击者报告，非官方证实。",
+      "relevant_doc_ids": [
+        "usper-statement-redacted"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "1948–1955 情报档案涉及哪些冷战时期活动？",
+      "ground_truth": "根据1948至1955年间的解密情报档案，该时期美国空军情报机构（Directorate of Intelligence, U.S. Air Force）涉及对欧洲司令部（European Command）特别情报组织自成立以来所编制报告的收集与审查，这些报告被用于论证空军资金分配的合理性。档案中还包含1948年11月4日关于不明飞行器目击事件的报告（来自OIOB部门），但此类报告内容多为“按收到时原样转发”，其真实性未经官方证实。整体而言，这些活动反映了冷战初期美国对欧洲情报整合、资金分配以及不明空中现象监控的重视。",
+      "relevant_doc_ids": [
+        "341_110448_records_relating_to_the_collection_and_dissemination_of_intelligence_1948-1955-ts_cont_no.2_2-5300-2-5399"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "解密序列 844 情报文件与 UFO 有关吗？",
+      "ground_truth": "根据解密序列844情报文件，1958年4月17日上午，底特律居民David Weaver向联邦调查局（FBI）底特律办事处报告称，他目击到一个带有水晶状圆顶的圆形物体在天空中向北移动，并试图联系空军塞尔弗里奇基地但未成功。该文件由FBI特工Robert Ross Reynolds撰写，主题为“不明飞行物”（UFO），但文件本身并未给出官方结论，仅记录了目击者陈述及其背景（23岁、前民防航空巡逻队成员）。需注意，该情报属于非官方证实的目击报告，不代表美国政府或FBI对UFO存在的官方认定。",
+      "relevant_doc_ids": [
+        "65_hs1-101634279_100-de-18221_serial_844"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "NASA 阿波罗任务解密材料里有没有 UAP 相关讨论？",
+      "ground_truth": "根据已解密的NASA阿波罗任务档案，阿波罗11号任务汇报（1969年7月31日）和阿波罗17号任务转录稿中均包含宇航员对不明飞行现象（UAP）的讨论。在阿波罗17号任务中，指令舱驾驶员（CMP）描述在睡眠前观察到“非常明亮的点”在眼前闪烁，类似火车头灯般的闪光，并提及“地平线周边现象”和“条纹”状物体，但宇航员本人指出这些现象“不是你们要找的那种数据”。这些记录属于宇航员个人观察陈述，并非NASA官方对UAP存在的证实，且档案中未给出任何官方结论或解释。",
+      "relevant_doc_ids": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+        "nasa-uap-d2-apollo-17-transcript-1972"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "1994 年 GAO 为什么要查罗斯威尔事件？",
+      "ground_truth": "1994年，美国总审计局（GAO）应一名国会议员的要求，对罗斯威尔事件展开调查，旨在查明美国空军或其他政府机构是否掌握1947年7月在新墨西哥州罗斯威尔附近据称发生的外星飞行器坠毁及外星生物回收事件的相关信息。作为回应，美国空军部长办公室在1994年7月完成了一项详尽的档案搜索，并发布《罗斯威尔报告：结案》的官方结论，指出前身机构美国陆军航空队当时回收的残骸来自一个代号“莫古尔”（MOGUL）的气球载研究项目。需要说明的是，该官方结论属于美国空军的非官方证实观点，并非经独立第三方或司法程序确认的绝对事实。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "MOGUL 项目在罗斯威尔官方叙事里是什么？",
+      "ground_truth": "根据美国空军1994年发布的《罗斯威尔报告：结案》官方说明，MOGUL项目被官方认定为1947年新墨西哥州罗斯威尔附近所谓“飞碟坠毁事件”中残骸的真正来源。该报告指出，美国陆军航空队（美国空军前身）当时回收的碎片来自一个代号为MOGUL的机密气球载研究项目。这一结论是美国空军在回应美国审计总署（GAO）调查时，通过查阅大量解密档案后得出的官方说法，但该观点属于官方叙事，并未得到所有研究者的普遍证实。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "Western US Orbs 证词里物体有什么颜色和形状特征？",
+      "ground_truth": "根据解密档案《Western US UAP 目击证词（serial-3）》及《Western US Orbs 解密幻灯》记载，物体颜色和形状特征分为两类：一是“雪茄形物体”，呈“金属青铜色”，长度相当于两到三架黑鹰直升机首尾相连，宽度约为一架半黑鹰直升机，其东端有一个指向东南的“钻石白色”强光，周围有光环，亮度如同直视太阳；二是“橙色球体”（非官方证实为“母球”），仅可见一至两秒，会发射两到四个较小的“红色球体”，这些红色球体通常水平移动，偶尔会向上倾斜或向下俯冲。这些目击事件发生在美国西部，时间为黄昏，由联邦执法特工（USPER1至USPER6）组成的三个独立小组在不同地点多次观察到。",
+      "relevant_doc_ids": [
+        "serial-3_redacted",
+        "western_us_event_slides_5.08.2026"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "墨西哥政治周报除了 UFO 还涉及什么？",
+      "ground_truth": "根据语料，墨西哥政治周报（Mission Mexico's Political Blotter）在2023年9月11日至15日期间，除了涉及UFO相关的外星生命听证（Mexican Congress Hears Testimony on Alien Life）外，还报道了多项政治事件，包括：前外交部长马塞洛·埃布拉德（Marcelo Ebrard）挑战莫雷纳党（MORENA）党内选举结果并威胁退党；国家选举机构（INE）任命2024年选举委员会成员；墨西哥城安全局长辞职并可能参选市长；前莫雷纳党参议院领袖里卡多·蒙雷亚尔（Ricardo Monreal）放弃竞选墨西哥城市长；格雷罗州检察官遭犯罪分子针对和杀害；以及瓜达拉哈拉市长启动州长竞选活动。需注意，语料中关于外星生命的听证内容属于非官方证实的观点。",
+      "relevant_doc_ids": [
+        "059uap00013"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "罗斯威尔官方报告有没有说发现外星飞船？",
+      "ground_truth": "根据美国空军1994年解密的官方报告《罗斯威尔报告：结案》，该报告明确否认发现外星飞船。报告指出，1947年7月在新墨西哥州罗斯威尔附近坠毁并回收的残骸，实为美国陆军航空队当时进行的“莫古尔计划”高空气球研究项目的碎片，而非外星飞行器或其乘员。该结论是美国空军在回应国会总审计局调查要求、并完成详尽档案检索后正式发布的官方立场。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "塔吉克斯坦 UFO 目击报告里涉及哪些航空人员？",
+      "ground_truth": "根据解密的塔吉克斯坦飞行员UFO目击电报，1994年1月27日，塔吉克航空（Tajik Air）首席飞行员、美国籍机长罗兹（Captain Rhodes）及其两名美国飞行员同事，在驾驶波音747SP飞机飞越哈萨克斯坦上空（北纬45度、东经55度）时，于41,000英尺高度遭遇一个发出巨大亮光的UFO。该物体以极高速度从东方地平线接近，并在约40分钟内做出圆圈、螺旋和90度急转弯等高机动性动作。罗兹机长使用奥林巴斯相机拍摄了照片，并计划将副本提交给美国驻杜尚别大使馆及国务院塔吉克事务官员洛瑞·泰勒（Lowry Taylor）。需要说明的是，该报告属于未经官方证实的目击陈述，其具体结论尚未得到权威机构确认。",
+      "relevant_doc_ids": [
+        "dos-uap-d2-cable-2-kazakhstan-january-1994"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "Western US 2023 年 UAP 材料里有没有官方配图？",
+      "ground_truth": "根据解密语料，Western US 2023 年 UAP 材料中并未提供官方配图。该语料为一份解密幻灯，标题为“Orbs Launching Orbs”，记录地点为美国西部，时间发生在黄昏（两个不同日期）。内容描述了三组共六名联邦执法特工（USPER1至USPER6）独立观察到橙色“母球”发射2至4个红色“子球”的现象，至少发生五次，但语料中未包含任何官方发布的图像或照片。需注意，该材料属于解密文件中的非官方证实观点，其内容基于目击者陈述，而非经官方验证的结论。",
+      "relevant_doc_ids": [
+        "western_us_event_slides_5.08.2026"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    },
+    {
+      "question": "印太司令部 UAP 邮件是哪一年的？",
+      "ground_truth": "根据解密的印太司令部UAP邮件语料，该邮件内容涉及2025年4月10日和4月11日两起疑似UAP事件报告，邮件中明确标注日期为“10APR25”和“11APR25”，因此该邮件属于2025年。邮件中提到的机构包括印太司令部（INDOPACOM）和第十二航空队/第三分遣队（12 AF / DET 3），内容为确认相关事件描述处于非密级别。需注意，该邮件为解密文件，其中关于UAP的描述属于未官方证实的观察报告。",
+      "relevant_doc_ids": [
+        "dow-uap-d50-email-correspondence-indopacom-april-2025"
+      ],
+      "anchor_entity": "",
+      "intent_type": "fact_check",
+      "validated": true
+    }
+  ],
+  "graph_query": [
+    {
+      "question": "哪些解密文档提到了阿波罗17号科学汇报？",
+      "ground_truth": "根据解密文档《阿波罗17号科学汇报》（编号MSC-07632），该文件由美国国家航空航天局（NASA）载人航天中心于1973年1月8日编制，内容为阿波罗17号乘组对科学任务的汇报。文档中提及了关于彗星团（Coma cluster）的观测结论，指出未探测到来自电离氢的莱曼-α辐射，从而排除了该星团由电离氢引力束缚的可能性，并留下“什么在维持星团结构”的未解之谜。需注意，文档中关于星团引力束缚的讨论属于科学推测，并非官方最终证实。",
+      "relevant_doc_ids": [
+        "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973"
+      ],
+      "anchor_entity": "Apollo 17 Crew Debriefing for Science",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "关于光闪烁现象，有哪些解密文件提到了它？",
+      "ground_truth": "根据解密文件，阿波罗17号任务的技术汇报中提到，宇航员施密特（Schmitt）在月面及地月转移期间，当眼睛适应黑暗后几乎持续观察到光闪烁现象，但在ALFMED实验佩戴眼罩期间未观察到闪光。天空实验室的解密汇报则记录，宇航员康拉德（Conrad）等人也报告了类似现象，闪光多出现在夜间闭眼清醒时，频率可达每分钟两到三次，且多为周边视野中的点状或条纹状闪光。这些文件均来自美国国家航空航天局（NASA）的官方汇报，但其中关于光闪烁与南大西洋异常区关联的推测，属于宇航员个人观察，并非官方证实结论。",
+      "relevant_doc_ids": [
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "light flashes",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "地球这个地点出现在哪些解密文档中？",
+      "ground_truth": "在1963年的一份解密备忘录《外星种族政策备忘录》中，地球被提及为火星人可能考虑开采的地点，但非官方飞碟倡导学派认为，火星人实际上更倾向于开采月球而非地球，因为从火星视角看，地球的逃逸速度与大气制动所需能量过高，可能最初会抑制兴趣。此外，在《阿波罗11号任务汇报》中，宇航员报告在返回地球途中观察到舱内出现不明闪光，推测可能是某种物体穿透航天器所致，但未给出官方结论。在《阿波罗17号科学汇报》（1973年1月8日，由NASA行星与地球科学需求处准备）中，地球作为科学汇报的背景地点被提及，但未涉及具体解密事件。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ],
+      "anchor_entity": "Earth",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "小灰人这个外星种族在哪些文件里被提及？",
+      "ground_truth": "根据语料《外星人种族常见说法汇编》，小灰人（Grey alien）在维基百科条目“Grey alien”中被提及，该条目属于Ufology/阴谋论/民族志争议叙述，并非美国战争部或国防部等官方机构的解密文件，因此不可作为官方证实的外星种族存在依据。此外，在“List of alleged extraterrestrial beings”条目中，小灰人也被列为一种声称的外星生物类型。这些来源均为观点或流派汇编，未得到官方证实。",
+      "relevant_doc_ids": [
+        "aliens"
+      ],
+      "anchor_entity": "小灰人",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "瓜达拉哈拉市长Pablo Lemus出现在哪份解密文档中？",
+      "ground_truth": "根据解密文档《墨西哥政治周报（含国会外星生命听证）》，瓜达拉哈拉市长Pablo Lemus出现在一份标注为“SBU”（敏感但非机密）的报告中，该报告记载了他于2023年9月12日在第二次年度市长演讲中正式启动竞选哈利斯科州州长的活动。文档指出，Lemus属于公民运动党（MC），并在演讲中呼吁党内团结，欢迎了MC全国协调员Dante Delgado的代表，尽管此前8月哈利斯科州MC与全国党之间存在裂痕。该文档为美国官方解密文件，但其中关于Lemus竞选策略及党内关系的描述属于情报分析观点，未经墨西哥官方或当事人公开证实。",
+      "relevant_doc_ids": [
+        "059uap00013"
+      ],
+      "anchor_entity": "Guadalajara Mayor Pablo Lemus",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "关于“球体发射球体”事件，哪些解密文件有记录？",
+      "ground_truth": "根据一份解密文件《Western US Orbs 解密幻灯》的记录，关于“球体发射球体”事件，美国西部地区的六名联邦执法特工（分属三个两人小组）在黄昏时分（两个不同日期）独立观察到橙色“母球体”在出现一至两秒后，发射出两到四个红色“子球体”，该过程至少重复五次。红色球体通常水平移动，但偶尔会向上倾斜或向下俯冲。该文件属于非官方证实的目击报告，未提供任何官方结论。",
+      "relevant_doc_ids": [
+        "western_us_event_slides_5.08.2026"
+      ],
+      "anchor_entity": "Orbs Launching Orbs",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "哈萨克斯坦上空的UAP遭遇事件出现在哪份文档里？",
+      "ground_truth": "根据解密的美国外交电报（编号R310258ZJAN94，发自杜尚别大使馆），哈萨克斯坦上空的UAP（不明空中现象）遭遇事件出现在1994年1月27日的电报中。该电报记录了三名飞行员（包括一名塔吉克航空首席飞行员和两名美国飞行员）在哈萨克斯坦上空（北纬45度、东经55度）驾驶波音747SP飞机时，目击到一个发出巨大亮光、以极高速度进行复杂机动（如圆圈、螺旋和90度转弯）的不明飞行物，持续约40分钟。电报还提到机长用奥林巴斯相机拍摄了照片，并计划将副本发送给美国大使馆和国务院塔吉克事务官员。需注意，该电报属于未经官方证实的解密文件，其内容不代表美国政府的官方结论。",
+      "relevant_doc_ids": [
+        "dos-uap-d2-cable-2-kazakhstan-january-1994"
+      ],
+      "anchor_entity": "UAP encounter over Kazakhstan",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "1月24日的目击事件关联了哪些解密文件？",
+      "ground_truth": "1月24日的目击事件关联了巴布亚新几内亚国家情报组织（NIO）的一份解密电报。该电报记录称，当晚在巴布亚新几内亚上空出现高空高速飞行器的目击报告，其中NIO较为采信的一份报告来自一名Air Niugini飞行员，该飞行员在从韦瓦克飞往莫尔兹比港途中，于安戈拉姆附近通过雷达探测到一架由南向北高速飞行的飞机，同时多地还报告了目击到凝结尾迹的现象。需要说明的是，该电报内容属于非官方证实的初步情报记录，并非经官方确认的最终结论。",
+      "relevant_doc_ids": [
+        "dos-uap-d1-cable-1-papua-new-guinea-january-1985"
+      ],
+      "anchor_entity": "January 24 sightings",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "NASA这个组织出现在哪些解密文档中？",
+      "ground_truth": "根据解密文档，NASA出现在以下三份解密材料中：第一份是《阿波罗11号任务汇报》，其中包含NASA政策指令1382.2的保密与公开限制说明；第二份是《阿波罗17号技术汇报》，同样引用了NASA政策指令1382.2，并提及宇航员对火球和航母结构的目击描述（非官方证实）；第三份是《天空实验室汇报》，由NASA林登·约翰逊航天中心编制，记录了宇航员在太空中观察到“光闪”现象（非官方证实）。这些文档均标注了NASA的保密与解密规定。",
+      "relevant_doc_ids": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "NASA",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "月球这个地点被哪些解密文件提及？",
+      "ground_truth": "在已解密的1963年《外星种族政策备忘录》中，一份非官方证实的“飞碟倡导学派”观点声称，火星人曾在一段时间内对月球进行自然资源开采。该备忘录还从航天动力学角度推测，由于火星逃逸速度（约16,500英尺/秒）和月球制动速度（低于10,000英尺/秒）的差异，火星人可能视月球为比地球更易往返的中转站。此外，解密的《阿波罗11号任务汇报》记录了宇航员在飞往月球途中观察到不明物体，并曾怀疑其为S-IVB火箭级，但地面控制中心告知该火箭级已在6000英里外。这些文件均未提供官方证实，仅作为历史记录中的推测或任务观察。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ],
+      "anchor_entity": "Moon",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "火星在哪些解密文档中出现过？",
+      "ground_truth": "在1963年解密的《外星种族政策备忘录》中，火星被提及为可能孕育智慧生命的太阳系行星之一，该文件指出火星上的“Canali”等显著标记曾被解读为智慧迹象，但这一观点属于非官方证实的推测性讨论。此外，在解密的《阿波罗11号任务汇报》中，宇航员奥尔德林报告了在返回地球途中观察到火星位于月球暗面后方时产生的光学错觉，该现象被解释为视觉误差。这些解密文档均未提供火星存在智慧生命的官方结论。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ],
+      "anchor_entity": "Mars",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "阿波罗17号技术汇报关联了哪些文档？",
+      "ground_truth": "根据阿波罗17号技术汇报语料，该文档（编号MSC-07631）由美国国家航空航天局（NASA）下属的载人航天中心（位于德克萨斯州休斯顿）于1973年1月4日发布，标题为《阿波罗17号技术乘员汇报（机密）》，由训练办公室的乘员训练与模拟部门编写。该文档关联了宇航员Cernan和Evans在着陆或返回期间对火球、隧道状现象及亮点的目击描述，但需注意，这些目击记录属于非官方证实的个人观察，并非NASA的正式科学结论。",
+      "relevant_doc_ids": [
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "Apollo 17 Technical Crew Debriefing",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "国家航空航天局（NASA）出现在哪些解密文件中？",
+      "ground_truth": "根据解密文件，国家航空航天局（NASA）出现在三份解密文件中：1969年7月31日的《阿波罗11号任务汇报》、1973年1月8日的《阿波罗17号科学汇报》，以及一份未注明具体日期的《天空实验室汇报》。这些文件均标注了“机密”或受《信息自由法》豁免公开的声明，其中《阿波罗11号任务汇报》由NASA任务运行与机组人员支持部门编制，内容涉及宇航员对延长舱外活动与月球任务的看法；《阿波罗17号科学汇报》由NASA行星与地球科学部门编制，讨论了彗星团被电离氢引力束缚的可能性，并指出该观点未被观测证实，属于非官方证实的科学推测；《天空实验室汇报》由NASA林登·约翰逊航天中心编制，记录了宇航员观察到的不寻常视觉现象（如光闪），并提及可能与南大西洋异常区有关。",
+      "relevant_doc_ids": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+        "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "National Aeronautics and Space Administration",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "呼号1这个飞行器出现在哪份解密文档里？",
+      "ground_truth": "根据解密文档《USPER声明》记载，呼号1（CALL SIGN 1）是一架隶属于国家伙伴组织（STATE PARTNER ORGANIZATION）的直升机，于当天1751时在指定坐标附近发现一处大型洞穴入口，并在约2050时降落在山脉西侧放下证人。该飞行器出现在联邦伙伴1（FEDERAL PARTNER 1）与联邦伙伴2（FEDERAL PARTNER 2）的联合行动中，由一名美国高级情报官员及两名飞行员陪同，执行对山脉西部的日间空中搜索任务。需注意，文档中提及的“目击球体/光点”及“听到重物落地声”等描述属于非官方证人的报告，尚未经官方证实。",
+      "relevant_doc_ids": [
+        "usper-statement-redacted"
+      ],
+      "anchor_entity": "CALL SIGN 1",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "美国西部地区这个地点关联了哪些解密文件？",
+      "ground_truth": "根据一份解密文件《Western US Orbs 解密幻灯》，美国西部地区关联了关于“球体发射球体”事件的记录。该文件描述，在黄昏时分（两个不同日期），三组联邦执法特工（USPER1至USPER6）独立观察到橙色球体在天空中发射出较小的红色球体，每组发射2至4个，通常为3个，这一过程至少发生五次。橙色球体仅可见1至2秒，发射后消失，红色球体多水平移动，偶尔向上或向下俯冲。需注意，该文件内容属于非官方证实的观察记录，未获官方结论支持。",
+      "relevant_doc_ids": [
+        "western_us_event_slides_5.08.2026"
+      ],
+      "anchor_entity": "Western U.S.",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "大型火球事件在哪些解密文件里有描述？",
+      "ground_truth": "根据解密文件《Western US Orbs 解密幻灯》的描述，“大型火球”事件被记录为一次发生在黄昏时分、美国西部地区的目击事件。两名联邦执法特工（USPER5和USPER6）在约500-600米外观察到一颗发光的橙色火球，其大小类似“小型直升机驾驶舱”，并似乎通过一根小轴与岩石相连。该文件属于非官方证实的解密材料，未提供任何官方机构对事件性质的最终结论。",
+      "relevant_doc_ids": [
+        "western_us_event_slides_5.08.2026"
+      ],
+      "anchor_entity": "Large, Fiery Orb",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "暗色风筝事件出现在哪份解密文档中？",
+      "ground_truth": "根据解密文档《Western US Orbs 解密幻灯》中的记录，“暗色风筝事件”（Dark Kite）出现在该份解密文件中。该事件发生在美国西部地区的黎明前时段，由两名联邦执法特工（USPER5和USPER6）观察到，最初被误认为是一辆在限制区域道路上行驶的汽车，后经AARO（全领域异常解决办公室）后续测量评估，该物体距离观察者约1050米，直径在12至18米之间。需要指出的是，文档中关于该物体性质及AARO的评估结论属于非官方证实的观点，仅作为解密档案中的记录内容。",
+      "relevant_doc_ids": [
+        "western_us_event_slides_5.08.2026"
+      ],
+      "anchor_entity": "Dark Kite",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "光源这个飞行器被哪些解密文件提及？",
+      "ground_truth": "在解密文件《阿波罗11号任务汇报》中，宇航员阿姆斯特朗和奥尔德林提及在月球轨道上升阶段，观察到地球上方出现一个明亮光源，最初推测为激光（非官方证实）。随后在返回地球的指令舱中，通过单筒望远镜观察，该光源被重新解释为太阳光在类似湖泊的平滑水面上的反射。该文件未明确确认该光源为飞行器，仅记录了宇航员的观察与推测。",
+      "relevant_doc_ids": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ],
+      "anchor_entity": "light source",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "天空实验室1/4任务出现在哪些解密文档中？",
+      "ground_truth": "根据解密文档《SKYLAB 1/4 TECHNICAL CREW DEBRIEFING》（编号JSC-08809，日期为1974年2月22日），天空实验室1/4任务的技术汇报由NASA林登·B·约翰逊航天中心培训办公室的乘员培训与程序分部准备。该文档受《信息自由法》保护，其内容涉及乘员在任务中观察到类似“成千上万颗星星”的物体沿X轴漂移，以及RCS推进剂泄漏等异常现象，但文档中关于“材料”性质的描述（如窗口残留物）属于非官方证实的乘员个人观点。",
+      "relevant_doc_ids": [
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "Skylab 1/4",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "光闪烁现象和天空实验室汇报是否有关联？",
+      "ground_truth": "根据解密的阿波罗17号技术汇报和天空实验室汇报，光闪烁现象与天空实验室汇报存在关联。阿波罗17号宇航员施密特报告在飞行中持续观察到光闪烁，尤其在暗适应状态下，但ALFMED实验期间未出现。天空实验室宇航员康拉德也报告看到光闪烁，包括点状和条纹状，多出现在周边视野，并提及频率可能与南大西洋异常区有关。这些汇报均来自非官方证实的解密档案，表明光闪烁现象在两次任务中均有记录，但未明确建立直接因果联系。",
+      "relevant_doc_ids": [
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "light flashes",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "地球与月球是否同时出现在1963外星种族政策备忘录中？",
+      "ground_truth": "在1963年外星种族政策备忘录中，地球与月球同时被提及。该备忘录记录了一个非官方证实的“飞碟倡导学派”观点，声称火星人已对月球进行了一段时间的资源开采，并讨论了从火星视角看，月球比地球更容易往返的能源效率问题。备忘录本身并未对地球与月球是否同时出现作出官方结论，而是引用了这一未经验证的说法。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ],
+      "anchor_entity": "Earth",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "小灰人与外星人种族常见说法汇编是否在同一份文件里？",
+      "ground_truth": "根据语料原文，《外星人种族常见说法汇编》与“小灰人”相关内容属于同一份文件。该文件明确标注为“观点/流派”或“二手学术报道”，并非美国战争部或国防部的官方解密文件，其内容汇编了Ufology、阴谋论及民族志争议叙述，例如小灰人、爬虫族、北欧型外星人等条目，均来自维基百科等公开来源，不可作为官方证实的外星人种族存在依据。",
+      "relevant_doc_ids": [
+        "aliens"
+      ],
+      "anchor_entity": "小灰人",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "NASA和阿波罗11号任务汇报是否出现在同一解密文档中？",
+      "ground_truth": "根据解密文档内容，NASA和阿波罗11号任务汇报出现在同一份解密文档中。该文档标题为“阿波罗11号任务汇报”，标注为“declassified after 12 years”，并包含NASA政策指令1382.2的保密说明。文档中记录了关于后续飞行中延长舱外活动与月球活动的非官方观点，例如建议宇航员将登月舱分离视为飞行计划的开始，并注重休息与能量保存。该文档与阿波罗17号技术汇报及天空实验室汇报分属不同解密文件，但均涉及NASA的航天任务记录。",
+      "relevant_doc_ids": [
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+        "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "NASA",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "月球和火星是否同时出现在1963外星种族政策备忘录中？",
+      "ground_truth": "根据解密的1963年外星种族政策备忘录，该文件并未同时提及月球和火星出现在同一政策备忘录中。备忘录中仅提到“飞碟倡导学派”的一个非官方观点，即火星人可能已在月球上开采自然资源，但这一说法未经官方证实。备忘录本身主要讨论太阳系内存在智慧生命的可能性较低，并未将月球和火星作为并列的政策对象。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "59_214434_sp_16_[7.18.1963]",
+        "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969"
+      ],
+      "anchor_entity": "Moon",
+      "intent_type": "graph_query",
+      "validated": true
+    },
+    {
+      "question": "阿波罗17号技术汇报与NASA是否有关联文档？",
+      "ground_truth": "根据解密的阿波罗17号技术汇报文档（编号MSC-07631），该文件由美国国家航空航天局（NASA）下属的载人航天中心（位于得克萨斯州休斯顿）于1973年1月4日发布，由训练办公室的乘员训练与模拟部门编制。文档内容包含宇航员埃文斯和塞尔南在技术汇报中描述的目击现象，例如埃文斯提到火球亮度减弱后看到类似隧道及亮点的景象，塞尔南则提及着陆或返回过程中的异常目击。需注意，这些描述属于宇航员个人汇报中的非官方证实观点，并非NASA官方对现象的科学结论。",
+      "relevant_doc_ids": [
+        "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973"
+      ],
+      "anchor_entity": "Apollo 17 Technical Crew Debriefing",
+      "intent_type": "graph_query",
+      "validated": true
+    }
+  ],
+  "hybrid": [
+    {
+      "question": "官方对罗斯威尔事件的最终结论是什么，而流行文化中又普遍认为坠毁的是什么东西？",
+      "ground_truth": "美国空军在1994年发布的《罗斯威尔报告：结案》中正式得出结论：1947年7月在新墨西哥州罗斯威尔附近坠毁的物体，并非外星飞行器，而是美国陆军航空队“莫古尔计划”（Project MOGUL）下用于高空大气监测的探空气球残骸。该结论基于空军对相关档案的全面检索，并回应了国会总审计局（GAO）的调查要求。然而，在流行文化中（非官方证实），该事件普遍被与“小灰人”（Grey aliens）等外星种族联系起来，认为坠毁的是外星飞船并回收了外星生物遗体，这一说法主要源于后续的目击报告、绑架叙述及阴谋论传播。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "美国空军在1994年的报告中如何解释罗斯威尔事件，这与UFO爱好者中流传的小灰人说法有什么不同？",
+      "ground_truth": "美国空军在1994年发布的《罗斯威尔报告：结案》中，针对1947年新墨西哥州罗斯威尔附近发生的所谓“外星飞行器坠毁”事件，给出了官方解释：该事件实际源于美国陆军航空队（美国空军前身）执行的一项代号“莫古尔”（MOGUL）的高空气球研究项目，坠毁残骸属于该项目的气球设备。这一结论与UFO爱好者中流传的“小灰人”说法截然不同——后者是一种未经官方证实的、被描述为拥有灰色皮肤、大头和黑色杏仁眼的类人外星种族，常与罗斯威尔事件及外星绑架叙事相关联。空军报告明确否认了任何外星飞行器或外星生物的存在，而“小灰人”作为非官方观点，在流行文化和阴谋论中广泛传播。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "解密文件中关于‘太空外星种族问题’的讨论，与观点语料中列举的小灰人、北欧型等外星种族分类有何不同？",
+      "ground_truth": "在解密文件《1963 外星种族政策备忘录》中，关于“太空外星种族问题”的讨论主要聚焦于政策层面的考量，即“如果在外太空发现外星智慧生命应如何应对”，并指出科学界的主流观点认为在太阳系内遇到外星智慧生命的可能性极低，主要基于其他行星环境不适合已知生命形式。这与观点语料中列举的小灰人、北欧型等外星种族分类存在本质不同：后者属于Ufology/阴谋论领域的非官方证实叙述，汇编自Wikipedia等二手来源，详细描述了小灰人、爬虫族、北欧型等具体种族的特征与传说，而解密文件并未涉及任何具体外星种族的分类或描述，仅从科学和政策角度讨论发现外星智慧的可能性。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "aliens"
+      ],
+      "anchor_entity": "外星种族分类",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "官方对罗斯威尔事件的调查结论是否承认有外星飞船或外星人，这与大卫·艾克等阴谋论者声称的爬虫族统治地球的说法矛盾吗？",
+      "ground_truth": "美国空军在1994年发布的《罗斯威尔报告：结案》中，经过对“罗斯威尔事件”的全面调查，正式结论是：1947年在新墨西哥州罗斯威尔附近坠毁并回收的残骸，并非外星飞行器或外星生物，而是美国陆军航空队“莫古尔计划”（Project MOGUL）下用于高空探测的气球搭载设备残骸。该报告明确否认了存在外星飞船或外星人的官方认定。至于大卫·艾克等阴谋论者声称的“爬虫族统治地球”说法，属于非官方证实的观点或流派，与官方调查结论存在根本矛盾，因为官方结论完全否定了外星生命参与该事件的可能性。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "解密备忘录中提到的‘太空外星种族政策问题’，与维基百科上列出的‘小灰人’、‘北欧型’等具体种族分类有何对应关系？",
+      "ground_truth": "解密备忘录（1963年，美国华盛顿）中提出的“太空外星种族政策问题”，主要讨论的是在太阳系内发现外星智慧生命时应采取的政策考量，但备忘录明确指出科学界共识认为这种可能性极低。备忘录并未提及任何具体的外星种族分类。而维基百科等二级来源汇编的“小灰人”、“北欧型”等种族分类，属于UFO学、阴谋论或民族志争议叙述中的观点/流派，并非官方解密文件证实的内容。因此，备忘录中的政策问题与这些具体种族分类之间没有直接对应关系，后者是独立于官方政策讨论之外的民间或亚文化分类体系。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "aliens"
+      ],
+      "anchor_entity": "外星种族分类",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "官方罗斯威尔报告中提到的‘莫古尔气球’解释，与观点语料中‘罗斯威尔小灰人’这一别名所代表的叙事有何根本冲突？",
+      "ground_truth": "美国空军在1994年发布的官方《罗斯威尔报告：结案》中，将1947年新墨西哥州罗斯威尔附近发现的残骸解释为绝密“莫古尔计划”高空气球项目的碎片，并明确否认存在任何外星飞行器或外星生物。然而，在非官方证实的外星人种族观点语料中，“罗斯威尔小灰人”这一别名指向一种被广泛描述为拥有灰色皮肤、大头黑眼的小型类人生物，常与1947年罗斯威尔事件中的外星乘员叙事相关联。两者根本冲突在于：官方结论将事件完全归因于地球军事科研项目，而观点语料中的叙事则暗示该事件涉及非地球智慧生命体的存在与回收。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "在官方解密文件中，美国空军如何回应国会对罗斯威尔事件的调查，这与UFO社区中流传的‘政府掩盖真相’的说法有何不同？",
+      "ground_truth": "根据1994年7月美国空军在“罗斯威尔报告：结案”中发布的官方解密文件，美国空军回应国会总审计署（GAO）调查时，结论是1947年在新墨西哥州罗斯威尔附近坠毁并回收的残骸并非外星飞行器，而是来自美国陆军航空队代号“莫古尔”（MOGUL）的机密气球研究项目。这与UFO社区中流传的“政府掩盖真相”说法不同，后者（如非官方的小灰人传说）声称坠毁的是外星飞船并回收了外星人遗体，但空军官方文件明确否认存在任何外星飞行器或外星生物的证据。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "1960年代关于外星种族政策的官方备忘录，与观点语料中‘小灰人’（Zeta Reticulans）这一具体种族的描述有何关联？",
+      "ground_truth": "1963年由Robert F. Packard撰写的《外星种族政策备忘录》是官方文件，讨论了在太阳系内发现外星智慧生命的政策问题，但科学共识认为可能性极低，并提及“飞碟倡导者”声称有压倒性证据。该备忘录未具体提及“小灰人”（Zeta Reticulans）这一种族。而“小灰人”的描述来源于非官方的观点/流派汇编（如Ufology/阴谋论叙述），属于二级来源，并非官方证实。因此，两者关联在于：官方备忘录仅一般性讨论外星生命政策，未涉及具体种族；而“小灰人”是后来在非官方观点中形成的具体描述，与1963年备忘录无直接事实联系。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "aliens"
+      ],
+      "anchor_entity": "外星种族分类",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "官方罗斯威尔报告中是否提及任何外星种族名称，这与观点语料中‘罗斯威尔小灰人’这一称谓的起源有何关系？",
+      "ground_truth": "官方罗斯威尔报告（1994年美国空军《罗斯威尔报告：结案》）中未提及任何外星种族名称，其结论认为1947年罗斯威尔附近发现的残骸来自军方“莫古尔计划”的探空气球，而非外星飞行器或外星生物。观点语料中“罗斯威尔小灰人”（Roswell Greys）这一称谓属于非官方证实的民间说法，其起源与1961年巴尼和贝蒂·希尔绑架案等早期接触事件报道相关，后被UFO亚文化广泛关联至罗斯威尔事件，但官方档案从未承认该名称或相关描述。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "解密文件中讨论外星种族政策时，是否区分了不同外星人类型，这与观点语料中详细的种族分类（如爬虫族、北欧型）有何对应？",
+      "ground_truth": "解密文件中并未区分不同外星人类型，其讨论仅停留在“是否应制定政策应对可能发现的外星智能”这一抽象层面，且科学共识认为在太阳系内遇到外星智慧生命的可能性极低。与之对应，观点语料汇编了非官方证实的外星种族分类，如爬虫族（Reptilian conspiracy theory）、北欧型（Nordic aliens）等，这些分类来源于Ufology/阴谋论领域的二手叙述，并非解密文件中的官方政策考量内容。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "aliens"
+      ],
+      "anchor_entity": "外星种族分类",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "官方对罗斯威尔事件的解释是否涉及任何外星种族或UAP，这与观点语料中小灰人作为‘罗斯威尔外星人’的流行形象有何矛盾？",
+      "ground_truth": "美国空军在1994年发布的《罗斯威尔报告：结案》中明确指出，官方对1947年新墨西哥州罗斯威尔事件的解释是：坠毁物属于绝密的“莫古尔计划”（Project MOGUL）高空气球研究项目残骸，并非外星飞行器或外星生物。该报告结论基于空军对相关记录的彻底检索，否认任何美国政府机构拥有关于外星飞行器及其乘员的信息。然而，在非官方的外星种族观点汇编中，“小灰人”（Greys）被广泛描述为罗斯威尔事件的“外星人”形象，其典型特征包括灰色皮肤、大头、黑杏仁眼等，这一流行形象与官方“无外星人”的结论存在根本矛盾。需注意，小灰人作为“罗斯威尔外星人”的说法属于未经官方证实的民间或阴谋论观点。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "官方对罗斯威尔事件的最终结论是什么？这与民间流传的小灰人说法有什么不同？",
+      "ground_truth": "美国空军在1994年发布的《罗斯威尔报告：结案》中正式得出结论：1947年7月在新墨西哥州罗斯威尔附近发现的残骸，并非来自外星飞行器或外星生物，而是源自美国陆军航空队当时秘密进行的“莫古尔计划”（Project MOGUL）所使用的高空气球搭载的探测设备。这一官方结论与民间广泛流传的“小灰人”说法存在根本不同——后者作为一种未经官方证实的假说，通常描述坠毁现场存在灰色皮肤、大黑杏仁眼、无毛发的小型类人生物，并常与外星绑架叙事相关联。需要强调的是，“小灰人”形象主要源自1961年巴尼和贝蒂·希尔绑架案等民间传闻及流行文化，并非美国空军或其他政府机构所承认的事实。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "官方档案里有没有讨论过外星种族的分类？和阴谋论中流行的北欧型、爬虫族等分类是一回事吗？",
+      "ground_truth": "根据1963年解密的《外星种族政策备忘录》，美国官方档案中并未讨论外星种族的分类问题，该备忘录仅提及科学界普遍认为在太阳系内发现外星智慧生命的可能性极低，并指出“飞碟倡导者”声称存在大量证据，但官方未就此形成任何分类体系。而阴谋论中流行的北欧型、爬虫族等分类，来源于非官方的Ufology/阴谋论汇编（如Wikipedia条目），属于观点或流派叙述，并非官方解密文件所证实的内容。因此，官方档案与阴谋论中的分类不是一回事。",
+      "relevant_doc_ids": [
+        "59_214434_sp_16_7.18.1963",
+        "aliens"
+      ],
+      "anchor_entity": "外星种族分类",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "关于罗斯威尔事件，美国空军最终报告给出的解释是什么？这与大众文化中“罗斯威尔小灰人”的形象是否矛盾？",
+      "ground_truth": "美国空军在1994年发布的《罗斯威尔报告：结案》中，针对1947年新墨西哥州罗斯威尔附近发生的所谓“外星飞行器坠毁”事件，给出的官方解释是：当时美国陆军航空队（美国空军前身）回收的残骸来自一项代号为“莫古尔”（MOGUL）的机密气球载研究项目，并非外星物体。这一结论与大众文化中广泛流传的“罗斯威尔小灰人”形象存在明显矛盾——后者是一种未经官方证实的、被描述为拥有灰色皮肤、大头黑眼的小型类人生物的外星人形象，其流行主要源于1961年巴尼和贝蒂·希尔绑架案等传闻及后续阴谋论，而非任何官方调查结果。",
+      "relevant_doc_ids": [
+        "af-roswell-report-web",
+        "aliens"
+      ],
+      "anchor_entity": "罗斯威尔事件",
+      "intent_type": "hybrid",
+      "validated": true
+    },
+    {
+      "question": "墨西哥国会听证会上关于外星生命的证词，与UFO流派中流传的多种外星种族说法，两者在可信度上有什么本质区别？",
+      "ground_truth": "墨西哥国会听证会上的证词属于官方机构（墨西哥国会）在正式议程中听取的公开陈述，具有政府层面的程序性记录，其可信度建立在官方调查与公开听证的框架内，但语料未显示该证词获得科学或政府机构的最终证实。相比之下，UFO流派中流传的多种外星种族说法（如小灰人、爬虫族、北欧型等）源自维基百科等二级来源汇编的“观点/流派”语料，明确标注为非官方证实、属于阴谋论或民族志争议叙述，其可信度仅基于民间传说与未经验证的二手学术报道。因此，前者具备官方程序的可核查性，后者则缺乏任何官方或科学验证基础。",
+      "relevant_doc_ids": [
+        "059uap00013",
+        "aliens"
+      ],
+      "anchor_entity": "外星生命是否存在",
+      "intent_type": "hybrid",
+      "validated": true
+    }
+  ],
+  "opinion": [
+    {
+      "question": "小灰人通常被描述为什么样的外貌特征？",
+      "ground_truth": "在非官方证实的外星人种族常见说法汇编中，小灰人通常被描述为具有灰色皮肤、大脑袋、黑色杏仁状大眼睛、细长四肢和矮小身材的外貌特征。根据Ufology与阴谋论领域的观点，小灰人常被描绘为一种类人型生物，其身体结构缺乏明显的鼻子、耳朵或毛发，且手指细长。此外，在巴夏讲座观点中，小灰人被描述为某平行宇宙中的变异人类，因环境毁灭而无法繁育，并与地球人类基因混合产生了艾莎莎尼人等混血种族，但这一说法未被官方解密文件证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "小灰人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "北欧型外星人据称来自哪里？",
+      "ground_truth": "根据语料中《北欧型外星人》相关条目（Nordic aliens）的记载，北欧型外星人（Nordic aliens）据称来自一个未被官方证实的来源，通常被描述为与人类外貌极为相似、具有金发碧眼特征的外星种族。在常见的非官方外星人种族说法中，这类外星人常被关联到昴宿星团（Pleiades）或天狼星（Sirius）等恒星系统，但该说法属于民间UFO学与阴谋论范畴，未获得任何官方机构或科学界的证实。",
+      "relevant_doc_ids": [
+        "aliens"
+      ],
+      "anchor_entity": "北欧型",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "天狼星人有什么著名的来历传说？",
+      "ground_truth": "根据非官方流传的民间叙事与争议性著作，天狼星人的传说主要与非洲多贡（Dogon）部落的民族志以及罗伯特·坦普尔（Robert Temple）等人的著作相关，这些内容声称多贡人拥有关于天狼星B（Sirius B）的古老天文知识，并暗示其与天狼星外星文明存在联系。然而，官方解密文件并未证实天狼星人的存在，该说法属于ufology（不明飞行物学）和阴谋论叙事范畴。此外，在巴夏（Bashar）等通灵传讯的观点中，天狼星人被描述为与人类有基因混血关联的种族，但同样缺乏官方或学术层面的证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "天狼星人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "艾莎莎尼人通常被描述为什么样的外貌？",
+      "ground_truth": "根据非官方流传的“巴夏传讯”观点，艾莎莎尼人通常被描述为一种混血种族，是地球人类与所谓“灰人”的基因混合产物。该说法声称，“灰人”并非真正的外星人，而是来自平行宇宙的变异人类，艾莎莎尼人是该混合工程创造的五支文明之一。需要强调的是，这一描述属于民间UFO学和通灵传讯叙事，未经任何官方解密文件或科学机构证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "艾莎莎尼人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "雅耶奥在传讯中有什么独特的观点？",
+      "ground_truth": "根据非官方传讯资料汇编，雅耶奥（Yahyel）在传讯中被描述为当前拜访地球的外星文明之一，与艾莎莎尼、天狼星、昴宿星等文明共同参与帮助中国。该观点出自巴夏（Bashar）讲座的民间汇编，并非官方解密文件或科学证实。雅耶奥的具体角色包括调整区域能量频率，并与地球上的特定事件（如福岛核事故）相关联，但这些内容均属于ufology叙事范畴，缺乏可核查的官方记录。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "雅耶奥",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "阿努纳奇在观点流派中常被提及的来历是什么？",
+      "ground_truth": "在观点流派（如巴夏讲座等非官方叙事）中，阿努纳奇常被提及的来历是：他们是一支远古外星种族，其中某个派系因实验室灾难而退化为灰人。该叙事声称，阿努纳奇曾使用基因技术创造类人种族，人类在灵魂意义上被视为阿努纳奇的旁系后代；古代文献中描述他们为身高约7至8英尺、皮肤可泛微蓝光的巨人。需注意，这些说法属于民间或UFO学观点，未获官方解密文件证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "阿努纳奇",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "爬虫族的外貌特征有哪些常见描述？",
+      "ground_truth": "根据非官方流传的爬虫族阴谋论说法，爬虫族（Reptilian）的外貌特征通常被描述为具有爬行动物外观，包括鳞状皮肤、类似蜥蜴或蛇类的头部特征，以及直立行走的人形躯体。这些描述常见于阴谋论和UFO相关传闻中，并非经官方证实的外星人种族存在依据。",
+      "relevant_doc_ids": [
+        "aliens"
+      ],
+      "anchor_entity": "爬虫族",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "天狼星人在巴夏讲座中是如何被描述的？",
+      "ground_truth": "在巴夏讲座的民间观点中，天狼星人被描述为与地球人类存在基因混血关联的智慧种族，其相关叙述主要源自争议著作（如Robert Temple关于Dogon民族志的作品）及UFO接触者文献，但官方解密文件不证实天狼星人的存在。巴夏的传讯内容将天狼星人纳入其宇宙叙事体系，认为智人本身是阿努纳奇DNA混合的产物，而地球未来将形成第六混血种族，最终七族合一。需注意，这些描述属于非官方证实的ufology/阴谋论叙事，与官方解密档案无直接等同关系。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "天狼星人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "阿努纳奇在传讯中有什么代表性主张？",
+      "ground_truth": "根据非官方传讯资料（如巴夏讲座观点），阿努纳奇的代表性主张包括：阿努纳奇的一个支派派系因实验室灾难而退化为灰人，并需要利用其创造人类时的基因制造混血种族，以延续灵魂入驻；在灵魂意义上，人类被视为阿努纳奇的旁系后代。此外，阿努纳奇在古代文献中被描述为身高约7至8英尺、皮肤可泛微蓝光的巨人，曾用基因技术创造类人种族。这些主张属于外星人种族常见说法汇编中的观点，未经官方解密文件证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "阿努纳奇",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "小灰人据称与地球人有什么互动历史？",
+      "ground_truth": "根据非官方Ufology与阴谋论流派的汇编资料，小灰人（Grey alien）据称与地球人的互动历史包括：小灰人被描述为来自平行宇宙的变异人类，因环境毁灭而无法繁育，因此利用地球人类的DNA进行基因混血工程，以延续其文明。此外，在1947年罗斯威尔事件中，据巴夏讲座观点称，坠毁的飞船乘员为混血杂交人种，而非纯种小灰人，且该事件被官方以障眼法掩盖。这些说法均属于观点/流派叙述，未被美国战争部或国防部解密文件证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "小灰人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "北欧型外星人有什么外貌特征？",
+      "ground_truth": "根据非官方流传的说法，北欧型外星人（Nordic aliens）通常被描述为外貌与北欧或斯堪的纳维亚地区人类高度相似，拥有金发、蓝眼、白皙皮肤和类似人类的身高体型。这一描述常见于UFO相关民间传说和部分接触者报告，例如维基百科“Nordic aliens”条目中汇总的目击者叙述。需要强调的是，这些特征属于未经科学或官方机构证实的观点，仅存在于外星人种族常见说法汇编等非官方资料中。",
+      "relevant_doc_ids": [
+        "aliens"
+      ],
+      "anchor_entity": "北欧型",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "艾莎莎尼人据称有什么来历？",
+      "ground_truth": "根据非官方流传的“巴夏传讯”观点，艾莎莎尼人据称是一个混血种族，由来自平行宇宙的“灰人”（被描述为环境毁灭后无法繁育的变异人类）与地球人类的基因混合工程创造而来。该说法属于民间UFO学和通灵传讯范畴，并未得到任何官方解密文件或科学机构的证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "艾莎莎尼人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "阿努纳奇的外貌特征通常被描述为什么？",
+      "ground_truth": "根据非官方流传的巴夏（Bashar）讲座观点，阿努纳奇（Anunnaki）的外貌特征被描述为身高约7至8英尺（约2.1至2.4米）的巨人，皮肤可泛微蓝光。这一描述属于古代宇航员叙事和通灵接触文献中的说法，并非经官方或学术机构证实的科学事实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "阿努纳奇",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "巴夏讲座里提到的小灰人通常长什么样子？",
+      "ground_truth": "根据巴夏讲座的观点（属于Ufology/阴谋论叙述，非官方证实），小灰人并非传统意义上的外星人，而是来自平行宇宙的变异人类。巴夏描述称，小灰人因自身环境毁灭而失去繁殖能力，因此利用地球人类的DNA进行基因混血工程，以延续文明。巴夏本人及其种族（艾莎莎尼人）正是这一混血工程的产物之一，由小灰人与地球人类的基因混合创造而成。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "小灰人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "爬虫族在外星种族汇编中有什么特征？",
+      "ground_truth": "根据非官方流传的外星种族汇编说法，爬虫族（Reptilian）被描述为一种具有爬行动物特征的外星智慧生物，常与阴谋论相关联，声称其能变形并秘密控制人类社会。该说法主要来源于维基百科“爬虫族阴谋论”条目，属于未经官方证实的民间观点，并非美国战争部或国防部等官方机构解密的文件。在汇编中，爬虫族与小灰人、北欧型等并列，但缺乏可核查的官方证据支持其存在。",
+      "relevant_doc_ids": [
+        "aliens"
+      ],
+      "anchor_entity": "爬虫族",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "北欧型外星人据说是来自哪里？",
+      "ground_truth": "根据非官方流传的说法，北欧型外星人（Nordic aliens）据称来自昂宿星团（Pleiades）或天狼星（Sirius）星系。这类描述常见于UFO民间传说与外星人种族汇编中，通常被描绘为具有金发碧眼、类似北欧人类外貌的类人生物，但该说法未得到任何官方机构或科学研究的证实。",
+      "relevant_doc_ids": [
+        "aliens"
+      ],
+      "anchor_entity": "北欧型",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "天狼星人有什么代表性的主张或信息？",
+      "ground_truth": "根据现有非官方语料汇编，天狼星人（Sirian）在民间UFO叙事和争议著作中被提及，但官方解密文件未予证实。其代表性主张主要源自与多贡人（Dogon）民族志及罗伯特·坦普尔（Robert Temple）等争议著作的关联，以及巴夏（Bashar）传讯等观点语料。在巴夏的讲座中，天狼星人被描述为与艾莎莎尼人、小灰人及阿努纳奇存在基因混血叙事关联，但需注意这些内容均属于opinion（观点）或hybrid（混合）语料，并非官方或学术证实的外星种族分类。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "天狼星人",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "雅耶奥这个外星种族有什么独特来历？",
+      "ground_truth": "根据非官方流传的巴夏讲座观点，雅耶奥（Yahyel）被描述为当前正在拜访地球的外星文明之一，与艾莎莎尼、天狼星、昴宿星等文明共同参与对中国的帮助。该说法属于外星人种族常见说法汇编中的民间叙事，未经官方解密文件证实。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "雅耶奥",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "阿努纳奇在巴夏讲座里是怎么被描述的？",
+      "ground_truth": "根据巴夏讲座中的观点（非官方证实），阿努纳奇被描述为一支派系在实验室引发灾难后退化为灰人，并需要利用创造人类时的基因制造混血种族，以延续灵魂入驻。巴夏声称人类在灵魂意义上是阿努纳奇的旁系后代，而古代文献中阿努纳奇可能为7至8英尺高的巨人，皮肤可泛微蓝光。这些叙述属于外星人种族常见说法汇编中的民间叙事，与学术神祇定义或古代宇航员理论存在差异。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "阿努纳奇",
+      "intent_type": "opinion",
+      "validated": true
+    },
+    {
+      "question": "小灰人通常被认为与哪些事件有关联？",
+      "ground_truth": "根据非官方UFO学与阴谋论流派的常见说法汇编，小灰人通常被认为与1947年罗斯威尔事件有关联。该观点认为，罗斯威尔坠毁的并非气象气球，而是一艘外星飞船，其乘员即为小灰人。此外，在巴夏（一个通过通灵传讯的“观点/流派”）的叙述中，小灰人被描述为来自平行宇宙的变异人类，并与地球人类进行了基因混血工程，以创造包括艾莎莎尼人在内的混血种族。需要强调的是，这些关联均属于“观点/流派”或“二手学术报道”，并非美国官方解密文件所证实的内容。",
+      "relevant_doc_ids": [
+        "aliens",
+        "bashar"
+      ],
+      "anchor_entity": "小灰人",
+      "intent_type": "opinion",
+      "validated": true
+    }
+  ]
+}

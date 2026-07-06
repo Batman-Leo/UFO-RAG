@@ -32,8 +32,14 @@ class TestFastPath:
         assert decision is None
 
     def test_ambiguous_not_fast_path(self):
-        decision = _try_fast_path("有没有雪茄形状的飞船照片")
+        decision = _try_fast_path("罗斯威尔事件目击经过")
         assert decision is None
+
+    def test_multimodal_photo_fast_path(self):
+        decision = _try_fast_path("有没有官方 UAP 照片")
+        assert decision is not None
+        assert decision.route_method == "fast"
+        assert decision.intent_type == "multimodal"
 
 
 class TestToolCallParsing:
@@ -60,7 +66,7 @@ class TestToolCallParsing:
 
     def test_multimodal_tool(self):
         tasks, names = build_sub_tasks_from_tool_calls(
-            [_tool_call("search_multimodal", '{"query": "雪茄形状 UAP 照片"}')],
+            [_tool_call("search_multimodal", '{"query": "官方 UAP 照片"}')],
             fallback_query="q",
         )
         assert names == ["search_multimodal"]
@@ -77,7 +83,7 @@ class TestToolCallParsing:
 class TestHybridRouteQuery:
     def test_rules_fallback_without_api_key(self, monkeypatch):
         monkeypatch.setattr("agents.router.llm_routing_available", lambda: False)
-        decision = route_query("有没有雪茄形状的飞船照片")
+        decision = route_query("这个目击报告里物体看起来是什么形状的")
         assert decision.route_method == "rules"
         assert decision.intent_type == "multimodal"
 
@@ -103,7 +109,7 @@ class TestHybridRouteQuery:
             tool_calls=[
                 _tool_call(
                     "search_multimodal",
-                    '{"query": "雪茄形状 官方 UAP 照片"}',
+                    '{"query": "官方 UAP 照片"}',
                 ),
             ],
         )
@@ -113,7 +119,7 @@ class TestHybridRouteQuery:
         )
         mock_client_factory.return_value = mock_client
 
-        decision = route_query("有没有雪茄形状的官方 UFO 照片？")
+        decision = route_query("这个目击报告里物体看起来是什么形状的？")
         assert decision.route_method == "llm"
         assert decision.intent_type == "multimodal"
         assert decision.sub_tasks[0]["task_type"] == "multimodal_search"
@@ -127,7 +133,7 @@ class TestHybridRouteQuery:
         mock_client.chat.completions.create.side_effect = RuntimeError("timeout")
         mock_client_factory.return_value = mock_client
 
-        decision = route_query("TIC TAC 目击事件经过")
+        decision = route_query("罗斯威尔事件目击经过")
         assert decision.route_method == "rules"
         assert decision.intent_type == "fact_check"
 
