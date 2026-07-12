@@ -1,5 +1,0 @@
-| 图谱实体 (`graph_id`) | 在 declassified 语料中的典型状态 | 建议查询意图 |
-|----------------------|----------------------------------|--------------|
-| `小灰人` | 解密 PDF **通常不**使用 “Grey aliens” 称谓；可能与 **罗斯威尔**、UFO 目击叙述在 **民间叙事** 上关联，需 hybrid 对比 | `hybrid`：「罗斯威尔官方记录 vs 小灰人流行形象」 |
-| `爬虫族` | 官方解密文件 **未见** reptilian 种族记载；属 conspiracy / ufology 叙事 | `opinion` 或 `graph_query` |
-| `北欧型` | 官方解密文件 **少见** Nordic/Pleiadian 直接记载；多见于 1950s contactee 文献 | `opinion` |
