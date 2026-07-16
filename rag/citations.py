@@ -112,6 +112,14 @@ _CORPUS_SOURCE_TAG: dict[str, str] = {
 }
 
 
+_CONTEXT_TAG_LEGEND = (
+    "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n"
+    "- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。"
+    "即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n"
+    "- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。"
+)
+
+
 def format_context_block(hits: list[dict[str, Any]]) -> str:
     """Build context block for the LLM.
 
@@ -140,7 +148,10 @@ def format_context_block(hits: list[dict[str, Any]]) -> str:
         source_tag = _CORPUS_SOURCE_TAG.get(corpus, "未知来源")
         text = strip_display_noise(hit.get("text", "") or "")
         blocks.append(f"[{index}] ({source}{page_str}) [{source_tag}]\n{text}")
-    return "\n\n---\n\n".join(blocks)
+    body = "\n\n---\n\n".join(blocks)
+    if not body:
+        return body
+    return f"{_CONTEXT_TAG_LEGEND}\n\n{body}"
 
 
 def format_extractive_answer(query: str, citations: list[dict[str, Any]]) -> str:
