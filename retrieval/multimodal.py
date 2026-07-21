@@ -23,7 +23,18 @@ _QUERY_SHAPE_TERMS: dict[str, tuple[str, ...]] = {
 _MISSION_TERMS: dict[str, tuple[str, ...]] = {
     "Apollo 12": ("apollo 12", "阿波罗12", "阿波罗 12", "apollo12"),
     "Apollo 17": ("apollo 17", "阿波罗17", "阿波罗 17", "apollo17"),
+    "STS-80": (
+        "sts-80",
+        "sts 80",
+        "sts80",
+        "sts－80",
+        "哥伦比亚号",
+        "columbia",
+        "space shuttle columbia",
+    ),
 }
+
+_YEAR_RE = re.compile(r"(?:19|20)\d{2}")
 
 _MODERN_QUERY_TERMS: tuple[str, ...] = (
     "现代",
@@ -132,6 +143,18 @@ def detect_query_wants_modern(query: str) -> bool:
     return any(term in lower or term in query for term in _MODERN_QUERY_TERMS)
 
 
+def detect_query_years(query: str) -> set[int]:
+    """Explicit calendar years mentioned in the query (e.g. 1996, 2023)."""
+    return {int(m.group(0)) for m in _YEAR_RE.finditer(query)}
+
+
+def _passes_year_filter(payload: dict[str, Any], query_years: set[int]) -> bool:
+    if not query_years:
+        return True
+    year = payload.get("year")
+    return isinstance(year, int) and year in query_years
+
+
 def _passes_modern_filter(payload: dict[str, Any], wants_modern: bool) -> bool:
     if not wants_modern:
         return True
@@ -144,11 +167,19 @@ def _passes_modern_filter(payload: dict[str, Any], wants_modern: bool) -> bool:
     return True
 
 
-def _rerank_score(payload: dict[str, Any], clip_score: float, *, wants_modern: bool) -> float:
-    """Composite rank: CLIP similarity + optional recency boost."""
+def _rerank_score(
+    payload: dict[str, Any],
+    clip_score: float,
+    *,
+    wants_modern: bool,
+    query_years: set[int] | None = None,
+) -> float:
+    """Composite rank: CLIP similarity + optional year/recency boost."""
     score = clip_score
+    year = payload.get("year")
+    if query_years and isinstance(year, int) and year in query_years:
+        score += 0.15
     if wants_modern:
-        year = payload.get("year")
         if isinstance(year, int) and year >= _MODERN_YEAR_CUTOFF:
             score += 0.08 + (year - _MODERN_YEAR_CUTOFF) * 0.001
     return score
@@ -260,10 +291,14 @@ class ImageVectorStore:
         k = top_k or settings.multimodal_top_k
         query_shapes = detect_query_shapes(query)
         query_mission = detect_query_mission(query)
+        query_years = detect_query_years(query)
         wants_modern = detect_query_wants_modern(query)
+        # Year/mission filters need a wide pool — CLIP alone may rank STS-80 low.
         excluded = set(exclude_missions or [])
         vector = encode_text(query)
         pool_size = max(k * 3, settings.multimodal_top_k * 3, 12)
+        if query_years or query_mission or query_shapes:
+            pool_size = max(pool_size, 64)
         response = self.client.query_points(
             collection_name=self.collection,
             query=vector,
@@ -272,20 +307,54 @@ class ImageVectorStore:
         )
 
         candidates: list[tuple[float, dict[str, Any]]] = []
-        for hit in response.points:
-            if hit.score < settings.multimodal_min_score:
-                continue
-            payload = hit.payload or {}
+        seen_asset_ids: set[str] = set()
+
+        def _consider(score: float, payload: dict[str, Any]) -> None:
+            asset_id = str(payload.get("asset_id") or "")
+            if asset_id and asset_id in seen_asset_ids:
+                return
+            year_match = bool(query_years) and _passes_year_filter(payload, query_years)
+            if score < settings.multimodal_min_score and not year_match:
+                return
             if not _passes_shape_filter(payload, query_shapes):
-                continue
+                return
             if not _passes_mission_filter(payload, query_mission):
-                continue
+                return
+            if not _passes_year_filter(payload, query_years):
+                return
             if not _passes_exclusion_filter(payload, excluded):
-                continue
+                return
             if not _passes_modern_filter(payload, wants_modern):
-                continue
-            rank_score = _rerank_score(payload, hit.score, wants_modern=wants_modern)
+                return
+            rank_score = _rerank_score(
+                payload,
+                score,
+                wants_modern=wants_modern,
+                query_years=query_years,
+            )
+            if asset_id:
+                seen_asset_ids.add(asset_id)
             candidates.append((rank_score, payload))
+
+        for hit in response.points:
+            _consider(float(hit.score), hit.payload or {})
+
+        # Year/mission queries: scroll the whole collection so metadata matches
+        # are not dropped when CLIP ranks them outside the ANN pool.
+        if query_years or query_mission:
+            offset = None
+            while True:
+                points, offset = self.client.scroll(
+                    collection_name=self.collection,
+                    limit=64,
+                    offset=offset,
+                    with_payload=True,
+                    with_vectors=False,
+                )
+                for point in points:
+                    _consider(0.0, point.payload or {})
+                if offset is None:
+                    break
 
         candidates.sort(key=lambda item: item[0], reverse=True)
 

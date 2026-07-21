@@ -68,10 +68,8 @@ STRONG_MULTIMODAL_PATTERNS = (
     "椭球",
     "雪茄形",
     "雪茄状",
-    "照片",
-    "图片",
-    "图像",
 )
+# Bare 照片/图片/图像 alone is too broad (e.g. 「有多少照片」); use regexes below.
 STRONG_GRAPH_PATTERNS = (
     "哪些文件",
     "哪些文档",
@@ -364,7 +362,20 @@ def _is_high_confidence_opinion_entity(query: str) -> str | None:
     return entity
 
 
+def _is_photo_inventory_query(query: str) -> bool:
+    """Count/list photo questions → corpus inventory, not CLIP retrieval."""
+    if re.search(r"(有多少|有几|几张|多少张|一共多少|共有多少|总共多少).*(照片|图片|图像)", query):
+        return True
+    if re.search(r"(照片|图片|图像).*(有多少|多少张|几张|清单|目录|列表)", query):
+        return True
+    if re.search(r"(收录|库里|知识库|系统里).*(几|多少).*(照片|图片|图像)", query):
+        return True
+    return False
+
+
 def _is_strong_multimodal_query(query: str) -> bool:
+    if _is_photo_inventory_query(query):
+        return False
     if _contains(query, HYBRID_PATTERNS) and (
         _contains(query, FACT_CHECK_PATTERNS)
         or _contains(query, OPINION_PATTERNS)
@@ -376,7 +387,9 @@ def _is_strong_multimodal_query(query: str) -> bool:
     if re.search(r"有没有.*(照片|图片|图像)", query):
         return True
     if re.search(r"(照片|图片|图像|配图)", query) and re.search(
-        r"(官方|uap|ufo|阿波罗|apollo|fbi|椭球|雪茄)", lower + query
+        r"(官方|uap|ufo|阿波罗|apollo|fbi|椭球|雪茄|199\d|20\d{2}|sts-?\d+|哥伦比亚)",
+        lower + query,
+        re.I,
     ):
         return True
     if re.search(r"阿波罗.*(照片|图片|图像)", query, re.I):
@@ -402,8 +415,18 @@ def _try_fast_path(
     query: str,
     constraints: MultimodalConstraints | None = None,
 ) -> RouteDecision | None:
+    # Photo count/list before multimodal — otherwise 「有多少照片」hits CLIP.
+    if _is_photo_inventory_query(query) or _is_high_confidence_corpus_meta(query):
+        intent: IntentType = "corpus_meta"
+        return RouteDecision(
+            intent_type=intent,
+            reasoning="高置信语料/图片清单询问，跳过 LLM 直接读取静态目录",
+            sub_tasks=decompose_tasks(query, intent, constraints),
+            route_method="fast",
+        )
+
     if _is_strong_multimodal_query(query):
-        intent: IntentType = "multimodal"
+        intent = "multimodal"
         return RouteDecision(
             intent_type=intent,
             reasoning="高置信图像/照片检索，跳过 LLM 直接使用 CLIP",
@@ -416,15 +439,6 @@ def _try_fast_path(
         return RouteDecision(
             intent_type=intent,
             reasoning="高置信图谱关联查询，跳过 LLM 使用 FalkorDB",
-            sub_tasks=decompose_tasks(query, intent, constraints),
-            route_method="fast",
-        )
-
-    if _is_high_confidence_corpus_meta(query):
-        intent: IntentType = "corpus_meta"
-        return RouteDecision(
-            intent_type=intent,
-            reasoning="高置信语料清单询问，跳过 LLM 直接读取静态目录",
             sub_tasks=decompose_tasks(query, intent, constraints),
             route_method="fast",
         )
@@ -444,6 +458,9 @@ def _try_fast_path(
 
 def classify_intent_rules(query: str) -> tuple[IntentType, str]:
     """Keyword/heuristic router — used as fallback when LLM unavailable."""
+    if _is_photo_inventory_query(query):
+        return "corpus_meta", "高优先级：图片数量/清单询问"
+
     if _is_strong_multimodal_query(query):
         return "multimodal", "高优先级：图像/照片/UAP 配图检索"
 

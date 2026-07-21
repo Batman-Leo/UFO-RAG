@@ -14,6 +14,7 @@ from config.settings import settings
 class PageBlock:
     page: int | None
     text: str
+    block_type: str = "text"  # text | table | header | footer | ...
 
 
 @dataclass
@@ -194,9 +195,17 @@ class MinerUParser:
         for item in items:
             if not isinstance(item, dict):
                 continue
-            if item.get("type") == "image":
+            raw_type = str(item.get("type") or "text").lower()
+            if raw_type == "image":
                 continue
             text = (item.get("text") or item.get("content") or "").strip()
+            if not text and raw_type == "table":
+                text = str(
+                    item.get("table_body")
+                    or item.get("table_html")
+                    or item.get("html")
+                    or ""
+                ).strip()
             if not text:
                 continue
             page_idx = item.get("page_idx", item.get("page"))
@@ -204,7 +213,8 @@ class MinerUParser:
                 page_num: int | None = page_idx + 1
             else:
                 page_num = None
-            blocks.append(PageBlock(page=page_num, text=text))
+            block_type = "table" if raw_type == "table" else raw_type
+            blocks.append(PageBlock(page=page_num, text=text, block_type=block_type))
 
         return blocks or [PageBlock(page=None, text="")]
 

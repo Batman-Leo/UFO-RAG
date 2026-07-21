@@ -97,5 +97,47 @@
     "description": "Official FBI forensic digital rendering (D003) paired with FD-1057 report D002: former U.S. Army intelligence officer and unit members observed a stationary potato-shaped creamy white UAP over Cheyenne Mountain near Colorado Springs on a clear day (~50°F). Panels shifted in slow non-symmetric waves; object vanished in ~2 minutes with no shadow. Illustrates witness sketch from July 2024 forensic interview.",
     "description_zh": "FBI 法医数字渲染图（D003），对应 FD-1057 报告 D002：前美军情报军官及同组人员于科罗拉多斯普林斯夏延山附近目击静止的土豆形、乳白色 UAP；表面非对称鳞片状面板缓慢波动，约两分钟后消失、无阴影。基于 2024 年 7 月法医素描访谈的官方重建图。",
     "source_url": "https://www.war.gov/ufo/#FBI-UAP-D003-Digital-Rendering-Unresolved-UAP-Report-Colorado-Springs-2022"
+  },
+  "NASA-UAP-D030_STS-80-Unidentified-Object-Image1_1996.jpg": {
+    "title": "NASA STS-80 unidentified object Image 1 (1996)",
+    "title_zh": "NASA STS-80 未识别物体影像 1（1996）",
+    "agency": "NASA",
+    "source_corpus": "declassified",
+    "source_doc": "NASA-UAP-D030",
+    "source_pdf": null,
+    "mission": "STS-80",
+    "year": 1996,
+    "shapes": [],
+    "description": "Official Department of War Release 04 image: photograph of an unidentified object in low-Earth orbit taken from Space Shuttle Columbia during STS-80 in 1996 (NASA-UAP-D030, Image 1). Incident location: Low-Earth Orbit; agency: NASA; release date 2026-07-10.",
+    "description_zh": "战争部 Release 04 官方图片：1996 年航天飞机哥伦比亚号 STS-80 任务在低地球轨道拍摄的未识别物体照片（NASA-UAP-D030，影像 1）。事件地点：低地球轨道；机构：NASA；发布日期 2026-07-10。",
+    "source_url": "https://www.war.gov/portals/1/Interactive/2026/UFO/071026/Slideshow/NASA-UAP-D030_STS-80-Unidentified-Object-Image1_1996.jpg"
+  },
+  "NASA-UAP-D031_STS-80-Unidentified-Object-Image2_1996.jpg": {
+    "title": "NASA STS-80 unidentified object Image 2 (1996)",
+    "title_zh": "NASA STS-80 未识别物体影像 2（1996）",
+    "agency": "NASA",
+    "source_corpus": "declassified",
+    "source_doc": "NASA-UAP-D031",
+    "source_pdf": null,
+    "mission": "STS-80",
+    "year": 1996,
+    "shapes": [],
+    "description": "Official Department of War Release 04 image: photograph of an unidentified object in low-Earth orbit taken from Space Shuttle Columbia during STS-80 in 1996 (NASA-UAP-D031, Image 2). Incident location: Low-Earth Orbit; agency: NASA; release date 2026-07-10.",
+    "description_zh": "战争部 Release 04 官方图片：1996 年航天飞机哥伦比亚号 STS-80 任务在低地球轨道拍摄的未识别物体照片（NASA-UAP-D031，影像 2）。事件地点：低地球轨道；机构：NASA；发布日期 2026-07-10。",
+    "source_url": "https://www.war.gov/portals/1/Interactive/2026/UFO/071026/Slideshow/NASA-UAP-D031_STS-80-Unidentified-Object-Image2_1996.jpg"
+  },
+  "NASA-UAP-D032_STS-80-Unidentified-Object-Image3_1996.jpg": {
+    "title": "NASA STS-80 unidentified object Image 3 (1996)",
+    "title_zh": "NASA STS-80 未识别物体影像 3（1996）",
+    "agency": "NASA",
+    "source_corpus": "declassified",
+    "source_doc": "NASA-UAP-D032",
+    "source_pdf": null,
+    "mission": "STS-80",
+    "year": 1996,
+    "shapes": [],
+    "description": "Official Department of War Release 04 image: photograph of an unidentified object in low-Earth orbit taken from Space Shuttle Columbia during STS-80 in 1996 (NASA-UAP-D032, Image 3). Incident location: Low-Earth Orbit; agency: NASA; release date 2026-07-10.",
+    "description_zh": "战争部 Release 04 官方图片：1996 年航天飞机哥伦比亚号 STS-80 任务在低地球轨道拍摄的未识别物体照片（NASA-UAP-D032，影像 3）。事件地点：低地球轨道；机构：NASA；发布日期 2026-07-10。",
+    "source_url": "https://www.war.gov/portals/1/Interactive/2026/UFO/071026/Slideshow/NASA-UAP-D032_STS-80-Unidentified-Object-Image3_1996.jpg"
   }
 }

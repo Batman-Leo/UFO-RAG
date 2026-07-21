@@ -5,7 +5,9 @@
     "059uap00013": "https://www.war.gov/medialink/ufo/release_1/059uap00013.pdf",
     "western_us_event_slides_5.08.2026": "https://www.war.gov/medialink/ufo/release_1/western_us_event_slides_5.08.2026.pdf",
     "nasa-uap-d2-apollo-17-transcript-1972": "https://www.war.gov/medialink/ufo/release_1/nasa-uap-d2-apollo-17-transcript-1972.pdf",
-    "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969": "https://www.war.gov/medialink/ufo/release_1/nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf"
+    "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969": "https://www.war.gov/medialink/ufo/release_1/nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf",
+    "DOE-UAP-D004_Los-Alamos-Conference-on-Aerial-Phenomena_1949": "https://www.war.gov/UFO/release/04/",
+    "FBI-UAP-D014_Correspondence-Relating-to-UFO-Sightings_1967_1974": "https://www.war.gov/UFO/release/04/"
   },
   "images": {
     "2024-04-30-composite-sketch.jpg": {
@@ -19,6 +21,18 @@
     "nasa-uap-vm6-apollo-17-1972.jpg": {
       "url": "https://www.war.gov/medialink/ufo/release_1/nasa-uap-d2-apollo-17-transcript-1972.pdf",
       "label": "NASA Apollo 17 transcript release"
+    },
+    "NASA-UAP-D030_STS-80-Unidentified-Object-Image1_1996.jpg": {
+      "url": "https://www.war.gov/portals/1/Interactive/2026/UFO/071026/Slideshow/NASA-UAP-D030_STS-80-Unidentified-Object-Image1_1996.jpg",
+      "label": "NASA STS-80 unidentified object Image 1 (1996, LEO)"
+    },
+    "NASA-UAP-D031_STS-80-Unidentified-Object-Image2_1996.jpg": {
+      "url": "https://www.war.gov/portals/1/Interactive/2026/UFO/071026/Slideshow/NASA-UAP-D031_STS-80-Unidentified-Object-Image2_1996.jpg",
+      "label": "NASA STS-80 unidentified object Image 2 (1996, LEO)"
+    },
+    "NASA-UAP-D032_STS-80-Unidentified-Object-Image3_1996.jpg": {
+      "url": "https://www.war.gov/portals/1/Interactive/2026/UFO/071026/Slideshow/NASA-UAP-D032_STS-80-Unidentified-Object-Image3_1996.jpg",
+      "label": "NASA STS-80 unidentified object Image 3 (1996, LEO)"
     }
   }
 }

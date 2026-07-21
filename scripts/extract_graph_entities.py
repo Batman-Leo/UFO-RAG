@@ -30,6 +30,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 from pathlib import Path
@@ -60,7 +61,8 @@ SYSTEM_PROMPT = f"""You are an expert information extraction assistant for UAP (
 Extract named entities and relationships from the provided text.
 
 ENTITY TYPES (use only these):
-- Event: specific UAP incidents, sightings, congressional hearings, military encounters
+- Event: specific UAP incidents, sightings, congressional hearings, military encounters.
+  When the source states when it happened, set date and/or year (e.g. Roswell → year 1947, date "1947-07").
 - Organization: government agencies (FBI, NASA, DoD, DoS, AARO, US Navy, Air Force), offices, task forces
 - Person: officials, witnesses, scientists, pilots (use English names as written in source)
 - Location: countries, cities, regions, airspace zones (e.g. Georgia, Kazakhstan, Western US)
@@ -75,16 +77,19 @@ Rules:
 - Keep entity names concise (max 8 words).
 - Skip generic terms like "UFO", "UAP", "document", "report".
 - Each entity must be from {ALLOWED_NODES}.
+- For Event nodes only: include "date" (string, e.g. "1947", "1947-07", "2023-09") and/or "year" (integer)
+  when explicitly stated or conventionally established in the text. Omit date/year if unknown — do not guess.
 
 Respond ONLY with valid JSON in this exact format:
 {{
   "nodes": [
-    {{"name": "entity name", "type": "EntityType", "description": "one-line description"}}
+    {{"name": "entity name", "type": "EntityType", "description": "one-line description", "date": "1947-07", "year": 1947}}
   ],
   "relationships": [
     {{"source": "entity A name", "target": "entity B name", "type": "RELATIONSHIP_TYPE"}}
   ]
-}}"""
+}}
+Note: "date" and "year" are optional and should appear only on Event nodes when known."""
 
 # ---------------------------------------------------------------------------
 # Corpus loading
@@ -208,6 +213,51 @@ def _chunks_to_text(chunks: list[dict], max_chars: int = 3500) -> str:
     return "\n\n---\n\n".join(parts)
 
 
+_YEAR_RE = re.compile(r"(?:19|20)\d{2}")
+
+
+def event_time_props(node: dict[str, Any]) -> dict[str, Any]:
+    """Pull date/year from an Event extraction dict; infer year from date when needed."""
+    if str(node.get("type", "")).strip() != "Event":
+        return {}
+    out: dict[str, Any] = {}
+    date_raw = node.get("date")
+    if date_raw is not None and str(date_raw).strip():
+        out["date"] = str(date_raw).strip()
+    year_raw = node.get("year")
+    if year_raw is not None and str(year_raw).strip():
+        year_str = str(year_raw).strip()
+        match = _YEAR_RE.search(year_str)
+        if match:
+            out["year"] = int(match.group(0))
+        else:
+            try:
+                out["year"] = int(float(year_str))
+            except ValueError:
+                pass
+    if "year" not in out and "date" in out:
+        match = _YEAR_RE.search(out["date"])
+        if match:
+            out["year"] = int(match.group(0))
+    return out
+
+
+def node_props_for_graph(
+    node: dict[str, Any],
+    *,
+    doc_id: str,
+    corpus: str,
+) -> dict[str, Any]:
+    """Build FalkorDB props for an extracted node (includes Event date/year when present)."""
+    props: dict[str, Any] = {
+        "description": node.get("description", "") or "",
+        "source_doc": doc_id,
+        "corpus": corpus,
+    }
+    props.update(event_time_props(node))
+    return props
+
+
 def extract_and_write(
     *,
     corpus: str = "declassified",
@@ -275,7 +325,14 @@ def extract_and_write(
 
         if dry_run:
             for n in unique_nodes[:5]:
-                print(f"\n    {n.get('type','?')}:{n.get('name','?')} — {n.get('description','')[:60]}")
+                when = event_time_props(n)
+                when_s = (
+                    f" [{when.get('date') or when.get('year')}]" if when else ""
+                )
+                print(
+                    f"\n    {n.get('type','?')}:{n.get('name','?')}{when_s}"
+                    f" — {n.get('description','')[:60]}"
+                )
             if len(unique_nodes) > 5:
                 print(f"    … (+{len(unique_nodes)-5} more)")
         else:
@@ -284,11 +341,7 @@ def extract_and_write(
                 {
                     "name": n["name"],
                     "label": n.get("type", "Entity"),
-                    "props": {
-                        "description": n.get("description", ""),
-                        "source_doc": doc_id,
-                        "corpus": corpus,
-                    },
+                    "props": node_props_for_graph(n, doc_id=doc_id, corpus=corpus),
                 }
                 for n in unique_nodes
             ]

@@ -94,6 +94,7 @@ def _list_multimodal_images() -> list[dict[str, str]]:
                 "filename": filename,
                 "title_zh": str(meta.get("title_zh") or meta.get("title") or filename),
                 "agency": str(meta.get("agency") or ""),
+                "year": str(meta["year"]) if meta.get("year") is not None else "",
             }
         )
     return images
@@ -117,7 +118,19 @@ def build_inventory_hits() -> list[dict[str, Any]]:
     race_lines = [f"- {name}" for name in race_names]
 
     image_lines = [
-        f"- {img['title_zh']} ({img['agency']})" if img["agency"] else f"- {img['title_zh']}"
+        (
+            f"- {img['title_zh']} ({img['agency']}, {img['year']})"
+            if img.get("agency") and img.get("year")
+            else (
+                f"- {img['title_zh']} ({img['agency']})"
+                if img.get("agency")
+                else (
+                    f"- {img['title_zh']} ({img['year']})"
+                    if img.get("year")
+                    else f"- {img['title_zh']}"
+                )
+            )
+        )
         for img in images
     ]
 
