@@ -99,6 +99,11 @@ SKIP_FILES = {"_chunk_stats_declassified.json"}
 OPINION_DOC_IDS = {"aliens", "bashar"}
 
 
+def corpus_for_doc(doc_id: str) -> str:
+    """Per-document corpus label — never the CLI filter string 'all'."""
+    return "opinion" if doc_id in OPINION_DOC_IDS else "declassified"
+
+
 def load_chunks(
     corpus_filter: str = "declassified",
     doc_id_filter: str | None = None,
@@ -298,7 +303,8 @@ def extract_and_write(
             continue
 
         chunks = by_doc[doc_id]
-        print(f"\n[{doc_id}] {len(chunks)} chunks →", end=" ", flush=True)
+        doc_corpus = corpus_for_doc(doc_id)
+        print(f"\n[{doc_id}] ({doc_corpus}) {len(chunks)} chunks →", end=" ", flush=True)
 
         # Process in batches of `batch_size` chunks at a time
         doc_nodes: list[dict] = []
@@ -341,7 +347,9 @@ def extract_and_write(
                 {
                     "name": n["name"],
                     "label": n.get("type", "Entity"),
-                    "props": node_props_for_graph(n, doc_id=doc_id, corpus=corpus),
+                    "props": node_props_for_graph(
+                        n, doc_id=doc_id, corpus=doc_corpus
+                    ),
                 }
                 for n in unique_nodes
             ]
@@ -350,7 +358,7 @@ def extract_and_write(
                     "src": r.get("source", ""),
                     "rel": r.get("type", "RELATED_TO"),
                     "dst": r.get("target", ""),
-                    "props": {"source_doc": doc_id},
+                    "props": {"source_doc": doc_id, "corpus": doc_corpus},
                 }
                 for r in doc_rels
                 if r.get("source") and r.get("target")
@@ -362,14 +370,26 @@ def extract_and_write(
                         "src": n["name"],
                         "rel": "MENTIONED_IN",
                         "dst": doc_id,
-                        "props": {"source": "llm_extracted"},
+                        "props": {
+                            "source": "llm_extracted",
+                            "corpus": doc_corpus,
+                        },
                     }
                 )
-            # Ensure the Document node exists
+            # Ensure the Document node exists with corpus tag
             assert graph is not None
             graph._connect().query(
-                "MERGE (d:Document {doc_id: $doc_id}) ON CREATE SET d.source = $doc_id",
-                params={"doc_id": doc_id},
+                """
+                MERGE (d:Document {doc_id: $doc_id})
+                SET d.source = $source,
+                    d.classification_level = $corpus,
+                    d.corpus = $corpus
+                """,
+                params={
+                    "doc_id": doc_id,
+                    "source": f"{doc_id}.md" if doc_corpus == "opinion" else f"{doc_id}.pdf",
+                    "corpus": doc_corpus,
+                },
             )
 
             written = graph.merge_extracted_entities(gs_nodes, gs_rels)

@@ -76,3 +76,5 @@ class AgentState(TypedDict, total=False):
     multimodal_constraints: dict[str, Any]
     final_answer: str
     trajectory: list[TrajectoryStep]
+    # E3 ablation: when False, graph_query intent uses vector_search instead of FalkorDB
+    use_graph: bool

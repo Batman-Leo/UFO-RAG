@@ -585,11 +585,18 @@ def decompose_tasks(
     query: str,
     intent_type: IntentType,
     constraints: MultimodalConstraints | None = None,
+    *,
+    use_graph: bool = True,
 ) -> list[SubTask]:
     top_k = settings.rerank_top_k
     base_params = {
         "top_k": top_k,
         "use_reranker": settings.reranker_enabled,
+    }
+    # Hybrid: ANN@retrieval_top_k per corpus, no per-path rerank (unified later).
+    hybrid_params = {
+        "top_k": settings.retrieval_top_k,
+        "use_reranker": False,
     }
     tasks: list[SubTask] = []
 
@@ -602,8 +609,8 @@ def decompose_tasks(
     elif intent_type == "hybrid":
         tasks.extend(
             [
-                _task("vector_search", "declassified", query, base_params, suffix="dc"),
-                _task("vector_search", "opinion", query, base_params, suffix="op"),
+                _task("vector_search", "declassified", query, hybrid_params, suffix="dc"),
+                _task("vector_search", "opinion", query, hybrid_params, suffix="op"),
             ]
         )
     elif intent_type == "multimodal":
@@ -617,7 +624,16 @@ def decompose_tasks(
                 )
             )
     elif intent_type == "graph_query":
-        tasks.append(_task("graph_query", "all", query, base_params))
+        # E3 ablation: no FalkorDB — full-corpus text retrieval (official + opinion).
+        if use_graph:
+            tasks.append(_task("graph_query", "all", query, base_params))
+        else:
+            tasks.extend(
+                [
+                    _task("vector_search", "declassified", query, base_params, suffix="dc"),
+                    _task("vector_search", "opinion", query, base_params, suffix="op"),
+                ]
+            )
     else:
         tasks.append(_task("vector_search", "declassified", query, base_params))
 
@@ -660,6 +676,7 @@ def _task(
 def router_node(state: AgentState) -> AgentState:
     start = time.perf_counter()
     query = state.get("retrieval_query") or state["user_query"]
+    use_graph = state.get("use_graph", True)
     mm_raw = state.get("multimodal_constraints")
     constraints = (
         MultimodalConstraints.from_dict(mm_raw)
@@ -672,14 +689,26 @@ def router_node(state: AgentState) -> AgentState:
         chat_history=state.get("chat_history"),
         multimodal_constraints=constraints,
     )
+    sub_tasks = decision.sub_tasks
+    # E3: keep graph_query intent, but never emit FalkorDB tasks.
+    if not use_graph:
+        if decision.intent_type == "graph_query" or any(
+            t.get("task_type") == "graph_query" for t in sub_tasks
+        ):
+            sub_tasks = decompose_tasks(
+                query,
+                "graph_query",
+                constraints,
+                use_graph=False,
+            )
     duration_ms = (time.perf_counter() - start) * 1000
 
     step: TrajectoryStep = {
         "agent": "Router/Planner",
         "input_summary": state["user_query"][:120],
         "output_summary": (
-            f"intent={decision.intent_type}, tasks={len(decision.sub_tasks)}, "
-            f"via={decision.route_method}"
+            f"intent={decision.intent_type}, tasks={len(sub_tasks)}, "
+            f"via={decision.route_method}, use_graph={use_graph}"
         ),
         "duration_ms": round(duration_ms, 2),
         "details": {
@@ -687,7 +716,8 @@ def router_node(state: AgentState) -> AgentState:
             "reasoning": decision.reasoning,
             "route_method": decision.route_method,
             "tool_names": decision.tool_names,
-            "sub_tasks": decision.sub_tasks,
+            "use_graph": use_graph,
+            "sub_tasks": sub_tasks,
         },
     }
     trajectory = list(state.get("trajectory", []))
@@ -696,7 +726,7 @@ def router_node(state: AgentState) -> AgentState:
     return {
         **state,
         "intent_type": decision.intent_type,
-        "sub_tasks": decision.sub_tasks,
+        "sub_tasks": sub_tasks,
         "router_reasoning": decision.reasoning,
         "trajectory": trajectory,
     }

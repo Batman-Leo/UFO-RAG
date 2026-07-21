@@ -15,6 +15,7 @@ def build_co_mention_cypher(entity_names: list[str]) -> str:
 MATCH (e {{name: '{name}'}})
 MATCH (e)-[:MENTIONED_IN|INVOLVES|DESCRIBES|RELATED_TO*1..3]-(d:Document)
 RETURN DISTINCT d.doc_id AS doc_id, d.title AS title, d.source AS source,
+       coalesce(d.corpus, d.classification_level) AS corpus,
        collect(DISTINCT e.name) AS matched_entities
 LIMIT 20
 """.strip()
@@ -28,7 +29,9 @@ UNWIND entities AS ent
 MATCH (ent)-[:MENTIONED_IN|INVOLVES|DESCRIBES|RELATED_TO*1..3]-(d:Document)
 WITH d, collect(DISTINCT ent.name) AS matched, needed
 WHERE size(matched) = needed
-RETURN DISTINCT d.doc_id AS doc_id, d.title AS title, d.source AS source, matched AS matched_entities
+RETURN DISTINCT d.doc_id AS doc_id, d.title AS title, d.source AS source,
+       coalesce(d.corpus, d.classification_level) AS corpus,
+       matched AS matched_entities
 LIMIT 20
 """.strip()
 
@@ -43,7 +46,9 @@ MATCH (e) WHERE e.name IN [{names_literal}]
 OPTIONAL MATCH (e)-[r]-(n)
 OPTIONAL MATCH (d:Document)<-[:MENTIONED_IN|INVOLVES|DESCRIBES|RELATED_TO*1..2]-(e)
 RETURN e.name AS entity, type(r) AS rel, n.name AS neighbor,
-       d.doc_id AS doc_id, d.title AS title, d.source AS source
+       e.corpus AS entity_corpus,
+       d.doc_id AS doc_id, d.title AS title, d.source AS source,
+       coalesce(d.corpus, d.classification_level) AS corpus
 LIMIT 40
 """.strip()
 
@@ -101,6 +106,8 @@ def format_graph_results(rows: list[dict[str, Any]], reasoning: str) -> dict[str
                     "doc_id": doc_id,
                     "title": row.get("title"),
                     "source": row.get("source"),
+                    "corpus": row.get("corpus"),
+                    "classification_level": row.get("corpus"),
                     "matched_entities": row.get("matched_entities"),
                 }
             )

@@ -230,8 +230,9 @@ def gen_graph_questions(client, slots: list[dict], n: int) -> list[dict]:
         f"这些是知识图谱里连接度最高的明星实体及其关联文档标题：\n"
         f"{json.dumps(payload, ensure_ascii=False, indent=2)}\n\n"
         f"请生成 {n} 条 graph_query 类问题。每条问题必须以某个明星实体为锚点，"
-        "问「哪些解密文件/文档提到了 X」「关于 X 关联了哪些文档或实体」"
-        "「X 与 Y 是否出现在同一份文件」这类图谱关联问题。\n"
+        "优先问「哪些文件提到了 X」「X 关联了哪些文档」「跨多份文档与 X 相关的线索」"
+        "这类多文档关联问题；也可问「X 与 Y 是否出现在同一份文件」。\n"
+        "问题应体现跨文件提及（不要只像单文档事实问答）。\n"
         '输出 JSON 数组：[{"question": "...", "anchor": "<锚点实体原名>"}]'
     )
     data = _parse_json(_chat(client, GEN_SYS, user, temperature=0.4))
@@ -349,6 +350,7 @@ def build_graph_pool(client, stars, texts, target, *, kind="graph_query") -> lis
             "label": s["label"],
             "docs": s["docs"],
             "doc_titles": [_doc_title(d) for d in s["docs"]],
+            "doc_freq": int(s.get("doc_freq") or len(s["docs"])),
         }
         for s in stars
         if s["docs"]
@@ -359,6 +361,12 @@ def build_graph_pool(client, stars, texts, target, *, kind="graph_query") -> lis
     if kind == "fact_check":
         slots = [s for s in slots if any(_corpus_of(d) == "declassified" for d in s["docs"])]
         by_anchor = {s["anchor"]: s for s in slots}
+    elif kind == "graph_query":
+        # Prefer cross-document stars (doc_freq≥2); fall back to single-doc later.
+        multi = [s for s in slots if s["doc_freq"] >= 2]
+        single = [s for s in slots if s["doc_freq"] < 2]
+        slots = multi + single
+        by_anchor = {s["anchor"]: s for s in slots}
 
     kept: list[dict] = []
     seen: set[str] = set()
@@ -366,7 +374,13 @@ def build_graph_pool(client, stars, texts, target, *, kind="graph_query") -> lis
         need = target - len(kept)
         if need <= 0:
             break
-        cands = gen_fn(client, slots, need + 4)
+        # First two attempts: only multi-doc anchors when available.
+        if kind == "graph_query":
+            multi_slots = [s for s in slots if s["doc_freq"] >= 2]
+            use_slots = multi_slots if attempt < 2 and multi_slots else slots
+        else:
+            use_slots = slots
+        cands = gen_fn(client, use_slots, need + 4)
         judge_items, staged = [], []
         for c in cands:
             q = (c.get("question") or "").strip()
@@ -388,11 +402,17 @@ def build_graph_pool(client, stars, texts, target, *, kind="graph_query") -> lis
                 continue
             seen.add(_norm(st["question"]))
             gt = write_ground_truth(client, st["question"], kind, st["evidence"])
+            # graph_query: keep all linked docs when multi-doc; otherwise up to 3.
+            docs = st["docs"]
+            if kind == "graph_query" and len(docs) >= 2:
+                relevant = list(docs)
+            else:
+                relevant = docs[:3]
             kept.append(
                 {
                     "question": st["question"],
                     "ground_truth": gt,
-                    "relevant_doc_ids": st["docs"][:3],
+                    "relevant_doc_ids": relevant,
                     "anchor_entity": st["anchor"],
                     "intent_type": kind,
                     "validated": True,

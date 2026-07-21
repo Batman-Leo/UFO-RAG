@@ -74,13 +74,16 @@ def save_run_outputs(
     experiment: str,
     results: list[dict[str, Any]],
     summary: dict[str, Any],
+    *,
+    name_suffix: str = "",
 ) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / f"{experiment}_details.json").write_text(
+    stem = f"{experiment}{name_suffix}"
+    (out_dir / f"{stem}_details.json").write_text(
         json.dumps(results, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    (out_dir / f"{experiment}_metrics.json").write_text(
+    (out_dir / f"{stem}_metrics.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )

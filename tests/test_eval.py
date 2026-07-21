@@ -79,6 +79,30 @@ class TestRetrievalRunner:
         assert e1.reranker is True
         assert e1.global_baseline is True
         assert get_experiment("E2").full_pipeline is True
+        assert get_experiment("E2").use_graph is True
+        e3 = get_experiment("E3")
+        assert e3.full_pipeline is True
+        assert e3.use_graph is False
+
+
+class TestE3Ablation:
+    def test_decompose_graph_query_without_graph_uses_vector(self):
+        from agents.router import decompose_tasks
+
+        with_graph = decompose_tasks("哪些文件提到了巴夏？", "graph_query", use_graph=True)
+        assert any(t["task_type"] == "graph_query" for t in with_graph)
+
+        no_graph = decompose_tasks("哪些文件提到了巴夏？", "graph_query", use_graph=False)
+        assert no_graph
+        assert all(t["task_type"] == "vector_search" for t in no_graph)
+        assert {t["corpus"] for t in no_graph} == {"declassified", "opinion"}
+
+    def test_intent_filter_selects_graph_query_only(self):
+        from eval.generate_eval_set import generate_eval_set
+
+        items = generate_eval_set(seed=42)
+        gq = [i for i in items if i.get("intent_type") == "graph_query"]
+        assert len(gq) == 25
 
 
 class TestRagasCompat:

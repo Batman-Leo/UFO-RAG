@@ -108,7 +108,7 @@ chainlit run frontend/app.py
 ├── rag/                 # 生成、引用、交叉验证、query_rewrite
 ├── frontend/            # Chainlit app、会话记忆、SQLite 持久化
 ├── etl/                 # MinerU、分块、向量化、图片 manifest
-├── eval/                # E1–E2 评测脚本与结果
+├── eval/                # E1–E3 评测脚本与结果
 ├── data/
 │   ├── raw/             # 原始 PDF / 图片（gitignore，需自备）
 │   ├── assets/images/   # UI 装饰图（AI 生成，非检索语料）
@@ -155,6 +155,9 @@ python eval/run_eval.py --all --skip-llm
 
 # 完整 pipeline + Ragas（E1 真 baseline vs E2 Multi-Agent）
 python eval/run_eval.py --experiment E1,E2 --limit 100 --workers 4 --ragas
+
+# E3 图谱消融：仅 25 道 graph_query（E2 有图谱 vs E3 纯文本检索）
+python eval/run_eval.py --experiment E2,E3 --intent graph_query --workers 4 --ragas
 ```
 
 > 若 `generated_entity_questions.json` 缺失，`generate_eval_set.py` 自动回退到 `eval/question_bank.py` 内联精选池，保证离线可运行。
@@ -165,7 +168,8 @@ python eval/run_eval.py --experiment E1,E2 --limit 100 --workers 4 --ragas
 | 实验  | 配置                                                            |
 | --- | ------------------------------------------------------------- |
 | E1  | **全局混合 Baseline**（无路由：文本 ANN@20 + 图片 CLIP@3 → 统一 Rerank@8）    |
-| E2  | 完整 Multi-Agent Pipeline（Router + RRF hybrid 融合 + FactChecker） |
+| E2  | 完整 Multi-Agent Pipeline（Router + hybrid 混池 rerank + FactChecker） |
+| E3  | E2 去图谱消融：`graph_query` 改为**全库**文本检索（官方 declassified + 观点 opinion，无 FalkorDB） |
 
 
 
