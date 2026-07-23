@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from typing import Any
 
+from agents.temporal import build_temporal_event_cypher, parse_temporal_constraint
 from graph.entities import GRAPH_ENTITIES, resolve_entities_in_query
 
 
@@ -58,6 +59,13 @@ def text_to_cypher(query: str) -> tuple[str, str]:
     Rule-based Text-to-Cypher (P3 MVP).
     Returns (cypher, reasoning).
     """
+    temporal = parse_temporal_constraint(query)
+    if temporal is not None:
+        return (
+            build_temporal_event_cypher(temporal),
+            f"时间约束查询：{temporal.relation} {temporal.anchor_name}({temporal.anchor_year})",
+        )
+
     entities = resolve_entities_in_query(query)
     names = [e["name"] for e in entities]
 
@@ -95,7 +103,9 @@ def text_to_cypher(query: str) -> tuple[str, str]:
 def format_graph_results(rows: list[dict[str, Any]], reasoning: str) -> dict[str, Any]:
     documents: list[dict[str, Any]] = []
     paths: list[dict[str, Any]] = []
+    events: list[dict[str, Any]] = []
     seen_docs: set[str] = set()
+    seen_events: set[str] = set()
 
     for row in rows:
         doc_id = row.get("doc_id")
@@ -112,6 +122,20 @@ def format_graph_results(rows: list[dict[str, Any]], reasoning: str) -> dict[str
                 }
             )
         entity = row.get("entity")
+        event_year = row.get("event_year")
+        if entity and event_year is not None and str(entity) not in seen_events:
+            seen_events.add(str(entity))
+            events.append(
+                {
+                    "name": entity,
+                    "year": event_year,
+                    "date": row.get("event_date"),
+                    "corpus": row.get("entity_corpus") or row.get("corpus"),
+                    "doc_id": doc_id,
+                    "title": row.get("title"),
+                    "source": row.get("source"),
+                }
+            )
         neighbor = row.get("neighbor")
         rel = row.get("rel")
         if entity and (neighbor or rel):
@@ -121,5 +145,7 @@ def format_graph_results(rows: list[dict[str, Any]], reasoning: str) -> dict[str
         "reasoning": reasoning,
         "documents": documents,
         "paths": paths,
+        "events": events,
         "document_count": len(documents),
+        "event_count": len(events),
     }

@@ -53,6 +53,10 @@ def _hit_to_result(
         meta["source_url"] = hit.get("source_url")
     if hit.get("graph_path"):
         meta["graph_path"] = hit.get("graph_path")
+    if hit.get("event_year") is not None:
+        meta["event_year"] = hit.get("event_year")
+    if hit.get("year") is not None:
+        meta["year"] = hit.get("year")
     return RetrievalResult(
         task_id=task["task_id"],
         source_type=source_type,  # type: ignore[arg-type]
@@ -70,6 +74,39 @@ def _graph_to_hits(task: SubTask, graph_payload: dict[str, Any]) -> list[Retriev
     results: list[RetrievalResult] = []
     paths = graph_payload.get("paths", [])
     documents = graph_payload.get("documents", [])
+    events = graph_payload.get("events", [])
+
+    # Temporal Event hits first — high priority for before/after questions.
+    for idx, ev in enumerate(events):
+        name = ev.get("name") or "Event"
+        year = ev.get("year")
+        date = ev.get("date") or year
+        corpus = ev.get("corpus") or "declassified"
+        if corpus not in ("opinion", "declassified"):
+            corpus = "declassified"
+        content = (
+            f"图谱时间线事件: {name}（年份={year}，日期={date}）"
+            f"；语料={corpus}"
+        )
+        if ev.get("doc_id"):
+            content += f"；关联文档={ev.get('doc_id')}"
+        results.append(
+            _hit_to_result(
+                task,
+                {
+                    "text": content,
+                    "source": ev.get("source") or "knowledge_graph",
+                    "page": None,
+                    "doc_id": ev.get("doc_id") or f"event:{name}",
+                    "corpus": corpus,
+                    "score": 0.92 - idx * 0.01,
+                    "event_year": year,
+                    "year": year,
+                    "graph_path": graph_payload.get("reasoning"),
+                },
+                source_type="graph",
+            )
+        )
 
     for idx, doc in enumerate(documents):
         doc_id = doc.get("doc_id", "")
@@ -92,6 +129,8 @@ def _graph_to_hits(task: SubTask, graph_payload: dict[str, Any]) -> list[Retriev
             content += f"\n\n{chunk_hits[0].get('text', '')[:500]}"
         # Supplement tier: score below typical vector hits (0.7–0.9) so graph
         # results don't displace more-relevant vector chunks in the top-k ranking.
+        # But when temporal events already present, keep docs lower.
+        base = 0.55 if events else 0.60
         results.append(
             _hit_to_result(
                 task,
@@ -101,7 +140,7 @@ def _graph_to_hits(task: SubTask, graph_payload: dict[str, Any]) -> list[Retriev
                     "page": None,
                     "doc_id": doc_id,
                     "corpus": doc_corpus,
-                    "score": 0.60 - idx * 0.02,
+                    "score": base - idx * 0.02,
                     "graph_path": graph_payload.get("reasoning"),
                 },
                 source_type="graph",

@@ -14,6 +14,7 @@ from agents.multimodal_constraints import (
     should_run_multimodal_search,
 )
 from agents.state import AgentState, IntentType, SubTask, TrajectoryStep
+from agents.temporal import parse_temporal_constraint
 from config.settings import settings
 
 logger = logging.getLogger(__name__)
@@ -701,6 +702,22 @@ def router_node(state: AgentState) -> AgentState:
                 constraints,
                 use_graph=False,
             )
+    else:
+        # Temporal before/after questions need FalkorDB Event year filtering.
+        temporal = parse_temporal_constraint(query)
+        if temporal is not None and not any(
+            t.get("task_type") == "graph_query" for t in sub_tasks
+        ):
+            top_k = settings.rerank_top_k
+            sub_tasks = list(sub_tasks) + [
+                _task(
+                    "graph_query",
+                    "all",
+                    query,
+                    {"top_k": top_k, "use_reranker": settings.reranker_enabled},
+                    suffix="temporal",
+                )
+            ]
     duration_ms = (time.perf_counter() - start) * 1000
 
     step: TrajectoryStep = {
