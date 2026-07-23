@@ -14,6 +14,7 @@ from agents.multimodal_constraints import (
     should_run_multimodal_search,
 )
 from agents.state import AgentState, IntentType, SubTask, TrajectoryStep
+from agents.temporal import parse_temporal_constraint
 from config.settings import settings
 
 logger = logging.getLogger(__name__)
@@ -68,10 +69,8 @@ STRONG_MULTIMODAL_PATTERNS = (
     "椭球",
     "雪茄形",
     "雪茄状",
-    "照片",
-    "图片",
-    "图像",
 )
+# Bare 照片/图片/图像 alone is too broad (e.g. 「有多少照片」); use regexes below.
 STRONG_GRAPH_PATTERNS = (
     "哪些文件",
     "哪些文档",
@@ -364,7 +363,20 @@ def _is_high_confidence_opinion_entity(query: str) -> str | None:
     return entity
 
 
+def _is_photo_inventory_query(query: str) -> bool:
+    """Count/list photo questions → corpus inventory, not CLIP retrieval."""
+    if re.search(r"(有多少|有几|几张|多少张|一共多少|共有多少|总共多少).*(照片|图片|图像)", query):
+        return True
+    if re.search(r"(照片|图片|图像).*(有多少|多少张|几张|清单|目录|列表)", query):
+        return True
+    if re.search(r"(收录|库里|知识库|系统里).*(几|多少).*(照片|图片|图像)", query):
+        return True
+    return False
+
+
 def _is_strong_multimodal_query(query: str) -> bool:
+    if _is_photo_inventory_query(query):
+        return False
     if _contains(query, HYBRID_PATTERNS) and (
         _contains(query, FACT_CHECK_PATTERNS)
         or _contains(query, OPINION_PATTERNS)
@@ -376,7 +388,9 @@ def _is_strong_multimodal_query(query: str) -> bool:
     if re.search(r"有没有.*(照片|图片|图像)", query):
         return True
     if re.search(r"(照片|图片|图像|配图)", query) and re.search(
-        r"(官方|uap|ufo|阿波罗|apollo|fbi|椭球|雪茄)", lower + query
+        r"(官方|uap|ufo|阿波罗|apollo|fbi|椭球|雪茄|199\d|20\d{2}|sts-?\d+|哥伦比亚)",
+        lower + query,
+        re.I,
     ):
         return True
     if re.search(r"阿波罗.*(照片|图片|图像)", query, re.I):
@@ -402,8 +416,18 @@ def _try_fast_path(
     query: str,
     constraints: MultimodalConstraints | None = None,
 ) -> RouteDecision | None:
+    # Photo count/list before multimodal — otherwise 「有多少照片」hits CLIP.
+    if _is_photo_inventory_query(query) or _is_high_confidence_corpus_meta(query):
+        intent: IntentType = "corpus_meta"
+        return RouteDecision(
+            intent_type=intent,
+            reasoning="高置信语料/图片清单询问，跳过 LLM 直接读取静态目录",
+            sub_tasks=decompose_tasks(query, intent, constraints),
+            route_method="fast",
+        )
+
     if _is_strong_multimodal_query(query):
-        intent: IntentType = "multimodal"
+        intent = "multimodal"
         return RouteDecision(
             intent_type=intent,
             reasoning="高置信图像/照片检索，跳过 LLM 直接使用 CLIP",
@@ -416,15 +440,6 @@ def _try_fast_path(
         return RouteDecision(
             intent_type=intent,
             reasoning="高置信图谱关联查询，跳过 LLM 使用 FalkorDB",
-            sub_tasks=decompose_tasks(query, intent, constraints),
-            route_method="fast",
-        )
-
-    if _is_high_confidence_corpus_meta(query):
-        intent: IntentType = "corpus_meta"
-        return RouteDecision(
-            intent_type=intent,
-            reasoning="高置信语料清单询问，跳过 LLM 直接读取静态目录",
             sub_tasks=decompose_tasks(query, intent, constraints),
             route_method="fast",
         )
@@ -444,6 +459,9 @@ def _try_fast_path(
 
 def classify_intent_rules(query: str) -> tuple[IntentType, str]:
     """Keyword/heuristic router — used as fallback when LLM unavailable."""
+    if _is_photo_inventory_query(query):
+        return "corpus_meta", "高优先级：图片数量/清单询问"
+
     if _is_strong_multimodal_query(query):
         return "multimodal", "高优先级：图像/照片/UAP 配图检索"
 
@@ -568,11 +586,18 @@ def decompose_tasks(
     query: str,
     intent_type: IntentType,
     constraints: MultimodalConstraints | None = None,
+    *,
+    use_graph: bool = True,
 ) -> list[SubTask]:
     top_k = settings.rerank_top_k
     base_params = {
         "top_k": top_k,
         "use_reranker": settings.reranker_enabled,
+    }
+    # Hybrid: ANN@retrieval_top_k per corpus, no per-path rerank (unified later).
+    hybrid_params = {
+        "top_k": settings.retrieval_top_k,
+        "use_reranker": False,
     }
     tasks: list[SubTask] = []
 
@@ -585,8 +610,8 @@ def decompose_tasks(
     elif intent_type == "hybrid":
         tasks.extend(
             [
-                _task("vector_search", "declassified", query, base_params, suffix="dc"),
-                _task("vector_search", "opinion", query, base_params, suffix="op"),
+                _task("vector_search", "declassified", query, hybrid_params, suffix="dc"),
+                _task("vector_search", "opinion", query, hybrid_params, suffix="op"),
             ]
         )
     elif intent_type == "multimodal":
@@ -600,7 +625,16 @@ def decompose_tasks(
                 )
             )
     elif intent_type == "graph_query":
-        tasks.append(_task("graph_query", "all", query, base_params))
+        # E3 ablation: no FalkorDB — full-corpus text retrieval (official + opinion).
+        if use_graph:
+            tasks.append(_task("graph_query", "all", query, base_params))
+        else:
+            tasks.extend(
+                [
+                    _task("vector_search", "declassified", query, base_params, suffix="dc"),
+                    _task("vector_search", "opinion", query, base_params, suffix="op"),
+                ]
+            )
     else:
         tasks.append(_task("vector_search", "declassified", query, base_params))
 
@@ -643,6 +677,7 @@ def _task(
 def router_node(state: AgentState) -> AgentState:
     start = time.perf_counter()
     query = state.get("retrieval_query") or state["user_query"]
+    use_graph = state.get("use_graph", True)
     mm_raw = state.get("multimodal_constraints")
     constraints = (
         MultimodalConstraints.from_dict(mm_raw)
@@ -655,14 +690,42 @@ def router_node(state: AgentState) -> AgentState:
         chat_history=state.get("chat_history"),
         multimodal_constraints=constraints,
     )
+    sub_tasks = decision.sub_tasks
+    # E3: keep graph_query intent, but never emit FalkorDB tasks.
+    if not use_graph:
+        if decision.intent_type == "graph_query" or any(
+            t.get("task_type") == "graph_query" for t in sub_tasks
+        ):
+            sub_tasks = decompose_tasks(
+                query,
+                "graph_query",
+                constraints,
+                use_graph=False,
+            )
+    else:
+        # Temporal before/after questions need FalkorDB Event year filtering.
+        temporal = parse_temporal_constraint(query)
+        if temporal is not None and not any(
+            t.get("task_type") == "graph_query" for t in sub_tasks
+        ):
+            top_k = settings.rerank_top_k
+            sub_tasks = list(sub_tasks) + [
+                _task(
+                    "graph_query",
+                    "all",
+                    query,
+                    {"top_k": top_k, "use_reranker": settings.reranker_enabled},
+                    suffix="temporal",
+                )
+            ]
     duration_ms = (time.perf_counter() - start) * 1000
 
     step: TrajectoryStep = {
         "agent": "Router/Planner",
         "input_summary": state["user_query"][:120],
         "output_summary": (
-            f"intent={decision.intent_type}, tasks={len(decision.sub_tasks)}, "
-            f"via={decision.route_method}"
+            f"intent={decision.intent_type}, tasks={len(sub_tasks)}, "
+            f"via={decision.route_method}, use_graph={use_graph}"
         ),
         "duration_ms": round(duration_ms, 2),
         "details": {
@@ -670,7 +733,8 @@ def router_node(state: AgentState) -> AgentState:
             "reasoning": decision.reasoning,
             "route_method": decision.route_method,
             "tool_names": decision.tool_names,
-            "sub_tasks": decision.sub_tasks,
+            "use_graph": use_graph,
+            "sub_tasks": sub_tasks,
         },
     }
     trajectory = list(state.get("trajectory", []))
@@ -679,7 +743,7 @@ def router_node(state: AgentState) -> AgentState:
     return {
         **state,
         "intent_type": decision.intent_type,
-        "sub_tasks": decision.sub_tasks,
+        "sub_tasks": sub_tasks,
         "router_reasoning": decision.reasoning,
         "trajectory": trajectory,
     }

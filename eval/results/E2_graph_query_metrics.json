@@ -1,0 +1,14 @@
+{
+  "count": 25,
+  "errors": 0,
+  "latency_ms_mean": 17404.0892,
+  "citation_accuracy_mean": 0.8533333333333333,
+  "lexical_overlap_mean": 0.0757584074667605,
+  "faithfulness_mean": 0.8088003796559946,
+  "answer_relevancy_mean": 0.7629970028207165,
+  "context_precision_mean": 0.59999999994,
+  "context_recall_mean": 0.36733333333333335,
+  "experiment": "E2",
+  "label": "完整 Multi-Agent Pipeline",
+  "ragas_skipped": null
+}

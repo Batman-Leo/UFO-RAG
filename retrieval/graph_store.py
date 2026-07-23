@@ -42,15 +42,28 @@ class GraphStore:
             return False
 
     def _rows_from_result(self, result) -> list[dict[str, Any]]:
+        """Map FalkorDB result_set rows to dicts keyed by RETURN aliases.
+
+        FalkorDB headers are typically ``[[type_code, column_name], ...]``.
+        Older code used ``header[1:]`` + ``h[0]``, which skipped the first
+        column and treated the type code as the key — collapsing every row
+        into ``{1: last_value}`` and dropping ``doc_id`` / entity fields.
+        """
         rows: list[dict[str, Any]] = []
         if not result.result_set:
             return rows
         keys: list[str] = []
         if result.header:
-            for h in result.header[1:]:
-                keys.append(h[0] if isinstance(h, (list, tuple)) else str(h))
+            for h in result.header:
+                if isinstance(h, (list, tuple)) and len(h) >= 2:
+                    keys.append(str(h[1]))
+                else:
+                    keys.append(str(h))
         for record in result.result_set:
-            rows.append(dict(zip(keys, record)))
+            if keys:
+                rows.append(dict(zip(keys, record)))
+            else:
+                rows.append({str(i): v for i, v in enumerate(record)})
         return rows
 
     def query(self, cypher: str, *, timeout_ms: int | None = None) -> list[dict[str, Any]]:
@@ -164,20 +177,29 @@ class GraphStore:
             if not src or not dst:
                 continue
             rprops: dict = {k: v for k, v in (rel.get("props") or {}).items() if v is not None}
-            rprops_str = (
-                "{" + ", ".join(f"{k}: ${k}" for k in rprops) + "}"
-                if rprops else "{}"
-            )
             try:
-                g.query(
-                    f"""
-                    MERGE (a {{name: $src}})
-                    MERGE (b {{name: $dst}})
-                    MERGE (a)-[r:{rtype}]->(b)
-                    SET r += {rprops_str}
-                    """,
-                    params={"src": src, "dst": dst, **rprops},
-                )
+                if rtype == "MENTIONED_IN":
+                    # dst is a Document.doc_id, not an entity name.
+                    g.query(
+                        """
+                        MERGE (d:Document {doc_id: $doc_id})
+                        WITH d
+                        MATCH (e {name: $src})
+                        MERGE (e)-[r:MENTIONED_IN]->(d)
+                        SET r += $props
+                        """,
+                        params={"src": src, "doc_id": dst, "props": rprops},
+                    )
+                else:
+                    g.query(
+                        f"""
+                        MERGE (a {{name: $src}})
+                        MERGE (b {{name: $dst}})
+                        MERGE (a)-[r:{rtype}]->(b)
+                        SET r += $props
+                        """,
+                        params={"src": src, "dst": dst, "props": rprops},
+                    )
                 stats["relationships"] += 1
             except Exception:
                 pass

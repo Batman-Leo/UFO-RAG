@@ -5,7 +5,6 @@ from typing import Any
 
 from agents.fact_checker import _results_to_hits
 from agents.graph import run_agent_pipeline
-from agents.fact_checker import _results_to_hits
 from agents.retrieval import (
     _dedupe_results,
     _execute_sub_task,
@@ -116,12 +115,14 @@ def retrieve_for_experiment(
             question,
             history,
             skip_query_rewrite=not history,
+            use_graph=spec.use_graph,
         )
         elapsed = (time.perf_counter() - start) * 1000
         return state.get("hits", []), {
             "intent_type": state.get("intent_type"),
             "latency_ms": elapsed,
-            "mode": "full_pipeline",
+            "mode": "full_pipeline" if spec.use_graph else "full_pipeline_no_graph",
+            "use_graph": spec.use_graph,
         }
 
     query = question

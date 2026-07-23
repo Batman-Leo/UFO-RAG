@@ -141,9 +141,8 @@ async def run_experiment(
 
 def _parse_experiments(args: argparse.Namespace) -> list[str]:
     if args.all:
-        exps = list(EXPERIMENTS.keys())
-        return exps
-    return [args.experiment.upper()]
+        return list(EXPERIMENTS.keys())
+    return [part.strip().upper() for part in str(args.experiment).split(",") if part.strip()]
 
 
 def _save_shard_outputs(
@@ -172,13 +171,23 @@ async def async_main() -> int:
     parser.add_argument(
         "--experiment",
         default="E2",
-        help="E1|E2",
+        help="E1|E2|E3 or comma list (e.g. E2,E3)",
     )
-    parser.add_argument("--all", action="store_true", help="Run E1 and E2")
+    parser.add_argument("--all", action="store_true", help="Run all registered experiments")
     parser.add_argument(
         "--eval-set",
         type=Path,
         default=settings.project_root / "data" / "eval" / "eval_set.json",
+    )
+    parser.add_argument(
+        "--intent",
+        default=None,
+        help="Only evaluate items with this intent_type (e.g. graph_query)",
+    )
+    parser.add_argument(
+        "--exclude-intent",
+        default=None,
+        help="Skip items with this intent_type (e.g. graph_query). Comma-separated OK.",
     )
     parser.add_argument("--limit", type=int, default=0, help="Max items (0 = all)")
     parser.add_argument("--top-k", type=int, default=5)
@@ -215,6 +224,22 @@ async def async_main() -> int:
         return 1
 
     items = load_eval_set(args.eval_set)
+    if args.intent:
+        intent_filter = str(args.intent).strip()
+        items = [i for i in items if i.get("intent_type") == intent_filter]
+        if not items:
+            print(f"No eval items with intent_type={intent_filter!r}")
+            return 1
+    if args.exclude_intent:
+        excluded = {
+            part.strip()
+            for part in str(args.exclude_intent).split(",")
+            if part.strip()
+        }
+        items = [i for i in items if i.get("intent_type") not in excluded]
+        if not items:
+            print(f"No eval items left after excluding {sorted(excluded)}")
+            return 1
     if args.limit > 0:
         items = items[: args.limit]
 
@@ -227,14 +252,23 @@ async def async_main() -> int:
             print("Note: --ragas ignored for shard runs; merge shards then run eval/merge_eval.py --ragas")
 
     experiments = _parse_experiments(args)
+    for exp in experiments:
+        if exp not in EXPERIMENTS:
+            print(f"Unknown experiment {exp!r}; choose from {list(EXPERIMENTS)}")
+            return 1
     summaries: dict[str, dict] = {}
+
+    exclude_label = ""
+    if args.exclude_intent:
+        exclude_label = f", exclude={args.exclude_intent}"
 
     for exp in experiments:
         shard_label = f" shard {shard_index}/{shard_total}" if shard_index is not None else ""
         worker_label = f", workers={args.workers}" if args.workers > 1 else ""
+        intent_label = f", intent={args.intent}" if args.intent else ""
         print(
             f"\n=== {exp}: {EXPERIMENTS[exp].label}{shard_label} "
-            f"({len(items)} items{worker_label}) ===",
+            f"({len(items)} items{worker_label}{intent_label}{exclude_label}) ===",
             flush=True,
         )
         use_ragas = args.ragas and shard_index is None
@@ -250,6 +284,10 @@ async def async_main() -> int:
         summary = aggregate_results(results)
         summary["experiment"] = exp
         summary["label"] = EXPERIMENTS[exp].label
+        if args.exclude_intent:
+            summary["excluded_intents"] = [
+                p.strip() for p in str(args.exclude_intent).split(",") if p.strip()
+            ]
         if shard_index is not None:
             summary["shard"] = f"{shard_index}/{shard_total}"
         if ragas_err:
@@ -261,13 +299,49 @@ async def async_main() -> int:
         if shard_index is not None:
             _save_shard_outputs(args.output_dir, exp, shard_index, results, summary)
         else:
-            save_run_outputs(args.output_dir, exp, results, summary)
+            if args.intent:
+                name_suffix = f"_{str(args.intent).replace('/', '_')}"
+            elif args.exclude_intent:
+                parts = [
+                    p.strip().replace("/", "_")
+                    for p in str(args.exclude_intent).split(",")
+                    if p.strip()
+                ]
+                name_suffix = f"_no_{'_'.join(parts)}"
+            else:
+                name_suffix = ""
+            save_run_outputs(
+                args.output_dir,
+                exp,
+                results,
+                summary,
+                name_suffix=name_suffix,
+            )
         print(json.dumps(summary, ensure_ascii=False, indent=2))
 
     if len(experiments) > 1 and shard_index is None:
         table = comparison_markdown(summaries)
-        comp_path = args.output_dir / "comparison_table.md"
-        comp_path.write_text(table, encoding="utf-8")
+        if args.intent:
+            # Avoid clobbering the full-set E1/E2 comparison table.
+            safe = str(args.intent).replace("/", "_")
+            comp_path = args.output_dir / f"comparison_table_{safe}.md"
+            header = (
+                f"# Intent `{args.intent}` 切片对比（{', '.join(experiments)}，n={len(items)}）\n\n"
+            )
+            comp_path.write_text(header + table, encoding="utf-8")
+            # Also append a short section onto the main comparison table if present.
+            main_path = args.output_dir / "comparison_table.md"
+            if main_path.exists():
+                existing = main_path.read_text(encoding="utf-8").rstrip()
+                section = f"\n\n## {args.intent} slice（{', '.join(experiments)}）\n\n" + table
+                marker = f"## {args.intent} slice"
+                if marker in existing:
+                    existing = existing.split(marker)[0].rstrip()
+                main_path.write_text(existing + section + "\n", encoding="utf-8")
+                print(f"\nUpdated {main_path} (+ {args.intent} slice)")
+        else:
+            comp_path = args.output_dir / "comparison_table.md"
+            comp_path.write_text(table, encoding="utf-8")
         print(f"\nWrote {comp_path}")
 
     if shard_index is not None:

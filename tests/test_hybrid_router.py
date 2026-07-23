@@ -41,6 +41,17 @@ class TestFastPath:
         assert decision.route_method == "fast"
         assert decision.intent_type == "multimodal"
 
+    def test_photo_count_goes_inventory_not_clip(self):
+        decision = _try_fast_path("有多少照片")
+        assert decision is not None
+        assert decision.intent_type == "corpus_meta"
+        assert decision.sub_tasks[0]["task_type"] == "corpus_inventory"
+
+    def test_year_photo_still_multimodal(self):
+        decision = _try_fast_path("有没有1996年的官方照片")
+        assert decision is not None
+        assert decision.intent_type == "multimodal"
+
 
 class TestToolCallParsing:
     def test_single_declassified(self):

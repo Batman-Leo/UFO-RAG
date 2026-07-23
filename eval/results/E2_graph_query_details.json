@@ -1,0 +1,555 @@
+[
+  {
+    "id": "eval_gq_001",
+    "experiment": "E2",
+    "question": "哪些文件提到了巴夏？",
+    "answer": "根据检索到的上下文，提到“巴夏”（Bashar）的文件是：\n\n- **aliens.md**（观点/流派语料）：该文档汇编了外星人种族的观点性叙述，其中包含对巴夏的提及 [1]。\n- **bashar.md**（观点/流派语料）：该文档专门介绍了巴夏的身份、外观、母星、传讯风格等详细信息，称其自称来自艾莎莎尼星球，通过 Darryl Anka 传讯 [2]。\n\n此外，**af-roswell-report-web**（官方解密语料）是关于“罗斯威尔事件”的美国空军报告，未提及巴夏 [3]。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[3] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 40327.72,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.13333333333333333,
+    "faithfulness": 0.9090909090909091,
+    "answer_relevancy": 0.9336902143012021,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.3333333333333333
+  },
+  {
+    "id": "eval_gq_002",
+    "experiment": "E2",
+    "question": "巴夏的讲座观点出现在哪些文档中？",
+    "answer": "巴夏的讲座观点出现在以下文档中：\n\n- **《Alien Races Opinion Corpus (aliens.md)》**：该文档属于观点/流派语料，汇编了包括巴夏在内的外星人种族相关叙述 [1]。\n- **《Bashar Opinion Corpus (bashar.md)》**：该文档专门汇编了巴夏的观点，属于观点/流派语料，详细介绍了巴夏自称来自艾莎莎尼星球、通过 Darryl Anka 传讯等核心内容 [2]。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[3] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 14177.81,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.04081632653061224,
+    "faithfulness": 0.75,
+    "answer_relevancy": 0.9999999999999997,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.5
+  },
+  {
+    "id": "eval_gq_003",
+    "experiment": "E2",
+    "question": "小灰人这个外星种族在哪些文件里被提及？",
+    "answer": "根据检索到的信息，小灰人（灰人）在以下文件中被提及：\n\n- 在 **aliens.md** 这份观点/流派语料中，该文件汇编了Ufology/阴谋论/民族志争议叙述，其中包含关于外星人种族的讨论，但未明确具体提及“小灰人”这一名称 [2]。\n- 在 **bashar.md** 这份观点/流派语料中，描述了自称来自艾莎莎尼星球的Bashar，其生理特征为“人类 × 灰人”混种，并称其文明为地球人类的“子孙” [3]。\n\n此外，在 **af-roswell-report-web** 这份官方解密文档中，主要讨论的是“罗斯威尔事件”的调查结论，并未直接提及“小灰人”这一种族 [1]。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the\n\n---\n\n[2] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[3] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 8885.97,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.10169491525423728,
+    "faithfulness": 0.8888888888888888,
+    "answer_relevancy": 0.8870455928494458,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.3333333333333333
+  },
+  {
+    "id": "eval_gq_004",
+    "experiment": "E2",
+    "question": "小灰人与巴夏是否出现在同一份文档中？",
+    "answer": "根据提供的检索上下文，**小灰人与巴夏出现在同一份文档中**。在观点语料 `bashar.md` 中，巴夏的描述明确涉及小灰人：巴夏自称是“人类 × 灰人”的混种 [1]，并且其传讯内容中巴夏描述了小灰人的起源（如阿努纳奇退化叙事）和关系（如基因混血叙事）[4][7]。此外，`aliens.md` 也列出了巴夏与小灰人之间的描述关系 [2][6]。因此，两者在观点语料（非官方解密文档）中是共同出现的。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (bashar.md) [观点/流派]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[2] (aliens.md) [观点/流派]\n- **graph**：`孟照国` — `INVOLVES` → `孟照国事件`；可与 `巴夏`「帮助中国」叙事并置做 **opinion 层** 对比，但 **无** 官方因果边。 ---\n## 实体关系图（种子边 · 供 GraphRAG）\n以下为 **opinion 层** 建议关系（与 `graph/entities.py` 对齐）：\n巴夏 —DESCRIBES→ 小灰人\n巴夏 —DESCRIBES→ 天狼星人\n巴夏 —DESCRIBES→ 艾莎莎尼人\n巴夏 —DESCRIBES→ 雅耶奥\n巴夏 —DESCRIBES→ 阿努纳奇\n艾莎莎尼人 —RELATED_TO→ 小灰人 [巴夏：基因混血叙事]\n阿努纳奇 —RELATED_TO→ 小灰人 [巴夏：退化叙事；Sitchin：奴隶创造叙事]\n雅耶奥 —RELATED_TO→ 艾莎莎尼人 [帮助中国叙事]\n小灰人 —RELATED_TO→ 罗斯威尔事件 [流行文化关联，非官方证实]\n北欧型 —RELATED_TO→ 小灰人 [ufology 内「接触者时代」叙事更替]\n爬虫族 —RELATED_TO→ 小灰人 [同属 alleged beings 列表]\n霍普金斯维尔事件 —RELATED_TO→ 小灰人 [弱关联：均为 alleged beings 文化谱系]\n孟照国 —INVOLVES→ 孟照国事件 [声称接触者个案]\nNommo/天狼星叙事 —RELATED_TO→ 天狼星人\nUS Navy —INVOLVES→ TIC TAC UFO 遭遇 [declassified 层事件，与种族节点分离]\n## 推荐演示问题（面试 / 评测）\n1. **「小灰人是什么？\n\n---\n\n[3] (bashar.md) [观点/流派]\n| 字段 | 内容 |\n| URL | https://zhuanlan.zhihu.com/p/126766687 |\n| 标题 | 巴夏传讯大全 |\n| 专栏 | 外星人 |\n| 传讯者 | Darryl Anka（达瑞尔·安卡） |\n| 备注 | 文中「编者按」为专栏作者加注，非巴夏原话 |\n\n---\n\n[4] (bashar.md) [观点/流派]\n## 图谱联动（建议边）\n巴夏 —DESCRIBES→ 艾莎莎尼人\n巴夏 —DESCRIBES→ 小灰人\n巴夏 —DESCRIBES→ 天狼星人\n巴夏 —DESCRIBES→ 阿努纳奇\n艾莎莎尼人 —RELATED_TO→ 小灰人 [基因混血叙事]\n雅耶奥 —RELATED_TO→ 艾莎莎尼人 [帮助中国叙事]\n罗斯威尔事件 —RELATED_TO→ 小灰人 [专栏编者按 + 巴夏混血乘员说法]\n凤凰城之光 —RELATED_TO→ 巴夏 [公开接触测试叙事]\n## 变更日志\n\n---\n\n[5] (aliens.md) [观点/流派]\n## 巴夏口径（opinion · 可对照）\n> 阿努纳奇一支派系实验室灾难后 **退化为灰人**；需混血延续灵魂入驻；远古阿努纳奇创造类人种族，身高约 7–8 英尺，皮肤可泛微蓝光。 ## 与官方层联动\n- **declassified**：解密 UFO 档案 **不** 使用 Anunnaki 种族分类。 - **graph**：`阿努纳奇` — `RELATED_TO` → `小灰人`（巴夏叙事）；`巴夏` — `DESCRIBES` → `阿努纳奇`。 - **hybrid 演示**：「阿努纳奇在 Wikipedia 是什么？ 巴夏怎么说？ 国防部文件有吗？ 」\n## 霍普金斯维尔事件（Kelly–Hopkinsville · 「小绿人」）\n- **图谱实体**：`霍普金斯维尔事件` (`Event`)\n- **别名**：Kelly–Hopkinsville encounter, Hopkinsville Goblins, 凯利霍普金斯维尔, 小绿人事件\n- **来源**：[Kelly–Hopkinsville encounter — Wikipedia](https://en.wikipedia.org/wiki/Hopkinsville_goblin)\n## 事件要点（据 Wikipedia）\n\n---\n\n[6] (aliens.md) [观点/流派]\n| 图谱实体 (`graph_id`) | 在 declassified 语料中的典型状态 | 建议查询意图 |\n| `小灰人` | 解密 PDF **通常不**使用 “Grey aliens” 称谓；可能与 **罗斯威尔**、UFO 目击叙述在 **民间叙事** 上关联，需 hybrid 对比 | `hybrid`：「罗斯威尔官方记录 vs 小灰人流行形象」 |\n| `爬虫族` | 官方解密文件 **未见** reptilian 种族记载；属 conspiracy / ufology 叙事 | `opinion` 或 `graph_query` |\n| `北欧型` | 官方解密文件 **少见** Nordic/Pleiadian 直接记载；多见于 1950s contactee 文献 | `opinion` |\n| `天狼星人` | 官方解密文件 **不**证实；与 **Dogon / Sirius** 民族志及 Robert Temple 等 **争议著作** 相关 | `hybrid` + `graph_query` |\n| `罗斯威尔事件` | **declassified** 层可能有相关电报/新闻剪报；与 Grey **无官方等同关系** | `hybrid` |\n| `巴夏` | opinion 语料 (`bashar.md`)；图谱种子含 `巴夏 -DESCRIBES-> 小灰人/天狼星人` | `hybrid` |\n\n---\n\n[7] (bashar.md) [观点/流派]\n#### 15. 金星人\n> **巴夏**：第三密度无金星人；第五维度金星人与人类互动，多为 **非物质投射**。 #### 16. 美国总统与外星人\n> **巴夏**：艾森豪威尔 **未** 面对面接触；其他总统见过外星人 **尸体**；肯尼迪曾以心灵感应与投射形象交流。 地球有秘密组织与活体外星人互动，民选首脑所知有限。 #### 17. 阿努纳奇（Anunnaki）\n> **巴夏**：阿努纳奇一支派系实验室引发灾难后 **退化为灰人**；需用创造人类时的基因制造混血种族以延续灵魂入驻；人类在灵魂意义上为阿努纳奇旁系后代。 - **与 `aliens.md`**：`阿努纳奇` 学术条目 vs 西琴/巴夏叙事 → `hybrid`\n#### 18. 灰人与混血儿居住地\n> **巴夏**：当前时间框架的混血儿多居 **飞船**；灰人母星不宜居，亦多居飞船。 #### 19. 首次公开接触时间\n> **巴夏**：政府终将公开外星人存在；公众接受后，**2025–2033** 年间某文明将主动公开接触。 凤凰城之光、比利时三角形舰队等曾为测试人类反应。\n\n---\n\n[8] (aliens.md) [观点/流派]\n## 与种族节点的关系\n本事件在流行叙述中 **不** 固定对应 `小灰人` / `北欧型` 等 Wikipedia 分类，而常被描述为 **超高人形女性外星人**（6 指、辫状腿毛等细节见媒体报道）。 图谱中作为 **Event** 独立节点，避免与 `小灰人` 自动等同。 ## 与官方层联动\n- **declassified**：美国/中国解密 UFO 档案 **无** 本案证实记录。 - **graph**：`孟照国` — `INVOLVES` → `孟照国事件`；可与 `巴夏`「帮助中国」叙事并置做 **opinion 层** 对比，但 **无** 官方因果边。"
+    ],
+    "retrieved_doc_ids": [
+      "aliens",
+      "bashar"
+    ],
+    "intent_type": "opinion",
+    "latency_ms": 26646.92,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.08163265306122448,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9999999999999998,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.75
+  },
+  {
+    "id": "eval_gq_005",
+    "experiment": "E2",
+    "question": "Mars 这个地点在哪些文档中被提到？",
+    "answer": "根据提供的文档，**Mars（火星）** 在以下文档中被提及：\n\n- **59_214434_sp_16_[7.18.1963].pdf**（标题为《Thoughts on the Space Alien Race Question》）[3]  \n  该文档为官方解密文件，内容涉及对太空外星种族问题的思考，其中提到了火星。但检索上下文中未提供该文档的具体正文内容，因此无法进一步说明提及火星的具体语境或细节。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (059uap00011.pdf) [官方解密]\n图谱命中文档: UFOS Over Georgia (State Dept cable) (059uap00011.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[2] (059uap00013.pdf) [官方解密]\n图谱命中文档: Mexico Weekly Political Blotter (alien testimony) (059uap00013.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[3] (59_214434_sp_16_[7.18.1963].pdf) [官方解密]\n图谱命中文档: Thoughts on the Space Alien Race Question (59_214434_sp_16_[7.18.1963].pdf) [declassified]\nReleasedBy: Info:MEXICO:Moreno,SergioA NATIONALSECURITYCOUNCILWASHINGTONDCRoutine;WHITEHOUSEOFCOFTHEVICEPRESIDENTWASHINGTONDCRoutine;DNI WASHINGTONDCRoutine;CIAWASHINGTONDCRoutine;DIA WASHINGTONDCRoutine;HQUSNORTHCOMRoutine;DEPTOF HOMELANDSECURITYWASHINGTONDCRoutine;DEPTOFJUSTICECARACAS,AMEMBASSYWASHINGTONDCRoutine;HQUSSOUTHCOMMIAMIFLRoutine;WESTERN HEMISPHERICAFFAIRSDIPLPOSTSRoutine;ALLUSCONSULATESIN MEXICOCOLLECTIVERoutine\n\n---\n\n[4] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [官方解密]\n图谱命中文档: PNG Inquiry re Overflights (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [declassified]\n1.EMBASSYJANUARY28RECEIVEDINFORMALINQUIRYFROM PNGNATIONALINTELLIGENCEORGANIZATION(NIO)CONCERNING REPORTEDSIGHTINGSOFHIGH-ALTITUDE,HIGH-SPEEDAIRCRAFT OVERPNGDURINGEVENINGJANUARY24.MATTERCAMETO NIO'SATTENTIONWHENITSOFFICERINWEWAKREPORTEDLOCAL RESIDENTSHADBEENFRIGHTENEDBYOVERFLIGHTS,WHICHLED TOTHEPROVINCIALPREMIER'SCALLINGOFAPUBLICMEETING ONTHESUBJECTATTENDEDBYTHEPRIMEMINISTERWHOWAS WEEKENDINGINHISELECTORALDISTRICT.\n2.NIOSAIDTHEREHAVEBEENVARIOUSREPORTSOFUNIDENTIFIEDAERIALPHENOMENATHENIGHTOFJANUARY\n\n---\n\n[5] (western_us_event_slides_5.08.2026.pdf) [官方解密]\n图谱命中文档: Western US Orbs Launching Orbs (western_us_event_slides_5.08.2026.pdf) [declassified]\n“Orbs Launching Orbs”\nLocation: Western U.S.\n• Time of Day: Dusk (on two separate days)\nThree teams of two federal law enforcement special agents each (USPER1 through USPER6) independently describe seeing orange “orbs” in the sky emit/launch smaller red “orbs” in groups of two to four, with three being the general consensus. This is stated to have occurred at least five times. Each time, the orange orb would appear, launch red orbs, then disappear. The orange orb was only visible for one or t"
+    ],
+    "retrieved_doc_ids": [
+      "59_214434_sp_16_[7.18.1963]",
+      "western_us_event_slides_5.08.2026",
+      "059uap00013",
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985",
+      "059uap00011"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 23309.73,
+    "citation_accuracy": 0.3333333333333333,
+    "lexical_overlap": 0.0975609756097561,
+    "faithfulness": 0.625,
+    "answer_relevancy": 0.0,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_006",
+    "experiment": "E2",
+    "question": "Moon 在哪些文档中被提及？",
+    "answer": "根据检索到的文档，“Moon”一词在以下官方解密文档中被提及：\n\n- **059uap00011.pdf**（UFOS Over Georgia）[1]  \n- **059uap00013.pdf**（Mexico Weekly Political Blotter）[2]  \n- **59_214434_sp_16_[7.18.1963].pdf**（Thoughts on the Space Alien Race Question）[3]  \n- **dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf**（PNG Inquiry re Overflights）[4]  \n- **western_us_event_slides_5.08.2026.pdf**（Western US Orbs Launching Orbs）[5]\n\n以上文档均属于[官方解密]语料库。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (059uap00011.pdf) [官方解密]\n图谱命中文档: UFOS Over Georgia (State Dept cable) (059uap00011.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[2] (059uap00013.pdf) [官方解密]\n图谱命中文档: Mexico Weekly Political Blotter (alien testimony) (059uap00013.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[3] (59_214434_sp_16_[7.18.1963].pdf) [官方解密]\n图谱命中文档: Thoughts on the Space Alien Race Question (59_214434_sp_16_[7.18.1963].pdf) [declassified]\nReleasedBy: Info:MEXICO:Moreno,SergioA NATIONALSECURITYCOUNCILWASHINGTONDCRoutine;WHITEHOUSEOFCOFTHEVICEPRESIDENTWASHINGTONDCRoutine;DNI WASHINGTONDCRoutine;CIAWASHINGTONDCRoutine;DIA WASHINGTONDCRoutine;HQUSNORTHCOMRoutine;DEPTOF HOMELANDSECURITYWASHINGTONDCRoutine;DEPTOFJUSTICECARACAS,AMEMBASSYWASHINGTONDCRoutine;HQUSSOUTHCOMMIAMIFLRoutine;WESTERN HEMISPHERICAFFAIRSDIPLPOSTSRoutine;ALLUSCONSULATESIN MEXICOCOLLECTIVERoutine\n\n---\n\n[4] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [官方解密]\n图谱命中文档: PNG Inquiry re Overflights (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [declassified]\n1.EMBASSYJANUARY28RECEIVEDINFORMALINQUIRYFROM PNGNATIONALINTELLIGENCEORGANIZATION(NIO)CONCERNING REPORTEDSIGHTINGSOFHIGH-ALTITUDE,HIGH-SPEEDAIRCRAFT OVERPNGDURINGEVENINGJANUARY24.MATTERCAMETO NIO'SATTENTIONWHENITSOFFICERINWEWAKREPORTEDLOCAL RESIDENTSHADBEENFRIGHTENEDBYOVERFLIGHTS,WHICHLED TOTHEPROVINCIALPREMIER'SCALLINGOFAPUBLICMEETING ONTHESUBJECTATTENDEDBYTHEPRIMEMINISTERWHOWAS WEEKENDINGINHISELECTORALDISTRICT.\n2.NIOSAIDTHEREHAVEBEENVARIOUSREPORTSOFUNIDENTIFIEDAERIALPHENOMENATHENIGHTOFJANUARY\n\n---\n\n[5] (western_us_event_slides_5.08.2026.pdf) [官方解密]\n图谱命中文档: Western US Orbs Launching Orbs (western_us_event_slides_5.08.2026.pdf) [declassified]\n“Orbs Launching Orbs”\nLocation: Western U.S.\n• Time of Day: Dusk (on two separate days)\nThree teams of two federal law enforcement special agents each (USPER1 through USPER6) independently describe seeing orange “orbs” in the sky emit/launch smaller red “orbs” in groups of two to four, with three being the general consensus. This is stated to have occurred at least five times. Each time, the orange orb would appear, launch red orbs, then disappear. The orange orb was only visible for one or t"
+    ],
+    "retrieved_doc_ids": [
+      "59_214434_sp_16_[7.18.1963]",
+      "western_us_event_slides_5.08.2026",
+      "059uap00013",
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985",
+      "059uap00011"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 12578.72,
+    "citation_accuracy": 0.3333333333333333,
+    "lexical_overlap": 0.027397260273972605,
+    "faithfulness": 0.5454545454545454,
+    "answer_relevancy": 0.7572462097736514,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_007",
+    "experiment": "E2",
+    "question": "艾莎莎尼人这个外星种族在哪些文件中有记录？",
+    "answer": "根据现有检索上下文，艾莎莎尼人（Essassani）的记录主要出现在以下文件中：\n\n- **Bashar 观点语料**（bashar.md）中详细描述了该种族：自称来自艾莎莎尼星球，是第五密度存在，通过 Darryl Anka 传讯逾 30 年；其外观为身高约 1.5 米、白/灰白皮肤、眼睛较大；母星位于猎户座参宿五约 30 光年外；生理上被认为是人类与灰人的混种，其文明被描述为地球人类的“子孙”[2]。\n\n- **Alien Races 观点语料**（aliens.md）中也有提及，该文件汇编了 Ufology / 阴谋论 / 民族志争议叙述，属于观点/流派语料，并非官方解密文件[1]。\n\n需要注意的是，以上信息均来自观点/流派语料，而非官方解密文件。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 28883.08,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 0.9411764705882353,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.3333333333333333
+  },
+  {
+    "id": "eval_gq_008",
+    "experiment": "E2",
+    "question": "艾莎莎尼人与小灰人是否出现在同一份文档中？",
+    "answer": "根据提供的检索上下文，艾莎莎尼人与小灰人并未出现在同一份文档中。\n\n- 关于“艾莎莎尼人”的信息出现在 [3] 中，该文档属于观点/流派语料，描述了自称来自艾莎莎尼星球的Bashar及其文明，并提到其生理为“人类 × 灰人 混种”[3]。\n- 关于“小灰人”的信息未在已提供的上下文中直接出现，但 [2] 中提及了“外星人种族”汇编，而 [1] 是关于罗斯威尔事件的官方解密报告，均未同时包含艾莎莎尼人与小灰人的具体描述。\n\n因此，现有上下文无法证明两者出现在同一份文档中。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the\n\n---\n\n[2] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[3] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 25804.04,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.6666666666666666
+  },
+  {
+    "id": "eval_gq_009",
+    "experiment": "E2",
+    "question": "NASA 这个组织在哪些文档中被提到？",
+    "answer": "根据提供的官方解密文档，NASA（美国国家航空航天局）在以下文档中被提到：\n\n- **阿波罗17号技术乘员汇报（1973年）**：文档编号MSC-07631，标题包含“NATIONAL AERONAUTICS AND SPACE ADMINISTRATION”，由训练办公室乘员训练与模拟部门编制，并注明需根据NASA政策指令处理公开请求 [1][3]。\n- **天空实验室1/2技术乘员汇报（1973年）**：文档编号JSC-08053，标题包含“National Aeronautics and Space Administration”，由林登·B·约翰逊航天中心编制，同样注明需根据NASA政策指令处理公开请求 [2]。\n- **阿波罗11号技术乘员汇报（1969年）**：文档标题包含“NATIONAL AERONAUTICS AND SPACE ADMINISTRATION”，由任务运营飞行乘员支持部门编制，并注明需根据NASA政策指令处理公开请求 [4]。\n\n这些文档均为官方解密来源，内容涉及NASA组织的航天任务技术汇报。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973) [官方解密]\n图谱命中文档: nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973) [declassified]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date. NOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Direct\n\n---\n\n[2] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf) [官方解密]\n图谱命中文档: nasa-uap-d7-skylab-technical-crew-debriefing-1973 (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf) [declassified]\nBE4/5Gcinaoe\nJSC-08053\nSKYLAB 1/2 TECHNICAL CREW DEBRIEFING\nJUNE 30,1973\nPREPARED BY\nTRAINING OFFICE\nCREW TRAINING AND SIMULATION DIVISION\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552). Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2. National Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas\n(CONT'D)\nUnusua\n\n---\n\n[3] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf) [官方解密]\n图谱命中文档: nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf) [declassified]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date. NOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Direct\n\n---\n\n[4] (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf) [官方解密]\n图谱命中文档: Apollo 11 Technical Crew Debriefing (1969) (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf) [declassified]\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 11TECHNICALCREW DEBRIEFING\n(U)\nJULY 31,1969\nEPAREDMISSION OPERATICLIGHT CREW SUPPORT DIVISION\nGROUP4\nDowngraded at 3-year ntervals; declassified\nafter 12 years\nThis material within prohibited by\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for itsre lease to persons outside the U.S. Government should be handled under the provisions of NASA Policy Directive 1382.2."
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 19784.59,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.23188405797101447,
+    "faithfulness": 0.9411764705882353,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.6
+  },
+  {
+    "id": "eval_gq_010",
+    "experiment": "E2",
+    "question": "NASA 与阿波罗任务相关的文件有哪些？",
+    "answer": "根据提供的官方解密文件，NASA 与阿波罗任务相关的文件主要包括以下内容：\n\n- **阿波罗 11 号技术乘员汇报**（1969 年 7 月 31 日）：这是一份由 NASA 任务操作飞行乘员支持部门准备的机密文件，内容涉及乘员在飞行中的休息策略和心态调整等 [1][6]。\n- **阿波罗 17 号技术乘员汇报**（1973 年 1 月 4 日）：由 NASA 训练办公室乘员训练与模拟部门准备，记录了乘员在返回地球途中观察到的异常现象，如“隧道中的亮点”和“光闪”等 [2][5]。\n- **阿波罗 17 号科学乘员汇报**（1973 年 1 月 8 日）：由 NASA 行星与地球科学部门科学需求分支准备，内容涉及对宇宙背景辐射（如紫外线和 X 射线）的观测与讨论 [7]。\n\n此外，还有一份 **阿波罗 17 号技术乘员汇报**的副本被标记为“科学汇报”相关文档 [3]。这些文件均属于官方解密语料。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf p.1) [官方解密]\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 11TECHNICALCREW DEBRIEFING\n(U)\nJULY 31,1969\nEPAREDMISSION OPERATICLIGHT CREW SUPPORT DIVISION\nGROUP4\nDowngraded at 3-year ntervals; declassified\nafter 12 years\nThis material within prohibited by\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for itsre lease to persons outside the U.S. Government should be handled under the provisions of NASA Policy Directive 1382.2. United States person is\nINDEXING DATA\nCONIIDENTIAID\nCENTER\n94\nSIGNATOR LOC\nI think particularly when you get into the later flights\nof extended EvA's and lunar activity,somehow the crew\nmust place themselves in a frame of mind of looking on\nthe separation of the LM as the beginning of the flight\nplan and to relax,get plenty of sleep,and conserve\ntheir energies in all the events leading up to that\npoint.To arrive in lunar orbit tired can create prob-\nlems and it's possible to do that if you don't approach\nit in the right frame of mind. I think Mike's hit the nail on the head. We did precisely\nthat. We got a lot of rest and got into lunar orbit eager\nto go to work and that's a particularly fortunate position\nto bein. This is something we've talked about before the flight\nand I don't know how you can get yourself in that frame\nof mind but I think it is a frame of mind.You have to\nget yourself convinced that there will be a nice relaxing\ncouple of days going to the moon.\n\n---\n\n[2] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf p.1) [官方解密]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date. NOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2. MANNED SPACECRAFT CENTER HOUSTON.TEXAS\n264\nTA\nEVANS after the brightness of the fireball decreased,I could look\n（CONT'D） back up through the rendezvous window and see what to me was kind of like a tunnel with. a bright spot in the middle of the tunnel. Way down the tunnel，way back behind，I could see the fireball. CERNAN The only unusual sighting I can recall during landing or recovery is when the CMP looked out the window and saw the superstructure of an aircraft carrier and said，\"Oh,we've got a tin can with us.\"\nEVANS Well，it was kind of foggy on the windows. SCHMITT Transearth we had only a small crescent of an Earth and it was\nnot feasible to do any extensive weather observations. We\nhad light flashes just about continuously during the whole\nflight when we were dark adapted. I had one which I thought\nwas a flash on the lunar surface.\n\n---\n\n[3] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973) [官方解密]\n图谱命中文档: nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973) [declassified]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date. NOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Direct\n\n---\n\n[4] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf) [官方解密]\n图谱命中文档: nasa-uap-d7-skylab-technical-crew-debriefing-1973 (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf) [declassified]\nBE4/5Gcinaoe\nJSC-08053\nSKYLAB 1/2 TECHNICAL CREW DEBRIEFING\nJUNE 30,1973\nPREPARED BY\nTRAINING OFFICE\nCREW TRAINING AND SIMULATION DIVISION\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552). Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2. National Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas\n(CONT'D)\nUnusua\n\n---\n\n[5] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf) [官方解密]\n图谱命中文档: nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf) [declassified]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date. NOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Direct\n\n---\n\n[6] (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf) [官方解密]\n图谱命中文档: Apollo 11 Technical Crew Debriefing (1969) (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf) [declassified]\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 11TECHNICALCREW DEBRIEFING\n(U)\nJULY 31,1969\nEPAREDMISSION OPERATICLIGHT CREW SUPPORT DIVISION\nGROUP4\nDowngraded at 3-year ntervals; declassified\nafter 12 years\nThis material within prohibited by\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for itsre lease to persons outside the U.S. Government should be handled under the provisions of NASA Policy Directive 1382.2.\n\n---\n\n[7] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973.pdf p.1) [官方解密]\nmSC-07632\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\n水 APOLLO 17CREW DEBRIEFINGFOR SCIENCE\nJANUARY 8,1973\nPREPARED BY SCIENCE REQUIREMENTS BRANCH PLANETARY AND EARTH SCIENCES DIVISION\nINDEXING DATA\nDATE OPR 工PGMSUBJECT SIGNATORLOC 1-8-73M5CM5C-07632BAP0 NS 08044F\nMANNED SPACECRAFT CENTER HOUSTON,TEXAS\ns1-481238\ngravitationally holding it together。 We though it might be\nin the form of ionized hydrogen. We looked for Lyman-alpha\nradiation, red shifted from the ionized hydrogen, and we\ndidn't see any. We set a lower limit, which certainly ex-\ncludes the possibility that the Coma cluster is held together\nby this ionized hydrogen. I think that may leave a real\nmystery as to what is holding the thing together. The fourth point may turn out to be the most interesting\nthing of all. When you look in the Milky Way, you see a\nlot. of Uv coming from the stars, but the question is,what\ndo you see when you look up to the North Galactic Pole or\ndown to the South Galactic Pole. One of the most exciting\nresults of X-ray astronomy was the fact that an X-ray back-\nground was observed over the sky that nobody had expected,\nand part of this is the gamma-ray background that Dr. Trombka\ntalked about. In the: Uv, nobody knows,but you never know\nuntil you look. You do have to deal with this background\nof stars that we know is there.\n\n---\n\n[8] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf p.1) [官方解密]\nKERWIN Medical Kits and IMSs. As far as adequate quantity of medica-\ntion and supplies，I would guess we used about O.Ol percent\nof the available medication. I think this is something for\nme to sit down with the doctors and talk about. There is\nplenty of medicine up there for the Skylab missons. There is\n23-21\nJSC-08478\nSKYLAB 1/3 TECHNICAL CREW DEBRIEFING\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nNOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2. National Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas OCTOBER 4, 1973\nBEAN I did too. The sack would move over in the corner. LOUSMA Things we saw out the window. For example,we saw that satellite about a week before splash-\ndown. That was one of the most unusual things that we saw\nand I guess Jack noticed it looking out the window. This\nbright reddish object was out there and we tracked it for\nabout 5 or lO minutes. It was obviously a satellite in a very\nsimilar orbit to our own. It was rotating and had a period\nof almost exactly lO seconds because you could see the bright-\nness vary with that period. We followed it until sunset and\nit went out of sunlight just about 5 to 7 seconds after we\ndid."
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+    ],
+    "intent_type": "fact_check",
+    "latency_ms": 17786.09,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.056338028169014086,
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.6666666666666666
+  },
+  {
+    "id": "eval_gq_011",
+    "experiment": "E2",
+    "question": "阿努纳奇这个概念在哪些文档中被提及？",
+    "answer": "根据提供的检索上下文，阿努纳奇这个概念并未在已命中的文档中被提及。当前上下文仅包含关于Bashar（艾莎莎尼星球存在）[1]以及外星人种族观点汇编[2]的信息，均未涉及阿努纳奇。因此，无法基于现有信息回答该问题。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[2] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引"
+    ],
+    "retrieved_doc_ids": [
+      "aliens",
+      "bashar"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 8538.33,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 0.6,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_012",
+    "experiment": "E2",
+    "question": "阿努纳奇与巴夏是否出现在同一份文档中？",
+    "answer": "根据提供的检索上下文，阿努纳奇与巴夏出现在同一份文档中。具体来说，在[1]和[2]中，均引用了同一篇知乎专栏《巴夏传讯大全》，该专栏同时涉及巴夏和阿努纳奇的内容。此外，[3]、[4]、[5]和[6]也明确将巴夏与阿努纳奇关联起来，例如[4]中列出了“巴夏口径”下关于阿努纳奇的说法，[6]中则直接以“阿努纳奇（Anunnaki）”为标题，记录了巴夏的相关传讯内容。这些来源均属于[观点/流派]语料库。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n| 条目 | URL | 用途 |\n| 巴夏传讯大全（知乎） | https://zhuanlan.zhihu.com/p/126766687 | 艾莎莎尼人、雅耶奥、阿努纳奇（巴夏口径） |\n\n---\n\n[2] (bashar.md) [观点/流派]\n| 字段 | 内容 |\n| URL | https://zhuanlan.zhihu.com/p/126766687 |\n| 标题 | 巴夏传讯大全 |\n| 专栏 | 外星人 |\n| 传讯者 | Darryl Anka（达瑞尔·安卡） |\n| 备注 | 文中「编者按」为专栏作者加注，非巴夏原话 |\n\n---\n\n[3] (aliens.md) [观点/流派]\n- **graph**：`雅耶奥` — `RELATED_TO` → `艾莎莎尼人`；`巴夏` — `DESCRIBES` → `雅耶奥`。 ---\n## 阿努纳奇（Anunnaki · 学术 vs 古代宇航员叙事）\n- **图谱实体**：`阿努纳奇` (`Concept`)\n- **别名**：Anunnaki, Annunaki, 阿努纳奇人, 阿姆纳奇\n- **来源**：[Anunnaki — Wikipedia](https://en.wikipedia.org/wiki/Anunnaki) · [巴夏传讯大全 — 知乎](https://zhuanlan.zhihu.com/p/126766687) Q17/Q20\n## 学术层（据 Wikipedia）\nAnunnaki 是 **古代美索不达米亚** 宗教中的神祇群体，与城邦守护、冥界审判、创世/洪水叙事等相关；在 Akkadian 传统中与 Igigi 等神系并置。 **这是宗教学/考古学范畴，不等于 extraterrestrial species 的官方认定。 **\n## UFO / 接触者层（据 Wikipedia · pseudoarchaeology 节）\n\n---\n\n[4] (aliens.md) [观点/流派]\n## 巴夏口径（opinion · 可对照）\n> 阿努纳奇一支派系实验室灾难后 **退化为灰人**；需混血延续灵魂入驻；远古阿努纳奇创造类人种族，身高约 7–8 英尺，皮肤可泛微蓝光。 ## 与官方层联动\n- **declassified**：解密 UFO 档案 **不** 使用 Anunnaki 种族分类。 - **graph**：`阿努纳奇` — `RELATED_TO` → `小灰人`（巴夏叙事）；`巴夏` — `DESCRIBES` → `阿努纳奇`。 - **hybrid 演示**：「阿努纳奇在 Wikipedia 是什么？ 巴夏怎么说？ 国防部文件有吗？ 」\n## 霍普金斯维尔事件（Kelly–Hopkinsville · 「小绿人」）\n- **图谱实体**：`霍普金斯维尔事件` (`Event`)\n- **别名**：Kelly–Hopkinsville encounter, Hopkinsville Goblins, 凯利霍普金斯维尔, 小绿人事件\n- **来源**：[Kelly–Hopkinsville encounter — Wikipedia](https://en.wikipedia.org/wiki/Hopkinsville_goblin)\n## 事件要点（据 Wikipedia）\n\n---\n\n[5] (aliens.md) [观点/流派]\n- **graph**：`孟照国` — `INVOLVES` → `孟照国事件`；可与 `巴夏`「帮助中国」叙事并置做 **opinion 层** 对比，但 **无** 官方因果边。 ---\n## 实体关系图（种子边 · 供 GraphRAG）\n以下为 **opinion 层** 建议关系（与 `graph/entities.py` 对齐）：\n巴夏 —DESCRIBES→ 小灰人\n巴夏 —DESCRIBES→ 天狼星人\n巴夏 —DESCRIBES→ 艾莎莎尼人\n巴夏 —DESCRIBES→ 雅耶奥\n巴夏 —DESCRIBES→ 阿努纳奇\n艾莎莎尼人 —RELATED_TO→ 小灰人 [巴夏：基因混血叙事]\n阿努纳奇 —RELATED_TO→ 小灰人 [巴夏：退化叙事；Sitchin：奴隶创造叙事]\n雅耶奥 —RELATED_TO→ 艾莎莎尼人 [帮助中国叙事]\n小灰人 —RELATED_TO→ 罗斯威尔事件 [流行文化关联，非官方证实]\n北欧型 —RELATED_TO→ 小灰人 [ufology 内「接触者时代」叙事更替]\n爬虫族 —RELATED_TO→ 小灰人 [同属 alleged beings 列表]\n霍普金斯维尔事件 —RELATED_TO→ 小灰人 [弱关联：均为 alleged beings 文化谱系]\n孟照国 —INVOLVES→ 孟照国事件 [声称接触者个案]\nNommo/天狼星叙事 —RELATED_TO→ 天狼星人\nUS Navy —INVOLVES→ TIC TAC UFO 遭遇 [declassified 层事件，与种族节点分离]\n## 推荐演示问题（面试 / 评测）\n1. **「小灰人是什么？\n\n---\n\n[6] (bashar.md) [观点/流派]\n#### 15. 金星人\n> **巴夏**：第三密度无金星人；第五维度金星人与人类互动，多为 **非物质投射**。 #### 16. 美国总统与外星人\n> **巴夏**：艾森豪威尔 **未** 面对面接触；其他总统见过外星人 **尸体**；肯尼迪曾以心灵感应与投射形象交流。 地球有秘密组织与活体外星人互动，民选首脑所知有限。 #### 17. 阿努纳奇（Anunnaki）\n> **巴夏**：阿努纳奇一支派系实验室引发灾难后 **退化为灰人**；需用创造人类时的基因制造混血种族以延续灵魂入驻；人类在灵魂意义上为阿努纳奇旁系后代。 - **与 `aliens.md`**：`阿努纳奇` 学术条目 vs 西琴/巴夏叙事 → `hybrid`\n#### 18. 灰人与混血儿居住地\n> **巴夏**：当前时间框架的混血儿多居 **飞船**；灰人母星不宜居，亦多居飞船。 #### 19. 首次公开接触时间\n> **巴夏**：政府终将公开外星人存在；公众接受后，**2025–2033** 年间某文明将主动公开接触。 凤凰城之光、比利时三角形舰队等曾为测试人类反应。\n\n---\n\n[7] (aliens.md) [观点/流派]\n| 图谱实体 (`graph_id`) | 在 declassified 语料中的典型状态 | 建议查询意图 |\n| `艾莎莎尼人` | 仅 opinion（巴夏传讯 + 知乎汇编）；**无** declassified 种族记载 | `opinion` + `graph_query` |\n| `阿努纳奇` | 学术层为 Mesopotamian 神祇；UFO 层为 Sitchin/巴夏 **叙事接合**，非官方 extraterrestrial 分类 | `hybrid` |\n| `孟照国事件` | 中国著名 **声称接触** 个案；官方/学术调查 **未证实**；与军方解密 UFO 档案无直接等同 | `opinion` + `hybrid` |\n| `霍普金斯维尔事件` | 1955 美国 close encounter；**Project Blue Book 归类 hoax** | `hybrid`（民间叙事 vs 官方档案） |\n\n---\n\n[8] (bashar.md) [观点/流派]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "intent_type": "opinion",
+    "latency_ms": 5188.59,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.22222222222222224,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_gq_013",
+    "experiment": "E2",
+    "question": "天狼星人这个外星种族在哪些文件中有记载？",
+    "answer": "根据现有检索上下文，**天狼星人**这一外星种族在以下文件中有所记载：\n\n- 在 **Alien Races Opinion Corpus（aliens.md）** 中，该文件属于观点/流派语料，汇编了Ufology、阴谋论等叙述，其中包含对天狼星人的记载 [1]。\n- 在 **Bashar Opinion Corpus（bashar.md）** 中，该文件也属于观点/流派语料，但主要记载的是来自艾莎莎尼星球的Bashar及其文明，未直接提及天狼星人 [2]。\n\n因此，天狼星人仅在观点/流派语料 [1] 中有记载，官方解密文档中未发现相关记录。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 15831.63,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.05,
+    "faithfulness": 0.5555555555555556,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_gq_014",
+    "experiment": "E2",
+    "question": "天狼星人与艾莎莎尼人是否出现在同一份文档中？",
+    "answer": "根据提供的检索上下文，所有文档均为[官方解密]语料，其中未提及“天狼星人”或“艾莎莎尼人”这两个名称。因此，无法确认它们是否出现在同一份文档中。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (59_214434_sp_16_7.18.1963.pdf p.1) [官方解密]\nIf all the scientific speculation were to turn out wrong and we were to stumble across an alien race,we would want to know as quickly as possible which of the three types I have indicated it was, as our diplomatic policy would damned wellbe influenced by the results. CONCLUSIONS\nAlthough all plausible scientific thinking suggests that we will not find any other intelligence race,the probability that we will is finite,and perhaps should not be completely ignored. Were we to find one, the question of whether it was a race with primitive chemical space flight, space flight equivalent to our best understanding of nuclear energy,or space flight based on physics beyond Einstein should be ascertained as rapidly as possible,since our policies would be affected in the most drastically possible way.Inany event,a policy of the immediate burying of all Terrestrial hatchets would likely be in order.Even if we only found tame chemical Martians, or merely the debris from some intraglactic survey mission, it would be a good idea to proceed on the assumption that the human race would finally have found a bigger problem than the ones it has created for itself.There likely is nothing to be done at the moment to prepare for these possibilities (the only body of writing on the subject available in an emergency is science fiction),because no one of consequence is going to take this rubbish seriously unless ithappens.At that point,our policy will be determined in the traditionalmanner of grand panic. OFFICIAL USE ONLY\n5\nMaxwell W.Hunter, II\nMember,Professional Staff\nOFFICIAL USE ONLY\n6\nOFFICIAL USE ONLY\n\n---\n\n[2] (59_214434_sp_16_[7.18.1963].pdf p.1) [官方解密]\nIf all the scientific speculation were to turn out wrong and we were to stumble across an alien race,we would want to know as quickly as possble which of the three types Ihave indicated it was, as our diplomatic policy would damned well be influenced by the results\nCONCLUSIONS\nAlthough all plausible scientific thinking suggests that we will not find any other inteligence race,the probability that we willis finite,and perhaps should not be completely ignored.Were we to find one, the question of whether it was a race with primitive chemical space flight, space flight equivalent to our best understanding of nuclear energy,or space flight based on physics beyond Einstein should be ascertained as rapidly as possible,since our policies would be affected in the most drastically possible way.In any event,a policy of the immediate burying ofall Terrestrial hatchets would likely bein order.Even if we only found tame chemical Martians,or merely the debris from some intraglactic survey mission, it would be a good idea to proceed on the assumption that the human race would finally have found a bigger problem than the ones it has created for itself.There likelyis nothing to be doneat the moment to prepare for these possibilities (the only body of writing on the subject availablein an emergency is science fiction),because no one of consequence is going to take this rubbish seriously unless ithappens.At that point,our policy will be determined in the traditional manner of grand panic. OFFICIAL USE ONLY\n5\nMaxwell W.Hunter,II\nMember,Professional Staff\nOFFICIAL USE ONLY\n6\nOFFICIAL USE ONLY\n\n---\n\n[3] (DOE-UAP-D004_Los-Alamos-Conference-on-Aerial-Phenomena_1949.pdf p.1) [官方解密]\nI\ndiful't tal.e that name out of the tunny papers, it actually exists.\n(continual e~nation of the maps mth minor interrogations concern1.Dg\nmarkings.)\nCon:rerence on AERIAL PIDmO:mNA. Page 6\nDr. Le.Paz: W!th 0&\"1e exception, in the ca.a,.., of' Roswell, there e.re two types\nof cound aasoci&ted 11ith meteorite fu.lls end, I acsume, associated vi.th the\nmotion of any very high velocity projectile or missile through tbe air. T°J'.lere sre vb.at ~rc1c1ats wuld cul reczoneble oounda, end while he would\nnot acknm,lede;e i J.;, s1multaneouoly with ~.;he c.ppaarcnce or a meteor1te, you\nhear c. meteorite, yhc physicist ,;rill refuse to believe the observation.\nrevert.Jwleas, there i.a a tremendous volume of evidenc indicating that these\nm~maloU3 sc'\\lllds oc:cu:..-red. Anyone who cioes field work 1n the search for\nzaeteo:rites 'tr.Lil c0:.1e acroso possibly 'JUI, oi' the observers who say that,\nalthough my a\"i.tention ~\nattracted by hn-..ari.Il8, a miining noise, e vhistling\nnoioc: I looked up and ·Ghere ,mo the fir~bal.l.\n\n---\n\n[4] (59_214434_sp_16_7.18.1963.pdf p.1) [官方解密]\nBut suppose some race under pressure of population explosion were expanding as fast as technically feasible from star to star throughout the galaxy. If their ships averaged half the speed of light, and if, on the average, they stopped every 10 light-years fora twenty-year stay ata stellar system to deposit colonists,refuel,and build extra ships,they would only take two hundred thousand years,starting at the center of the galaxy,to spread\nOFFICIAL USE ONLY\n4\n'OFFICIAL USE ONLY\nthroughout the whole system. Since the earliest known remains of man have recently been dated at approximately one million sevenhundred thousand years,a sustained drive for merely two hundred thousand years may not be unreasonable.Of course,if we were to run across representatives of this kind of interstellar race, they would not be nearly as tame as the previously hypothesized chemical Martians,and our policy would need to be revised accordingly. Fortunately,travel time restrictions would inhibit their ability to bring all forces to bear, in case we should develop differences of viewpoint. The third possibility,scientifically abhorrent,is that the Einstein theory may only be an approximation,and an alien race which actually travels faster than light exists.If we were to meet such a race,our policy had better be to negotiate fast,because the implications of their far better understanding and control of the fundamental forces of nature would be obvious. If all the scientific speculation were to turn out wrong and we were to stumble across an alien race,we would want to know as quickly as possible which of the three types I have indicated it was, as our diplomatic policy would damned wellbe influenced by the results.\n\n---\n\n[5] (FBI-UAP-D014_Correspondence-Relating-to-UFO-Sightings_1967_1974.pdf p.1) [官方解密]\nl• I\n{MA'fEIRIIAI!.. MllJ~u NJ(Q)u IS~ IRIEM(3-)V[EID) !FIRl©M ©~ .ADJQ)~ID) 'fO YHIIS FiL!E)\nIFIEDIERAL IBURIEAU\nI\nIlNVIE§TilGATilON\n•8 ureau File tN umber·\n:ilso Nos.\na\neclass ification\nJ .•\nuth o rity derived\nrom FBI Automatic _\neclass ification\nr\nuide,\nissued\n24, 2007\nj\nf\ni\n0 c\n3\nCl)\nz\nC\n3\ncr\nCD\n\"\"'I\n.J\nNW\n•Docld:M1281ML~~e....::::;!1~~~~:;;:;;::~;::===--~~:-,:---\n:==:=::===::=::::~:==::~~~::;;;;;;;;~;;;::;:~:;:::=: --=-: .::::..-.=---=-_:_JJl1\nOPTIONAL FORM NO, 10\n5010-107-02\nMAY 1882 EDITION\nGSA GEN. REG.\n\n---\n\n[6] (59_214434_sp_16_[7.18.1963].pdf p.1) [官方解密]\nThis,since the galaxy is 10o,00o light-years across,still does not make a search of the entire galaxy feasible within the life span of the average man. But suppose some race under pressure of population explosion were expanding as fast as technically feasible from star to star throughout the galaxy.If their ships averaged half the speed of light,and if, on the average, they stopped every i0 light-years for a twenty-year stayata stellar system to deposit colonists,refuel,and build extra ships,they would only take two hundred thousand years,startingat the center of the galaxy,to spread\nOFFICIAL USE ONLY\n4\nOFFICIAL USE ONLY\nthroughout the whole system. Since the earliest known remains of man have recently been dated at approximately one million sevenhundred thousand years,a sustained drive for merely two hundred thousand years may not be unreasonable.Of course, if we were to run across representatives of this kind of interstellar race, they would not be nearly as tame as the previously hypothesized chemical Martians,and our policy would need to be revised accordingly. Fortunately,travel time restrictions would inhibit their ability to bringall forces to bear,in case we should develop differences of viewpoint. The third possibility,scientifically abhorrent,is that the Einstein theory may only be an approximation,and an alien race which actually travels faster than light exists.If we were to meet such a race, our policy had better be to negotiate fast, because the implications of their farbetter understanding and control of the fundamental forces of nature would be obvious.\n\n---\n\n[7] (DOE-UAP-D004_Los-Alamos-Conference-on-Aerial-Phenomena_1949.pdf p.1) [官方解密]\nComdr. M:llldclkorn: As long &s you brought that up, MaJ. Johnson bao a letter\nI obtained from Gen. Bunker vhich ma,y be pertinent. Gen. Bunker transmitted\nthe inf'ormation you•ve heard to the Air Materiel. Carmnand, and in reply received\nn letter f'rom e.n Air Force General vho recently returned tran AlD.eka. I'll\nlet Dr. Le.Paz read this. Dr. LaPaz: This ia closely related to 'What I was talking about. It begins:\n\"Dear Bunker: Received your interesting phenanena 0'f l. J'ebruary and p:romptly\nturned it over to Boward . . . . now eaddled. v1th the responsib1lity of clues. Regard. as coiucidentol. that on dates JOU mention Gen. Carroll vas in\nFairbanks, AJ.ook;a., and on his return r-el&.ted tbat he bad never seen be:tore\nin his lite such a beautitul technical dieplay of Wa:rthern Lights. I~e\nv.aat these people have seen ie a reflection fra-.i the •••• ~ these pyro­\ntechnics. So -ra.r ais we know., it ie etill phenomena and not ma:torial. Best\nRegards~ Paul\". Conference on AERIAL PHENOMENA\nPage 18\nDr.\n\n---\n\n[8] (DOE-UAP-D004_Los-Alamos-Conference-on-Aerial-Phenomena_1949.pdf p.1) [官方解密]\nET1lll Dr. Ka.plan of\nthe FAD? teUo t!; no, no, the FAD vould knov all o.bout it, an4 they don't\nhave any facta. Dr. Bradbury: Is this the pb.ys1c1ot Kaplan? Di-. Ls.Pe.z:\nYeo. Keplan is my old boss. Be ,ma ch1et ot the operat10Dal.\nsualyeis oect1on vhtm I vas ••••. director there...... During ltaplan's visit\nConference on AERIAL PRENOMENA\nPage 12\nto t:1.e univers1ty of Neu Mexico, whert? h\\9 was lecturiDS, we call.ed a confer­\nence Yith Major Godsoe and oth lain the absence ot sound. Dr."
+    ],
+    "retrieved_doc_ids": [
+      "DOE-UAP-D004_Los-Alamos-Conference-on-Aerial-Phenomena_1949",
+      "FBI-UAP-D014_Correspondence-Relating-to-UFO-Sightings_1967_1974",
+      "59_214434_sp_16_[7.18.1963]",
+      "59_214434_sp_16_7.18.1963"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 12703.11,
+    "citation_accuracy": 0.0,
+    "lexical_overlap": 0.10256410256410255,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_015",
+    "experiment": "E2",
+    "question": "罗斯威尔事件在哪些文档中被提到？",
+    "answer": "罗斯威尔事件在以下文档中被提到：\n\n- **官方解密文档**：美国空军发布的《罗斯威尔报告》（The Roswell Report）中详细记载了该事件，并称调查已“结案”（Case Closed）[3]。\n- **观点/流派语料**：在《外星人种族·观点汇编》（aliens.md）中，该事件被作为UFO学/阴谋论叙述的一部分提及[1]；在《Bashar观点语料》（bashar.md）中，该事件可能被间接关联到外星文明传讯背景中[2]。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[3] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 8932.15,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 0.3333333333333333,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.5
+  },
+  {
+    "id": "eval_gq_016",
+    "experiment": "E2",
+    "question": "罗斯威尔事件与巴夏讲座观点是否在同一份文件里？",
+    "answer": "根据提供的检索上下文，罗斯威尔事件与巴夏讲座观点**不在同一份文件里**。\n\n- 巴夏讲座观点主要来自 `bashar.md` 文件，该文件属于[观点/流派]语料，内容涉及巴夏的身份、传讯背景、外星文明描述等 [1][2][4][5][8]。\n- 罗斯威尔事件在 `aliens.md` 文件中被提及，该文件同样属于[观点/流派]语料，其中提到“小灰人”与“罗斯威尔事件”在流行文化中存在关联，但“无官方等同关系” [3][6]。\n\n两份文件是独立的，分别属于不同的观点语料库，并未合并或包含在同一份文档中。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (bashar.md) [观点/流派]\n| 字段 | 内容 |\n| URL | https://zhuanlan.zhihu.com/p/126766687 |\n| 标题 | 巴夏传讯大全 |\n| 专栏 | 外星人 |\n| 传讯者 | Darryl Anka（达瑞尔·安卡） |\n| 备注 | 文中「编者按」为专栏作者加注，非巴夏原话 |\n\n---\n\n[2] (bashar.md) [观点/流派]\nWell, if they can do it, I can do it.”\nKnow that interacting with you allows us to see many more ways that the Infinite can create itself to be, and thus expands our understanding of Creation. We thank you for this opportunity. We are most excited to interact with you. Both I and all the beings that are telepathically connected to me that are sharing in this endeavor send their unconditional love. And we remind you that:\n> *“Miracles are not the exception to the rule. They are the natural, true order of things.”* — Bashar\n## About Darryl Anka（传讯者背景摘录）\n来源：[bashar.org/darryl-anka](https://www.bashar.org/darryl-anka)\nFor over 40 years, individuals from all over the globe have made the journey to experience renowned channel Darryl Anka as he brings through the remarkable extraterrestrial being from the future known as Bashar. Along with Edgar Cayce, Seth, and Abraham-Hicks, the Bashar material has been heralded as some of the most relevant, compelling and dynamic information delivered to the planet to date.\n## How It All Began\nOn two occasions within the same week in 1973, I had close-range, broad-daylight sightings of UFOs with witnesses present both times. At each sighting we saw a dark metallic, triangular craft about 30 feet on each side. There were three blue-white lights, one on each point, and one orange-red light in the center. The craft in the first sighting was about 150 feet away; in the second sighting, only about 60 feet away.\n\n---\n\n[3] (aliens.md) [观点/流派]\n- **graph**：`孟照国` — `INVOLVES` → `孟照国事件`；可与 `巴夏`「帮助中国」叙事并置做 **opinion 层** 对比，但 **无** 官方因果边。 ---\n## 实体关系图（种子边 · 供 GraphRAG）\n以下为 **opinion 层** 建议关系（与 `graph/entities.py` 对齐）：\n巴夏 —DESCRIBES→ 小灰人\n巴夏 —DESCRIBES→ 天狼星人\n巴夏 —DESCRIBES→ 艾莎莎尼人\n巴夏 —DESCRIBES→ 雅耶奥\n巴夏 —DESCRIBES→ 阿努纳奇\n艾莎莎尼人 —RELATED_TO→ 小灰人 [巴夏：基因混血叙事]\n阿努纳奇 —RELATED_TO→ 小灰人 [巴夏：退化叙事；Sitchin：奴隶创造叙事]\n雅耶奥 —RELATED_TO→ 艾莎莎尼人 [帮助中国叙事]\n小灰人 —RELATED_TO→ 罗斯威尔事件 [流行文化关联，非官方证实]\n北欧型 —RELATED_TO→ 小灰人 [ufology 内「接触者时代」叙事更替]\n爬虫族 —RELATED_TO→ 小灰人 [同属 alleged beings 列表]\n霍普金斯维尔事件 —RELATED_TO→ 小灰人 [弱关联：均为 alleged beings 文化谱系]\n孟照国 —INVOLVES→ 孟照国事件 [声称接触者个案]\nNommo/天狼星叙事 —RELATED_TO→ 天狼星人\nUS Navy —INVOLVES→ TIC TAC UFO 遭遇 [declassified 层事件，与种族节点分离]\n## 推荐演示问题（面试 / 评测）\n1. **「小灰人是什么？\n\n---\n\n[4] (bashar.md) [观点/流派]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[5] (bashar.md) [观点/流派]\nWe strive to be a global leader in facilitating fair exchange, ensuring that the profound teachings of Bashar are accessible to all.\n## Our Values\n- **Authenticity:** Upholding the integrity of Bashar's teachings and fostering genuine connections within our global community.\n- **Accessibility:** Ensuring fair and equitable access to enlightening knowledge for individuals worldwide.\n- **Unity:** Fostering a sense of interconnectedness and promoting understanding among diverse individuals and communities.\n- **Empowerment:** Inspiring personal and collective growth, allowing individuals to realize their fullest potential.\n- **Compassion:** Cultivating a culture of empathy, kindness, and support for one another on the journey toward positive transformation.\n- **Contact:** Nurturing a commitment to exploring and assisting in humanity's connection with extraterrestrial intelligence, fostering open-mindedness and understanding in our pursuit of expanded awareness. Darryl Anka began channeling Bashar in 1983 and over the last three decades he has created an extensive library of information. Bashar Communications was formed by Darryl Anka and April Rochelle to bring Bashar's message to the planet and preserve the existing Bashar library. Our primary mission is to ensure that new Bashar information continues to be generated and that the public will be able to access this information on the basis of fair exchange.\n## Quotes（Goodreads 公开引语摘录）\n> “The first step towards true enlightenment is to lighten up on yourself.”\n> “Doubt is a one hundred percent trust, in a belief you don't prefer.\n\n---\n\n[6] (aliens.md) [观点/流派]\n| 图谱实体 (`graph_id`) | 在 declassified 语料中的典型状态 | 建议查询意图 |\n| `小灰人` | 解密 PDF **通常不**使用 “Grey aliens” 称谓；可能与 **罗斯威尔**、UFO 目击叙述在 **民间叙事** 上关联，需 hybrid 对比 | `hybrid`：「罗斯威尔官方记录 vs 小灰人流行形象」 |\n| `爬虫族` | 官方解密文件 **未见** reptilian 种族记载；属 conspiracy / ufology 叙事 | `opinion` 或 `graph_query` |\n| `北欧型` | 官方解密文件 **少见** Nordic/Pleiadian 直接记载；多见于 1950s contactee 文献 | `opinion` |\n| `天狼星人` | 官方解密文件 **不**证实；与 **Dogon / Sirius** 民族志及 Robert Temple 等 **争议著作** 相关 | `hybrid` + `graph_query` |\n| `罗斯威尔事件` | **declassified** 层可能有相关电报/新闻剪报；与 Grey **无官方等同关系** | `hybrid` |\n| `巴夏` | opinion 语料 (`bashar.md`)；图谱种子含 `巴夏 -DESCRIBES-> 小灰人/天狼星人` | `hybrid` |\n\n---\n\n[7] (aliens.md) [观点/流派]\n解密文件里有吗？ 」** → 应触发 `hybrid`：opinion 本文件 + declassified 检索，FactChecker 标注「官方未证实种族」。 2. **「天狼星人和多贡 Nommo 有什么关系？ 」** → `graph_query` + `opinion`。 3. **「北欧型外星人和巴夏的说法一致吗？ 」** → `hybrid`：`bashar.md` + 本文件。 4. **「爬虫族是国防部解密文件提到的吗？ 」** → 应明确 **否**，仅 conspiracy/ufology 层。 5. **「孟照国事件里的小灰人说法和官方档案一致吗？ 」** → 应区分个案叙述与 declassified；本案 **非** 典型 Grey 叙事。 6. **「阿努纳奇是 Wikipedia 里的神还是外星人？ 」** → `hybrid`：学术条目 + Sitchin/巴夏 opinion 层。 ---\n## 变更日志\n\n---\n\n[8] (bashar.md) [观点/流派]\n## Bashar — Opinion Corpus（观点语料）\n> **可信度说明**：以下内容来自巴夏官方介绍与公开引语汇编，属于「观点/流派」来源，非战争部/国防部解密文件，不可当作事实核查依据。\n## 来源\n- 官方介绍：[bashar.org/about](https://www.bashar.org/about)\n- 巴夏来信：[bashar.org/message](https://www.bashar.org/message)\n- 传讯者介绍：[bashar.org/darryl-anka](https://www.bashar.org/darryl-anka)\n- 机构介绍：[bashar.org/bashar-comm](https://www.bashar.org/bashar-comm)\n- 公开引语：[Goodreads — Bashar Quotes](https://www.goodreads.com/author/quotes/338142.Bashar)\n## Who Is Bashar?（官方介绍摘录）\nBashar is a physical E.T, a friend from the future who has spoken since 1984 through channel Darryl Anka. He has brought through a wave of new information that clearly explains in detail how the universe works, and how each person creates the reality they experience."
+    ],
+    "retrieved_doc_ids": [
+      "aliens",
+      "bashar"
+    ],
+    "intent_type": "opinion",
+    "latency_ms": 22411.2,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.25806451612903225,
+    "faithfulness": 0.9090909090909091,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 1.0
+  },
+  {
+    "id": "eval_gq_017",
+    "experiment": "E2",
+    "question": "巴夏关联了哪些文档？",
+    "answer": "根据检索到的文档，巴夏（Bashar）关联了以下文档：\n\n- **Bashar Opinion Corpus (bashar.md)** [2]：这是直接介绍巴夏的核心文档，详细描述了其身份（自称来自艾莎莎尼星球的第五密度存在）、外观、母星、传讯风格等信息，属于观点/流派语料。\n- **Alien Races Opinion Corpus (aliens.md)** [1]：该文档汇编了外星人种族的观点/流派叙述，巴夏作为其中提及的外星种族/传讯者，被包含在此汇编中，同样属于观点/流派语料。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[3] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 20091.96,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.10344827586206896,
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.5
+  },
+  {
+    "id": "eval_gq_018",
+    "experiment": "E2",
+    "question": "小灰人关联了哪些文档？",
+    "answer": "根据检索到的文档，小灰人关联了以下文档：\n\n- **《The Roswell Report》**（官方解密文档）[1]：该文档是美国空军对“罗斯威尔事件”的调查报告，但文档内容未直接提及小灰人。\n- **《Alien Races Opinion Corpus》**（观点/流派语料）[2]：这是一份关于外星人种族的观点汇编，属于Ufology/阴谋论/民族志争议叙述，其中可能包含与小灰人相关的描述。\n- **《Bashar Opinion Corpus》**（观点/流派语料）[3]：该文档描述了自称来自艾莎莎尼星球的“Bashar”实体，其外观特征（身高约1.5米、白/灰白皮肤、大眼睛）与小灰人相似，并明确提到其生理为“人类×灰人”混种。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the\n\n---\n\n[2] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[3] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 15099.71,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.07017543859649122,
+    "faithfulness": 0.625,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.3333333333333333
+  },
+  {
+    "id": "eval_gq_019",
+    "experiment": "E2",
+    "question": "Mars 关联了哪些文档？",
+    "answer": "根据检索到的文档，与“Mars”相关的文档如下：\n\n- **Thoughts on the Space Alien Race Question (59_214434_sp_16_[7.18.1963].pdf)** [3]：这是一份来自美国国家安全委员会的官方解密文档，标题涉及“太空外星种族问题”，文档内容可能包含对火星或火星生命的讨论。 [官方解密]\n\n- 其他文档（如 UFOS Over Georgia、Mexico Weekly Political Blotter、PNG Inquiry re Overflights、Western US Orbs Launching Orbs）的摘要中未直接提及“Mars”。 [1][2][4][5]",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (059uap00011.pdf) [官方解密]\n图谱命中文档: UFOS Over Georgia (State Dept cable) (059uap00011.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[2] (059uap00013.pdf) [官方解密]\n图谱命中文档: Mexico Weekly Political Blotter (alien testimony) (059uap00013.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[3] (59_214434_sp_16_[7.18.1963].pdf) [官方解密]\n图谱命中文档: Thoughts on the Space Alien Race Question (59_214434_sp_16_[7.18.1963].pdf) [declassified]\nReleasedBy: Info:MEXICO:Moreno,SergioA NATIONALSECURITYCOUNCILWASHINGTONDCRoutine;WHITEHOUSEOFCOFTHEVICEPRESIDENTWASHINGTONDCRoutine;DNI WASHINGTONDCRoutine;CIAWASHINGTONDCRoutine;DIA WASHINGTONDCRoutine;HQUSNORTHCOMRoutine;DEPTOF HOMELANDSECURITYWASHINGTONDCRoutine;DEPTOFJUSTICECARACAS,AMEMBASSYWASHINGTONDCRoutine;HQUSSOUTHCOMMIAMIFLRoutine;WESTERN HEMISPHERICAFFAIRSDIPLPOSTSRoutine;ALLUSCONSULATESIN MEXICOCOLLECTIVERoutine\n\n---\n\n[4] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [官方解密]\n图谱命中文档: PNG Inquiry re Overflights (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [declassified]\n1.EMBASSYJANUARY28RECEIVEDINFORMALINQUIRYFROM PNGNATIONALINTELLIGENCEORGANIZATION(NIO)CONCERNING REPORTEDSIGHTINGSOFHIGH-ALTITUDE,HIGH-SPEEDAIRCRAFT OVERPNGDURINGEVENINGJANUARY24.MATTERCAMETO NIO'SATTENTIONWHENITSOFFICERINWEWAKREPORTEDLOCAL RESIDENTSHADBEENFRIGHTENEDBYOVERFLIGHTS,WHICHLED TOTHEPROVINCIALPREMIER'SCALLINGOFAPUBLICMEETING ONTHESUBJECTATTENDEDBYTHEPRIMEMINISTERWHOWAS WEEKENDINGINHISELECTORALDISTRICT.\n2.NIOSAIDTHEREHAVEBEENVARIOUSREPORTSOFUNIDENTIFIEDAERIALPHENOMENATHENIGHTOFJANUARY\n\n---\n\n[5] (western_us_event_slides_5.08.2026.pdf) [官方解密]\n图谱命中文档: Western US Orbs Launching Orbs (western_us_event_slides_5.08.2026.pdf) [declassified]\n“Orbs Launching Orbs”\nLocation: Western U.S.\n• Time of Day: Dusk (on two separate days)\nThree teams of two federal law enforcement special agents each (USPER1 through USPER6) independently describe seeing orange “orbs” in the sky emit/launch smaller red “orbs” in groups of two to four, with three being the general consensus. This is stated to have occurred at least five times. Each time, the orange orb would appear, launch red orbs, then disappear. The orange orb was only visible for one or t"
+    ],
+    "retrieved_doc_ids": [
+      "59_214434_sp_16_[7.18.1963]",
+      "western_us_event_slides_5.08.2026",
+      "059uap00013",
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985",
+      "059uap00011"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 30439.47,
+    "citation_accuracy": 0.3333333333333333,
+    "lexical_overlap": 0.03125000000000001,
+    "faithfulness": 0.7142857142857143,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_020",
+    "experiment": "E2",
+    "question": "Moon 关联了哪些文档？",
+    "answer": "根据检索到的文档，与“Moon”直接关联的文档如下：\n\n- **059uap00011.pdf**（官方解密）：文档标题为《UFOS Over Georgia (State Dept cable)》，内容涉及在夏延山上空观察到UAP的事件。[1]\n- **059uap00013.pdf**（官方解密）：文档标题为《Mexico Weekly Political Blotter (alien testimony)》，同样包含在夏延山上空观察到UAP的描述。[2]\n- **59_214434_sp_16_[7.18.1963].pdf**（官方解密）：文档标题为《Thoughts on the Space Alien Race Question》，由国家安全委员会等机构发布。[3]\n- **dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf**（官方解密）：文档标题为《PNG Inquiry re Overflights》，涉及巴布亚新几内亚上空不明飞行物的报告。[4]\n- **western_us_event_slides_5.08.2026.pdf**（官方解密）：文档标题为《Western US Orbs Launching Orbs》，描述美国西部上空橙色球体发射红色球体的现象。[5]\n\n以上五份文档均来自官方解密语料库，与“Moon”这一关键词存在图谱关联。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (059uap00011.pdf) [官方解密]\n图谱命中文档: UFOS Over Georgia (State Dept cable) (059uap00011.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[2] (059uap00013.pdf) [官方解密]\n图谱命中文档: Mexico Weekly Political Blotter (alien testimony) (059uap00013.pdf) [declassified]\nFEDERAL BUREAU OF INVESTIGATION Electronic Communication\nDetails:\nFD-1057(Rev.5-8-10）\nOFFICIAL RECORD Dooumant participants have dighelly signed. Allsignaturesnavsboenveritedbya cerifedFBlinfomationayatam.\nofficer,along with four other members of his unit,observed a UAP over the Cheyenne Mountains as they exited their office building. described the day as the perfect \"blue bird\"sky as there were no clouds， little humidity,with a temperature ofapproximately 50 degrees Fahrenheit. The object w\n\n---\n\n[3] (59_214434_sp_16_[7.18.1963].pdf) [官方解密]\n图谱命中文档: Thoughts on the Space Alien Race Question (59_214434_sp_16_[7.18.1963].pdf) [declassified]\nReleasedBy: Info:MEXICO:Moreno,SergioA NATIONALSECURITYCOUNCILWASHINGTONDCRoutine;WHITEHOUSEOFCOFTHEVICEPRESIDENTWASHINGTONDCRoutine;DNI WASHINGTONDCRoutine;CIAWASHINGTONDCRoutine;DIA WASHINGTONDCRoutine;HQUSNORTHCOMRoutine;DEPTOF HOMELANDSECURITYWASHINGTONDCRoutine;DEPTOFJUSTICECARACAS,AMEMBASSYWASHINGTONDCRoutine;HQUSSOUTHCOMMIAMIFLRoutine;WESTERN HEMISPHERICAFFAIRSDIPLPOSTSRoutine;ALLUSCONSULATESIN MEXICOCOLLECTIVERoutine\n\n---\n\n[4] (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [官方解密]\n图谱命中文档: PNG Inquiry re Overflights (dos-uap-d1-cable-1-papua-new-guinea-january-1985.pdf) [declassified]\n1.EMBASSYJANUARY28RECEIVEDINFORMALINQUIRYFROM PNGNATIONALINTELLIGENCEORGANIZATION(NIO)CONCERNING REPORTEDSIGHTINGSOFHIGH-ALTITUDE,HIGH-SPEEDAIRCRAFT OVERPNGDURINGEVENINGJANUARY24.MATTERCAMETO NIO'SATTENTIONWHENITSOFFICERINWEWAKREPORTEDLOCAL RESIDENTSHADBEENFRIGHTENEDBYOVERFLIGHTS,WHICHLED TOTHEPROVINCIALPREMIER'SCALLINGOFAPUBLICMEETING ONTHESUBJECTATTENDEDBYTHEPRIMEMINISTERWHOWAS WEEKENDINGINHISELECTORALDISTRICT.\n2.NIOSAIDTHEREHAVEBEENVARIOUSREPORTSOFUNIDENTIFIEDAERIALPHENOMENATHENIGHTOFJANUARY\n\n---\n\n[5] (western_us_event_slides_5.08.2026.pdf) [官方解密]\n图谱命中文档: Western US Orbs Launching Orbs (western_us_event_slides_5.08.2026.pdf) [declassified]\n“Orbs Launching Orbs”\nLocation: Western U.S.\n• Time of Day: Dusk (on two separate days)\nThree teams of two federal law enforcement special agents each (USPER1 through USPER6) independently describe seeing orange “orbs” in the sky emit/launch smaller red “orbs” in groups of two to four, with three being the general consensus. This is stated to have occurred at least five times. Each time, the orange orb would appear, launch red orbs, then disappear. The orange orb was only visible for one or t"
+    ],
+    "retrieved_doc_ids": [
+      "59_214434_sp_16_[7.18.1963]",
+      "western_us_event_slides_5.08.2026",
+      "059uap00013",
+      "dos-uap-d1-cable-1-papua-new-guinea-january-1985",
+      "059uap00011"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 20430.55,
+    "citation_accuracy": 0.3333333333333333,
+    "lexical_overlap": 0.0,
+    "faithfulness": 0.8888888888888888,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_021",
+    "experiment": "E2",
+    "question": "艾莎莎尼人关联了哪些文档？",
+    "answer": "根据检索到的文档，艾莎莎尼人主要关联了以下文档：\n\n- **Bashar 观点语料**（bashar.md）：该文档详细描述了自称来自艾莎莎尼星球（Planet Essassani）的第五密度存在“Bashar”的身份、外观、母星位置、生理特征（人类与灰人的混种）以及传讯风格等信息 [2]。\n- **外星人种族观点语料**（aliens.md）：该文档作为汇编了Ufology/阴谋论/民族志争议叙述的二级来源，也包含了与艾莎莎尼人相关的信息 [1]。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 11758.44,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.07547169811320756,
+    "faithfulness": 0.6666666666666666,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.3333333333333333
+  },
+  {
+    "id": "eval_gq_022",
+    "experiment": "E2",
+    "question": "NASA 关联了哪些文档？",
+    "answer": "根据官方解密文档，NASA 关联了以下文档：\n\n- **阿波罗17号技术机组汇报（1973年1月4日）**，文档编号 MSC-07631，由训练办公室机组训练与模拟部门编制，属于NASA官方解密文件 [1][3]。\n- **天空实验室1/2技术机组汇报（1973年6月30日）**，文档编号 JSC-08053，由训练办公室机组训练与模拟部门编制，属于NASA官方解密文件 [2]。\n- **阿波罗11号技术机组汇报（1969年7月31日）**，由任务操作飞行机组支持部门编制，属于NASA官方解密文件 [4]。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973) [官方解密]\n图谱命中文档: nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973 (nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973) [declassified]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date. NOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Direct\n\n---\n\n[2] (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf) [官方解密]\n图谱命中文档: nasa-uap-d7-skylab-technical-crew-debriefing-1973 (nasa-uap-d7-skylab-technical-crew-debriefing-1973.pdf) [declassified]\nBE4/5Gcinaoe\nJSC-08053\nSKYLAB 1/2 TECHNICAL CREW DEBRIEFING\nJUNE 30,1973\nPREPARED BY\nTRAINING OFFICE\nCREW TRAINING AND SIMULATION DIVISION\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552). Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Directive 1382.2. National Aeronautics and Space Administration LYNDON B. JOHNSON SPACE CENTER Houston, Texas\n(CONT'D)\nUnusua\n\n---\n\n[3] (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf) [官方解密]\n图谱命中文档: nasa-uap-d6-apollo-17-technical-crew-debriefing-1973 (nasa-uap-d6-apollo-17-technical-crew-debriefing-1973.pdf) [declassified]\nMSC-07631\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 17 TECHNICAL CREW DEBRIEFING (U)\nJANUARY 4,1973\nPREPARED BY TRAINING OFFICE CREW TRAINING AND SIMULATION DIVISION\nThis document will automatically become declassified 90 days from the published date. NOTICE: This document may be exempt from public disclosure under the Freedom of Information Act (5U.S.C.552).Requests for its release to persons outside the U.S.Government should be handled under the provisions of NASA Policy Direct\n\n---\n\n[4] (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf) [官方解密]\n图谱命中文档: Apollo 11 Technical Crew Debriefing (1969) (nasa-uap-d4-apollo-11-technical-crew-debriefing-1969.pdf) [declassified]\nNATIONAL AERONAUTICS AND SPACE ADMINISTRATION\nAPOLLO 11TECHNICALCREW DEBRIEFING\n(U)\nJULY 31,1969\nEPAREDMISSION OPERATICLIGHT CREW SUPPORT DIVISION\nGROUP4\nDowngraded at 3-year ntervals; declassified\nafter 12 years\nThis material within prohibited by\nNOTICE:This document may be exempt from public disclosure under the Freedom of Information Act (5 U.S.C.552).Requests for itsre lease to persons outside the U.S. Government should be handled under the provisions of NASA Policy Directive 1382.2."
+    ],
+    "retrieved_doc_ids": [
+      "nasa-uap-d5-apollo-17-crew-debriefing-for-science-1973",
+      "nasa-uap-d4-apollo-11-technical-crew-debriefing-1969",
+      "nasa-uap-d6-apollo-17-technical-crew-debriefing-1973",
+      "nasa-uap-d7-skylab-technical-crew-debriefing-1973"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 19349.67,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_023",
+    "experiment": "E2",
+    "question": "阿努纳奇关联了哪些文档？",
+    "answer": "根据检索到的上下文，与“阿努纳奇”相关的文档如下：\n\n- **Bashar 观点语料**（bashar.md）[1]：该文档为[观点/流派]语料，内容涉及自称来自艾莎莎尼星球的第五密度存在“Bashar”的传讯信息，但文档中未直接提及“阿努纳奇”。\n- **外星人种族观点语料**（aliens.md）[2]：该文档为[观点/流派]语料，汇编了Ufology/阴谋论/民族志争议叙述，但文档中未直接提及“阿努纳奇”。\n\n当前检索到的上下文中，没有直接关联“阿努纳奇”的文档内容。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[2] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引"
+    ],
+    "retrieved_doc_ids": [
+      "aliens",
+      "bashar"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 10978.82,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0,
+    "faithfulness": 0.9,
+    "answer_relevancy": null,
+    "context_precision": 0.0,
+    "context_recall": 0.3333333333333333
+  },
+  {
+    "id": "eval_gq_024",
+    "experiment": "E2",
+    "question": "天狼星人关联了哪些文档？",
+    "answer": "根据检索到的文档，天狼星人关联了以下文档：\n\n- **Alien Races Opinion Corpus (aliens.md)**：该文档属于观点/流派语料，汇编了Ufology/阴谋论/民族志争议叙述，其中包含关于天狼星人的内容 [1]。\n- **Bashar Opinion Corpus (bashar.md)**：该文档属于观点/流派语料，记录了自称来自艾莎莎尼星球的Bashar的传讯内容，但其中未直接提及天狼星人 [2]。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 8030.58,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.125,
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.0
+  },
+  {
+    "id": "eval_gq_025",
+    "experiment": "E2",
+    "question": "罗斯威尔事件关联了哪些文档？",
+    "answer": "根据检索到的文档，与罗斯威尔事件直接关联的文档是 **《罗斯威尔报告：结案》**（The Roswell Report: Case Closed）[3]，这是一份由美国空军新闻特别报道发布的官方解密文件。该文件记录了1994年7月，美国空军部长办公室为回应政府问责局（GAO）对“罗斯威尔事件”的调查而进行的全面档案检索结果[3]。此外，检索到的其他文档（如外星人种族观点汇编和Bashar传讯资料）[1][2]并未直接提及或关联罗斯威尔事件。",
+    "contexts": [
+      "【来源标签说明】标签表示文档所属语料库，不是文中句子的立场：\n- [官方解密]：政府/官方解密文档（国务院、FBI、NASA、战争部等）。即使文中含作者个人推测，仍属官方解密来源，禁止称作「观点语料」。\n- [观点/流派]：仅 bashar / aliens.md 等非官方观点汇编语料。\n\n[1] (aliens.md) [观点/流派]\n图谱命中文档: Alien Races Opinion Corpus (aliens.md) [opinion]\n## Alien Races — Opinion Corpus（外星人种族 · 二级来源汇编）\n> **可信度说明**：本文件汇编的是 **Ufology / 阴谋论 / 民族志争议叙述**，属于「观点/流派」或「二手学术报道」，**不是**美国战争部/国防部解密文件，**不可**当作官方证实的外星人种族存在依据。 与 `declassified` 语料的联动方式见下文「与官方层联动」。 ---\n## 来源（可引\n\n---\n\n[2] (bashar.md) [观点/流派]\n图谱命中文档: Bashar Opinion Corpus (bashar.md) [opinion]\n| 要点 | 内容（据专栏） |\n| 身份 | 自称来自 **艾莎莎尼星球**（Planet Essassani）的 **第五密度** 存在；通过 Darryl Anka 传讯逾 30 年 |\n| 名称 | 「Bashar」= 阿拉伯语「信使」；其文明无个人名字，仅为便于人类理解而使用 |\n| 外观 | 身高约 1.5 m；白/灰白皮肤；男性无毛发，女性常有白色毛发；眼睛较人类更大 |\n| 母星 | 猎户座 **参宿五**（Bellatrix）约 30 光年外的类太阳系第三行星；气候宜人、植被多、氧含量高、无捕食动物；居民居 **悬浮城市** |\n| 生理 | **人类 × 灰人** 混种；专栏称其文明为地球人类的「子孙」，与地球同处密度扬升关键期 |\n| 传讯风格 | Exciting + Loving + Logic |\n| 与传讯者关系 | 同一「基本意识」在不同时间/地点/维度的表达（非传统轮回意义上的「前世」） |\n\n---\n\n[3] (af-roswell-report-web) [官方解密]\n图谱命中文档: af-roswell-report-web (af-roswell-report-web) [declassified]\n## The Roswell Report\n## CASE CLOSED\nAir Force News Special Report The Roswell Report: Case Closed\nIn July 1994, the Office of the Secretary of the Air Force concluded an exhaustive search for records in response to a General Accounting Office (GAO) inquiry of an event popularly known as the \"Roswell Incident.\" The focus of the GAO probe, initiated at the request of a member of Congress, was to determine if the U.S. Air Force, or any other U.S. government agency, possessed information on the"
+    ],
+    "retrieved_doc_ids": [
+      "bashar",
+      "af-roswell-report-web",
+      "aliens"
+    ],
+    "intent_type": "graph_query",
+    "latency_ms": 7133.35,
+    "citation_accuracy": 1.0,
+    "lexical_overlap": 0.0851063829787234,
+    "faithfulness": 1.0,
+    "answer_relevancy": null,
+    "context_precision": 0.9999999999,
+    "context_recall": 0.0
+  }
+]

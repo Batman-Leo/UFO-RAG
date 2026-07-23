@@ -38,6 +38,7 @@ def run_agent_pipeline(
     multimodal_constraints: MultimodalConstraints | None = None,
     *,
     skip_query_rewrite: bool | None = None,
+    use_graph: bool = True,
 ) -> AgentState:
     history = chat_history or []
     if multimodal_constraints is None:
@@ -56,6 +57,7 @@ def run_agent_pipeline(
         "retrieval_query": retrieval_query,
         "chat_history": history,
         "multimodal_constraints": constraints.to_dict(),
+        "use_graph": use_graph,
         "trajectory": [],
         "retrieval_results": [],
         "graph_paths": [],

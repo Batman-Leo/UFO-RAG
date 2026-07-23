@@ -28,6 +28,9 @@ class Settings(BaseSettings):
     # rerank_top_k: final chunks passed to LLM (higher = more context, more Ctx Recall)
     retrieval_top_k: int = 20
     rerank_top_k: int = 8
+    # Hybrid: ANN@retrieval_top_k per corpus → mix → unified rerank → this many
+    hybrid_final_k: int = 12
+    hybrid_min_per_corpus: int = 4
     reranker_enabled: bool = True
     reranker_model: str = "Qwen/Qwen3-Reranker-8B"
     reranker_local_model: str = "BAAI/bge-reranker-v2-m3"

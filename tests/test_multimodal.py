@@ -4,9 +4,11 @@ from retrieval.multimodal import (
     _passes_mission_filter,
     _passes_modern_filter,
     _passes_shape_filter,
+    _passes_year_filter,
     detect_query_mission,
     detect_query_shapes,
     detect_query_wants_modern,
+    detect_query_years,
 )
 
 
@@ -37,6 +39,19 @@ def test_mission_filter_apollo_12():
 
 def test_detect_query_mission():
     assert detect_query_mission("阿波罗12官方照片") == "Apollo 12"
+    assert detect_query_mission("STS-80 未识别物体照片") == "STS-80"
+
+
+def test_detect_query_years():
+    assert detect_query_years("有没有1996年的官方照片") == {1996}
+    assert 2023 in detect_query_years("2023年9月椭球 UAP 图片")
+
+
+def test_year_filter():
+    payload = {"year": 1996, "mission": "STS-80"}
+    assert _passes_year_filter(payload, {1996})
+    assert not _passes_year_filter(payload, {2023})
+    assert _passes_year_filter(payload, set())
 
 
 def test_detect_query_wants_modern():

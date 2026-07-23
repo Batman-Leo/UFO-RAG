@@ -31,6 +31,13 @@ EXPERIMENTS: dict[ExperimentId, ExperimentSpec] = {
         "E2",
         "完整 Multi-Agent Pipeline",
         full_pipeline=True,
+        use_graph=True,
+    ),
+    "E3": ExperimentSpec(
+        "E3",
+        "Pipeline 无图谱（graph_query→全库文本检索：官方+观点）",
+        full_pipeline=True,
+        use_graph=False,
     ),
 }
 

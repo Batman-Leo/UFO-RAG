@@ -255,6 +255,10 @@ def build_sub_tasks_from_tool_calls(
         "top_k": top_k,
         "use_reranker": settings.reranker_enabled,
     }
+    hybrid_vector_params = {
+        "top_k": settings.retrieval_top_k,
+        "use_reranker": False,
+    }
     multimodal_params = {"top_k": settings.multimodal_top_k}
 
     seen: set[str] = set()
@@ -297,6 +301,12 @@ def build_sub_tasks_from_tool_calls(
                 params=params,
             )
         )
+
+    # Hybrid (both corpora): ANN@retrieval_top_k, unified rerank later in merge.
+    if "search_declassified" in names and "search_opinion" in names:
+        for task in tasks:
+            if task["task_type"] == "vector_search":
+                task["params"] = dict(hybrid_vector_params)
 
     return tasks, names
 

@@ -5,6 +5,7 @@ from typing import Any
 
 from agents.multimodal_constraints import MultimodalConstraints, filter_multimodal_hits
 from agents.state import AgentState, Citation, RetrievalResult, TrajectoryStep
+from agents.temporal import filter_hits_for_temporal, parse_temporal_constraint
 from rag.citations import build_citations
 from rag.cross_validate import cross_validate
 
@@ -43,6 +44,12 @@ def _results_to_hits(results: list[RetrievalResult]) -> list[dict[str, Any]]:
             hit["source_pdf"] = meta["source_pdf"]
         if meta.get("source_url"):
             hit["source_url"] = meta["source_url"]
+        if meta.get("event_year") is not None:
+            hit["event_year"] = meta["event_year"]
+        if meta.get("year") is not None:
+            hit["year"] = meta["year"]
+        if meta.get("graph_path"):
+            hit["graph_path"] = meta["graph_path"]
         hits.append(hit)
     return hits
 
@@ -70,6 +77,21 @@ def fact_checker_node(state: AgentState) -> AgentState:
     start = time.perf_counter()
     results = state.get("retrieval_results", [])
     hits = _results_to_hits(results)
+    query = state.get("retrieval_query") or state.get("user_query") or ""
+    temporal = parse_temporal_constraint(query)
+    if temporal is not None:
+        before = len(hits)
+        hits = filter_hits_for_temporal(hits, temporal)
+        # Re-pack event_year onto hit root for generator/citations consumers.
+        for h in hits:
+            meta = h.get("metadata") if isinstance(h.get("metadata"), dict) else {}
+            if meta.get("event_year") is not None and h.get("event_year") is None:
+                h["event_year"] = meta["event_year"]
+            if meta.get("year") is not None and h.get("year") is None:
+                h["year"] = meta["year"]
+        filtered_n = before - len(hits)
+    else:
+        filtered_n = 0
     mm_raw = state.get("multimodal_constraints")
     constraints = (
         MultimodalConstraints.from_dict(mm_raw) if isinstance(mm_raw, dict) else None
@@ -96,6 +118,7 @@ def fact_checker_node(state: AgentState) -> AgentState:
         "output_summary": (
             f"{len(citations)} citations, "
             f"conflicts={'yes' if cv.has_conflict else 'no'}"
+            + (f", temporal_filtered={filtered_n}" if temporal is not None else "")
         ),
         "duration_ms": round(duration_ms, 2),
         "details": {
@@ -105,6 +128,16 @@ def fact_checker_node(state: AgentState) -> AgentState:
             "conflicts": cv.conflicts,
             "has_conflict": cv.has_conflict,
             "summary_line": cv.summary_line,
+            "temporal_constraint": (
+                {
+                    "relation": temporal.relation,
+                    "anchor": temporal.anchor_name,
+                    "year": temporal.anchor_year,
+                    "dropped": filtered_n,
+                }
+                if temporal is not None
+                else None
+            ),
         },
     }
     trajectory = list(state.get("trajectory", []))

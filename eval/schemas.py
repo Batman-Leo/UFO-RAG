@@ -11,7 +11,7 @@ IntentType = Literal[
     "corpus_meta",
 ]
 
-ExperimentId = Literal["E1", "E2"]
+ExperimentId = Literal["E1", "E2", "E3"]
 
 
 class EvalRecord(TypedDict, total=False):
